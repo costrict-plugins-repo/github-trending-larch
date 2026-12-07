@@ -1,0 +1,24 @@
+# larch-logs/ contains runtime data artifacts extracted from historical sources.
+# Content is not authoring-quality markdown and should not be linted.
+larch-logs/
+
+# fixtures/rust-review/finding-blocks.golden.md is a byte-exact wire-contract
+# golden with deliberately malformed markdown (bare-CR line endings, unicode
+# offset cases). It is not authoring-quality markdown and must not be edited to
+# satisfy lint rules.
+fixtures/rust-review/finding-blocks.golden.md
+
+# plan_review_normalized_findings.golden.md preserves byte-exact normalized
+# Markdown, including intentional blank-line separators between parsed blocks.
+# It is a wire-contract fixture rather than authoring-quality Markdown.
+crates/larch-core/tests/fixtures/review/plan_review_normalized_findings.golden.md
+
+# review_dispatch_panel_prompt.md is a byte-exact runtime prompt template.
+# Its intentional H1-to-H3 sequence is part of the rendered reviewer contract.
+crates/larch-cli/src/review_dispatch_panel_prompt.md
+
+# The debate_commands fixtures are byte-exact rendered debate turn-prompt parity
+# fixtures compared verbatim by crates/larch-cli/src/debate_commands/tests.rs.
+# They intentionally omit the trailing newline to match the rendered prompt bytes
+# and must not be edited to satisfy lint rules.
+crates/larch-cli/tests/fixtures/debate_commands/

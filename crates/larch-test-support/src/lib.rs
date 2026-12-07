@@ -1,0 +1,54 @@
+//! Shared, deterministic fixtures for Rust tests in the larch workspace.
+
+mod clock;
+mod design;
+mod environment;
+mod epic_forge;
+mod filesystem;
+mod git;
+mod http;
+mod issue;
+mod issue_forge;
+mod process;
+mod run_forge;
+mod run_log;
+mod snapshot_util;
+mod vendor;
+
+pub use clock::TestClock;
+pub use design::{
+    DesignEntrySnapshot, DesignFixture, DesignGithubScenario, DesignParityOracle, DesignSession,
+    DesignSessionBuilder, DesignSessionSnapshot, DesignSessionState, DesignStdoutField,
+    DesignStdoutSnapshot,
+};
+pub use environment::TestEnvironment;
+pub use epic_forge::{EpicScenarioWorld, FakeEpicForge, run_epic_forge_scenarios};
+pub use filesystem::TestWorkspace;
+pub use git::{
+    BoundedBytes, ExecutionSnapshot, ExitClass, FixtureCapability, FixtureSkip, GitCommandOutput,
+    GitFixture, GitFixtureError, GitObjectFormat, GitRepository, GitRepositoryBuilder,
+    ProbeSnapshot, SemanticSnapshot, SnapshotEntry, SnapshotEntryKind,
+};
+pub use http::{HttpResponse, HttpResponseBuilder, HttpResponseError};
+pub use issue::{
+    IssueEdge, IssueFixture, IssueGraph, IssueGraphBuilder, IssueGraphSnapshot, IssueGraphState,
+    IssueNodeSnapshot, IssueParityOracle, IssueRecord, IssueServiceExchange, IssueServiceRequest,
+    IssueServiceResponse, IssueServiceStub, IssueState, IssueStdoutField, IssueStdoutSnapshot,
+    StubRequest,
+};
+pub use issue_forge::{
+    IssueTracker, ServedTracker, TRACKER_USER, TRACKER_USER_ID, TrackedIssue, serve_github,
+    serve_gitlab,
+};
+pub use process::{FakeProcessRunner, NeverCancelled, ProcessOutputBuilder};
+pub use run_forge::{FakeChange, FakeIssue, FakeRunForge, FakeState};
+pub use run_log::{
+    DurabilityState, LocalObjectStore, ObjectMetadata, ObjectStoreError, ObjectStoreErrorKind,
+    ParityDifference, ReportSnapshot, ReportingParityOracle, RunLogFixture, RunLogSnapshot,
+    RunLogTree, RunLogTreeBuilder,
+};
+pub use vendor::{
+    VENDOR_FIXTURE_SCRIPT_FILE, VendorBinarySet, VendorChunk, VendorContractFixture,
+    VendorFixtureError, VendorProcessHarness, VendorRunOptions, VendorScript, VendorStream,
+    vendor_test_binary_main,
+};

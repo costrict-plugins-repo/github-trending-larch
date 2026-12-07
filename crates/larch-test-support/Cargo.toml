@@ -1,0 +1,25 @@
+[package]
+name = "larch-test-support"
+version.workspace = true
+description = "Shared test fixtures for the larch Rust workspace"
+publish = false
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+larch-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+
+[dev-dependencies]
+larch-adapters.workspace = true
+tokio.workspace = true
+
+[target.'cfg(unix)'.dev-dependencies]
+nix.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,1 @@
+usage: larch plan compose-goals-test [-h] --plan-file PLAN_FILE [--goal-text GOAL_TEXT]

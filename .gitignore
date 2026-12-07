@@ -1,0 +1,13 @@
+.claude/settings.local.json
+.claude/hook-audit.log
+.claude/scheduled_tasks.lock
+.health
+.agents/
+skills-lock.json
+node_modules/
+/target/
+/plugin/
+*.profraw
+*.profdata
+/larch-logs/
+.tmp-debug-*.sh

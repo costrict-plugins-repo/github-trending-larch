@@ -1,0 +1,20 @@
+usage: larch plan revise-waterfall [-h] --design-tmpdir DESIGN_TMPDIR --plan-file PLAN_FILE --findings-file FINDINGS_FILE --feature-file FEATURE_FILE --round-num ROUND_NUM [--codex-present {,true,false}] [--cursor-present {,true,false}] [--codex-binary-found {,true,false}] [--cursor-binary-found {,true,false}] [--timeout TIMEOUT] [--patch-format {unified-diff,file-replacement}]
+
+options:
+  -h, --help            show this help message and exit
+  --design-tmpdir DESIGN_TMPDIR
+  --plan-file PLAN_FILE
+  --findings-file FINDINGS_FILE
+  --feature-file FEATURE_FILE
+  --round-num ROUND_NUM
+  --codex-present {,true,false}
+  --cursor-present {,true,false}
+  --codex-binary-found {,true,false}
+  --cursor-binary-found {,true,false}
+  --timeout TIMEOUT
+  --patch-format {unified-diff,file-replacement}
+
+diagnostics:
+  Failed emit-plan gates write bounded command, status, stdout, and stderr rows
+  to plan-review/round-N/revise/emit-plan-gate.log. revise.env records a
+  REVISE_TIER_N_REASON row for each tier outcome.

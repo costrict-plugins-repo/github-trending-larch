@@ -1,0 +1,44 @@
+# agnix configuration for larch Claude Code plugin
+# See: https://github.com/agent-sh/agnix
+
+tools = ["claude-code"]
+
+# Exclude paths from validation. An explicit 'exclude' replaces agnix's
+# defaults (node_modules/**, .git/**, target/**), so we list them here
+# alongside the repo-specific additions.
+# - tests/fixtures/** — intentionally skeletal fixture skills used by the
+#   halt-rate harness (see tests/fixtures/loop-halt-rate/SKILL.md). They
+#   are designed to be graded below-A; AS-010 "missing Use when... trigger"
+#   is expected and must NOT be fixed on the fixture itself.
+# - agents/_implementer-base.md — source-of-truth prompt fragment for the
+#   generated implementer agents, not an invokable Claude Code agent.
+# - plugin/** — ignored runtime projection output; canonical sources are
+#   validated above it and release plugin-runtime --output generates it.
+# - larch-logs/** — committed run-log artifacts (reviewer prompts, voter
+#   outputs, plan embeds) contain arbitrary XML-like text that is not
+#   intended to be valid XML and must not be validated as skill content.
+exclude = [
+  "node_modules/**",
+  ".git/**",
+  "target/**",
+  "tests/fixtures/**",
+  "agents/_implementer-base.md",
+  "plugin/**",
+  "larch-logs/**",
+]
+
+# Pin versions so version-dependent rules (VER-001 family) evaluate against
+# a known baseline rather than drifting with agnix defaults. This repo IS
+# the larch Claude Code plugin, so we target the Claude Code 2.1 series.
+[tool_versions]
+claude_code = "2.1.0"
+
+[rules]
+disabled_rules = [
+  # File-length rules — larch skills are intentionally long (orchestration prompts)
+  "AS-012",     # Skill content exceeds 500 lines
+  "AS-021",     # SKILL.md body exceeds the recommended 5000 tokens
+
+  # Intentional for this repository
+  "CC-SK-007",  # Unrestricted Bash is intentional — all larch skills need full shell access
+]

@@ -1,0 +1,20 @@
+[package]
+name = "larch-harness-mark"
+version.workspace = true
+description = "Dependency-free developer and CI bootstrap helpers"
+publish = false
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "larch-harness-mark"
+path = "src/main.rs"
+
+[[bin]]
+name = "larch-residual-bash-paths"
+path = "src/residual_bash_main.rs"
+
+[lints]
+workspace = true

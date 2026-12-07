@@ -1,0 +1,7509 @@
+schema_version = 3
+
+[[commands]]
+domain = "admission"
+verb = "fork-env"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8059
+clean_install_test = "clean-install-admission-fork-env"
+
+[[commands]]
+domain = "admission"
+verb = "gate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8059
+clean_install_test = "clean-install-admission-gate"
+
+[[commands]]
+domain = "admission"
+verb = "preflight"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8059
+clean_install_test = "clean-install-admission-preflight"
+
+[[commands]]
+domain = "agent"
+verb = "check-reviewers"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8108
+clean_install_test = "clean-install-agent-check-reviewers"
+
+[[commands]]
+domain = "agent"
+verb = "classify-diff"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8118
+clean_install_test = "clean-install-agent-classify-diff"
+
+[[commands]]
+domain = "agent"
+verb = "collect-results"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8119
+clean_install_test = "clean-install-agent-collect-results"
+
+[[commands]]
+domain = "agent"
+verb = "compose-collector-failure-log"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8118
+clean_install_test = "clean-install-agent-compose-collector-failure-log"
+
+[[commands]]
+domain = "agent"
+verb = "cursor-auth-preflight"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8106
+clean_install_test = "clean-install-agent-cursor-auth-preflight"
+
+[[commands]]
+domain = "agent"
+verb = "cursor-wrap-prompt"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8107
+clean_install_test = "clean-install-agent-cursor-wrap-prompt"
+
+[[commands]]
+domain = "agent"
+verb = "degraded-tools-gate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8108
+clean_install_test = "clean-install-agent-degraded-tools-gate"
+
+[[commands]]
+domain = "agent"
+verb = "dispatch-voters"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8117
+clean_install_test = "clean-install-agent-dispatch-voters"
+
+[[commands]]
+domain = "agent"
+verb = "dispatch-waterfall"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8116
+clean_install_test = "clean-install-agent-dispatch-waterfall"
+
+[[commands]]
+domain = "agent"
+verb = "external-tool-registry"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8107
+clean_install_test = "clean-install-agent-external-tool-registry"
+
+[[commands]]
+domain = "agent"
+verb = "gather-branch-context"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8118
+clean_install_test = "clean-install-agent-gather-branch-context"
+
+[[commands]]
+domain = "agent"
+verb = "launch-claude-ci"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8111
+clean_install_test = "clean-install-agent-launch-claude-ci"
+
+[[commands]]
+domain = "agent"
+verb = "launch-claude-drafter"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8113
+clean_install_test = "clean-install-agent-launch-claude-drafter"
+
+[[commands]]
+domain = "agent"
+verb = "launch-claude-lint-fix"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8112
+clean_install_test = "clean-install-agent-launch-claude-lint-fix"
+
+[[commands]]
+domain = "agent"
+verb = "launch-claude-review"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8110
+clean_install_test = "clean-install-agent-launch-claude-review"
+
+[[commands]]
+domain = "agent"
+verb = "launch-claude-review-fix"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8112
+clean_install_test = "clean-install-agent-launch-claude-review-fix"
+
+[[commands]]
+domain = "agent"
+verb = "launch-claude-subprocess"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8110
+clean_install_test = "clean-install-agent-launch-claude-subprocess"
+
+[[commands]]
+domain = "agent"
+verb = "launch-codex-ci"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8111
+clean_install_test = "clean-install-agent-launch-codex-ci"
+
+[[commands]]
+domain = "agent"
+verb = "launch-codex-drafter"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8113
+clean_install_test = "clean-install-agent-launch-codex-drafter"
+
+[[commands]]
+domain = "agent"
+verb = "launch-codex-exec"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8113
+clean_install_test = "clean-install-agent-launch-codex-exec"
+
+[[commands]]
+domain = "agent"
+verb = "launch-codex-implement"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8112
+clean_install_test = "clean-install-agent-launch-codex-implement"
+
+[[commands]]
+domain = "agent"
+verb = "launch-cursor-ci"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8111
+clean_install_test = "clean-install-agent-launch-cursor-ci"
+
+[[commands]]
+domain = "agent"
+verb = "launch-cursor-implement"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8112
+clean_install_test = "clean-install-agent-launch-cursor-implement"
+
+[[commands]]
+domain = "agent"
+verb = "launch-review"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8115
+clean_install_test = "clean-install-agent-launch-review"
+
+[[commands]]
+domain = "agent"
+verb = "model-args"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8107
+clean_install_test = "clean-install-agent-model-args"
+
+[[commands]]
+domain = "agent"
+verb = "parse-codex-usage"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8105
+clean_install_test = "clean-install-agent-parse-codex-usage"
+
+[[commands]]
+domain = "agent"
+verb = "read-claude-model"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8107
+clean_install_test = "clean-install-agent-read-claude-model"
+
+[[commands]]
+domain = "agent"
+verb = "resolve-model-pins"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8108
+clean_install_test = "clean-install-agent-resolve-model-pins"
+
+[[commands]]
+domain = "agent"
+verb = "run-external-agent"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8109
+clean_install_test = "clean-install-agent-run-external-agent"
+
+[[commands]]
+domain = "agent"
+verb = "run-negotiation-round"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8113
+clean_install_test = "clean-install-agent-run-negotiation-round"
+
+[[commands]]
+domain = "agent"
+verb = "wait-reviewers"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8118
+clean_install_test = "clean-install-agent-wait-reviewers"
+
+[[commands]]
+domain = "alias"
+verb = "generate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8387
+clean_install_test = "clean-install-alias-generate"
+
+[[commands]]
+domain = "alias"
+verb = "resolve-target"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8387
+clean_install_test = "clean-install-alias-resolve-target"
+
+[[commands]]
+domain = "analyze-bugs"
+verb = "ledger"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8184
+clean_install_test = "clean-install-analyze-bugs-ledger"
+
+[[commands]]
+domain = "analyze-bugs"
+verb = "prefetch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8184
+clean_install_test = "clean-install-analyze-bugs-prefetch"
+
+[[commands]]
+domain = "analyze-bugs"
+verb = "report"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8185
+clean_install_test = "clean-install-analyze-bugs-report"
+
+[[commands]]
+domain = "analyze-bugs"
+verb = "runtime"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8185
+clean_install_test = "clean-install-analyze-bugs-runtime"
+
+[[commands]]
+domain = "analyze-issues"
+verb = "analyze"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8183
+clean_install_test = "clean-install-analyze-issues-analyze"
+
+[[commands]]
+domain = "analyze-issues"
+verb = "fetch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8183
+clean_install_test = "clean-install-analyze-issues-fetch"
+
+[[commands]]
+domain = "analyze-issues"
+verb = "render-chart"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8092
+
+[[commands]]
+domain = "analyze-issues"
+verb = "run"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8183
+clean_install_test = "clean-install-analyze-issues-run"
+
+[[commands]]
+domain = "architectural-assessment"
+verb = "final-report-sections"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8615
+
+[[commands]]
+domain = "architectural-assessment"
+verb = "materialize"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8615
+clean_install_test = "clean-install-architectural-assessment-materialize"
+
+[[commands]]
+domain = "architectural-assessment"
+verb = "sanitize-detail"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8615
+
+[[commands]]
+domain = "architectural-assessment"
+verb = "submit"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8615
+clean_install_test = "clean-install-architectural-assessment-submit"
+
+[[commands]]
+domain = "architectural-guidelines"
+verb = "append-deviation-note"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8795
+clean_install_test = "clean-install-architectural-guidelines-append-deviation-note"
+
+[[commands]]
+domain = "architectural-guidelines"
+verb = "invalidate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8795
+clean_install_test = "clean-install-architectural-guidelines-invalidate"
+
+[[commands]]
+domain = "architectural-guidelines"
+verb = "materialize-diff"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8794
+clean_install_test = "clean-install-architectural-guidelines-materialize-diff"
+
+[[commands]]
+domain = "architectural-guidelines"
+verb = "persist-design-assessment"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8786
+clean_install_test = "clean-install-architectural-guidelines-persist-design-assessment"
+
+[[commands]]
+domain = "architectural-guidelines"
+verb = "pin-note-from-staged"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8795
+clean_install_test = "clean-install-architectural-guidelines-pin-note-from-staged"
+
+[[commands]]
+domain = "architectural-guidelines"
+verb = "prepare"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8794
+clean_install_test = "clean-install-architectural-guidelines-prepare"
+
+[[commands]]
+domain = "architectural-guidelines"
+verb = "prepare-compose"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8794
+clean_install_test = "clean-install-architectural-guidelines-prepare-compose"
+
+[[commands]]
+domain = "architectural-guidelines"
+verb = "present-note"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8786
+clean_install_test = "clean-install-architectural-guidelines-present-note"
+
+[[commands]]
+domain = "architectural-guidelines"
+verb = "read"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8786
+clean_install_test = "clean-install-architectural-guidelines-read"
+
+[[commands]]
+domain = "architectural-guidelines"
+verb = "write-compose-assessment"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8795
+clean_install_test = "clean-install-architectural-guidelines-write-compose-assessment"
+
+[[commands]]
+domain = "architectural-guidelines"
+verb = "write-staged-assessment"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8795
+clean_install_test = "clean-install-architectural-guidelines-write-staged-assessment"
+
+[[commands]]
+domain = "architectural-invariants"
+verb = "append-deviation-note"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8795
+clean_install_test = "clean-install-architectural-invariants-append-deviation-note"
+
+[[commands]]
+domain = "architectural-invariants"
+verb = "invalidate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8795
+clean_install_test = "clean-install-architectural-invariants-invalidate"
+
+[[commands]]
+domain = "architectural-invariants"
+verb = "materialize-diff"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8794
+clean_install_test = "clean-install-architectural-invariants-materialize-diff"
+
+[[commands]]
+domain = "architectural-invariants"
+verb = "persist-design-assessment"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8786
+clean_install_test = "clean-install-architectural-invariants-persist-design-assessment"
+
+[[commands]]
+domain = "architectural-invariants"
+verb = "pin-note-from-staged"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8795
+clean_install_test = "clean-install-architectural-invariants-pin-note-from-staged"
+
+[[commands]]
+domain = "architectural-invariants"
+verb = "prepare"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8794
+clean_install_test = "clean-install-architectural-invariants-prepare"
+
+[[commands]]
+domain = "architectural-invariants"
+verb = "prepare-compose"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8794
+clean_install_test = "clean-install-architectural-invariants-prepare-compose"
+
+[[commands]]
+domain = "architectural-invariants"
+verb = "present-note"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8786
+clean_install_test = "clean-install-architectural-invariants-present-note"
+
+[[commands]]
+domain = "architectural-invariants"
+verb = "read"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8786
+clean_install_test = "clean-install-architectural-invariants-read"
+
+[[commands]]
+domain = "architectural-invariants"
+verb = "write-compose-assessment"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8795
+clean_install_test = "clean-install-architectural-invariants-write-compose-assessment"
+
+[[commands]]
+domain = "architectural-invariants"
+verb = "write-staged-assessment"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8795
+clean_install_test = "clean-install-architectural-invariants-write-staged-assessment"
+
+[[commands]]
+domain = "audit-implement-epic"
+verb = "check"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9128
+clean_install_test = "clean-install-audit-implement-epic-check"
+
+[[commands]]
+domain = "audit-implement-epic"
+verb = "collect"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9128
+clean_install_test = "clean-install-audit-implement-epic-collect"
+
+[[commands]]
+domain = "audit-implement-epic"
+verb = "rounds"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9128
+clean_install_test = "clean-install-audit-implement-epic-rounds"
+
+[[commands]]
+domain = "audit-runs"
+verb = "bugs-backlog-nudge"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8189
+clean_install_test = "clean-install-audit-runs-bugs-backlog-nudge"
+
+[[commands]]
+domain = "audit-runs"
+verb = "close-priors"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8189
+clean_install_test = "clean-install-audit-runs-close-priors"
+
+[[commands]]
+domain = "audit-runs"
+verb = "compute-counters"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8188
+clean_install_test = "clean-install-audit-runs-compute-counters"
+
+[[commands]]
+domain = "audit-runs"
+verb = "map-runs"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8188
+clean_install_test = "clean-install-audit-runs-map-runs"
+
+[[commands]]
+domain = "audit-runs"
+verb = "pacific-timestamp"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8188
+clean_install_test = "clean-install-audit-runs-pacific-timestamp"
+
+[[commands]]
+domain = "audit-runs"
+verb = "preflight"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8188
+clean_install_test = "clean-install-audit-runs-preflight"
+
+[[commands]]
+domain = "audit-runs"
+verb = "resolve-prs"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8188
+clean_install_test = "clean-install-audit-runs-resolve-prs"
+
+[[commands]]
+domain = "audit-runs"
+verb = "scan-run"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8188
+clean_install_test = "clean-install-audit-runs-scan-run"
+
+[[commands]]
+domain = "audit-runs"
+verb = "title"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8189
+clean_install_test = "clean-install-audit-runs-title"
+
+[[commands]]
+domain = "audit-runs"
+verb = "title-match"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8189
+clean_install_test = "clean-install-audit-runs-title-match"
+
+[[commands]]
+domain = "bgjob"
+verb = "adapt"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8062
+clean_install_test = "clean-install-bgjob-adapt"
+
+[[commands]]
+domain = "bgjob"
+verb = "reap"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8063
+clean_install_test = "clean-install-bgjob-reap"
+
+[[commands]]
+domain = "bgjob"
+verb = "start"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8063
+clean_install_test = "clean-install-bgjob-start"
+
+[[commands]]
+domain = "bgjob"
+verb = "status"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8063
+clean_install_test = "clean-install-bgjob-status"
+
+[[commands]]
+domain = "bgjob"
+verb = "wait"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8063
+clean_install_test = "clean-install-bgjob-wait"
+
+[[commands]]
+domain = "bgjob"
+verb = "write-merge-result-env"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7686
+migration_issue = 8898
+clean_install_test = "clean-install-bgjob-write-merge-result-env"
+
+[[commands]]
+domain = "block-issue"
+verb = "add-blocked-by"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8170
+clean_install_test = "clean-install-block-issue-add-blocked-by"
+
+[[commands]]
+domain = "block-issue"
+verb = "remove-blocked-by"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8170
+clean_install_test = "clean-install-block-issue-remove-blocked-by"
+
+[[commands]]
+domain = "blocker"
+verb = "all-open"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8059
+clean_install_test = "clean-install-blocker-all-open"
+
+[[commands]]
+domain = "bootstrap"
+verb = "invoke"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8067
+clean_install_test = "clean-install-bootstrap-invoke"
+
+[[commands]]
+domain = "bootstrap"
+verb = "parse-routing"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8067
+clean_install_test = "clean-install-bootstrap-parse-routing"
+
+[[commands]]
+domain = "bootstrap"
+verb = "resolve-non-interactive"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8067
+clean_install_test = "clean-install-bootstrap-resolve-non-interactive"
+
+[[commands]]
+domain = "calibration-replay"
+verb = "rebuild-ballot"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8439
+clean_install_test = "clean-install-calibration-replay-rebuild-ballot"
+
+[[commands]]
+domain = "calibration-replay"
+verb = "run-replay"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8439
+clean_install_test = "clean-install-calibration-replay-run-replay"
+
+[[commands]]
+domain = "calibration-replay"
+verb = "validate-manifest"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8439
+clean_install_test = "clean-install-calibration-replay-validate-manifest"
+
+[[commands]]
+domain = "checks"
+verb = "contains-pins"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8616
+clean_install_test = "clean-install-checks-contains-pins"
+
+[[commands]]
+domain = "checks"
+verb = "fixer-evidence"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8625
+clean_install_test = "clean-install-checks-fixer-evidence"
+
+[[commands]]
+domain = "checks"
+verb = "lint-fix"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8625
+clean_install_test = "clean-install-checks-lint-fix"
+
+[[commands]]
+domain = "checks"
+verb = "repair-loop"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8627
+clean_install_test = "clean-install-checks-repair-loop"
+
+[[commands]]
+domain = "checks"
+verb = "run-relevant"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8616
+clean_install_test = "clean-install-checks-run-relevant"
+
+[[commands]]
+domain = "checks"
+verb = "rust-clippy"
+machine_stdout = false
+owner = "rust"
+planning_issue = 8013
+migration_issue = 8617
+clean_install_test = "clean-install-checks-rust-clippy"
+
+[[commands]]
+domain = "checks"
+verb = "self-edit-log"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8614
+clean_install_test = "clean-install-checks-self-edit-log"
+
+[[commands]]
+domain = "ci"
+verb = "behind-count"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8620
+clean_install_test = "clean-install-ci-behind-count"
+
+[[commands]]
+domain = "ci"
+verb = "decide"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8619
+clean_install_test = "clean-install-ci-decide"
+
+[[commands]]
+domain = "ci"
+verb = "distill-log"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8620
+clean_install_test = "clean-install-ci-distill-log"
+
+[[commands]]
+domain = "ci"
+verb = "failed-jobs"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8620
+clean_install_test = "clean-install-ci-failed-jobs"
+
+[[commands]]
+domain = "ci"
+verb = "gitleaks-base"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8216
+migration_issue = 8344
+clean_install_test = "clean-install-ci-gitleaks-base"
+
+[[commands]]
+domain = "ci"
+verb = "main-health"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8620
+clean_install_test = "clean-install-ci-main-health"
+
+[[commands]]
+domain = "ci"
+verb = "prepare-rust-integration-artifact"
+machine_stdout = false
+owner = "rust"
+planning_issue = 8319
+migration_issue = 8617
+clean_install_test = "clean-install-ci-prepare-rust-integration-artifact"
+
+[[commands]]
+domain = "ci"
+verb = "promote-rust-policy-candidate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 8362
+migration_issue = 8617
+clean_install_test = "clean-install-ci-promote-rust-policy-candidate"
+
+[[commands]]
+domain = "ci"
+verb = "rerun-failed"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8620
+clean_install_test = "clean-install-ci-rerun-failed"
+
+[[commands]]
+domain = "ci"
+verb = "rust-select"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8216
+migration_issue = 8344
+clean_install_test = "clean-install-ci-rust-select"
+
+[[commands]]
+domain = "ci"
+verb = "rust-select-summary"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8216
+migration_issue = 8344
+clean_install_test = "clean-install-ci-rust-select-summary"
+
+[[commands]]
+domain = "ci"
+verb = "stage-main-cache-candidate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8362
+migration_issue = 8618
+clean_install_test = "clean-install-ci-stage-main-cache-candidate"
+
+[[commands]]
+domain = "ci"
+verb = "stage-rust-policy-candidate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 8319
+migration_issue = 8617
+clean_install_test = "clean-install-ci-stage-rust-policy-candidate"
+
+[[commands]]
+domain = "ci"
+verb = "status"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8619
+clean_install_test = "clean-install-ci-status"
+
+[[commands]]
+domain = "ci"
+verb = "verify-main-cache-candidate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8362
+migration_issue = 8618
+clean_install_test = "clean-install-ci-verify-main-cache-candidate"
+
+[[commands]]
+domain = "ci"
+verb = "wait"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8619
+clean_install_test = "clean-install-ci-wait"
+
+[[commands]]
+domain = "ci-timing"
+verb = "harness"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8098
+clean_install_test = "clean-install-ci-timing-harness"
+
+[[commands]]
+domain = "ci-timing"
+verb = "jobs"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8098
+clean_install_test = "clean-install-ci-timing-jobs"
+
+[[commands]]
+domain = "ci-timing"
+verb = "merge-group-source"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8362
+migration_issue = 8362
+clean_install_test = "clean-install-ci-timing-merge-group-source"
+
+[[commands]]
+domain = "ci-timing"
+verb = "rust-jobs"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8862
+migration_issue = 8862
+clean_install_test = "clean-install-ci-timing-rust-jobs"
+
+[[commands]]
+domain = "clarify"
+verb = "comment-fetch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8587
+clean_install_test = "clean-install-clarify-comment-fetch"
+
+[[commands]]
+domain = "clarify"
+verb = "comment-post"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8587
+clean_install_test = "clean-install-clarify-comment-post"
+
+[[commands]]
+domain = "clarify"
+verb = "label"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8587
+clean_install_test = "clean-install-clarify-label"
+
+[[commands]]
+domain = "clarify"
+verb = "state"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8587
+clean_install_test = "clean-install-clarify-state"
+
+[[commands]]
+domain = "cleanup"
+verb = "run"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8067
+clean_install_test = "clean-install-cleanup-run"
+
+[[commands]]
+domain = "combine-issues"
+verb = "apply"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8181
+clean_install_test = "clean-install-combine-issues-apply"
+
+[[commands]]
+domain = "combine-issues"
+verb = "close-eligible"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8181
+clean_install_test = "clean-install-combine-issues-close-eligible"
+
+[[commands]]
+domain = "combine-issues"
+verb = "close-sources"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8181
+clean_install_test = "clean-install-combine-issues-close-sources"
+
+[[commands]]
+domain = "combine-issues"
+verb = "close-stale"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8181
+clean_install_test = "clean-install-combine-issues-close-stale"
+
+[[commands]]
+domain = "combine-issues"
+verb = "fetch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8181
+clean_install_test = "clean-install-combine-issues-fetch"
+
+[[commands]]
+domain = "combine-issues"
+verb = "fetch-deps"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8181
+clean_install_test = "clean-install-combine-issues-fetch-deps"
+
+[[commands]]
+domain = "combine-issues"
+verb = "list-open"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8181
+clean_install_test = "clean-install-combine-issues-list-open"
+
+[[commands]]
+domain = "combine-issues"
+verb = "plan-audit"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8181
+clean_install_test = "clean-install-combine-issues-plan-audit"
+
+[[commands]]
+domain = "combine-issues"
+verb = "plan-inherited"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8181
+clean_install_test = "clean-install-combine-issues-plan-inherited"
+
+[[commands]]
+domain = "combine-issues"
+verb = "prose-audit"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8181
+clean_install_test = "clean-install-combine-issues-prose-audit"
+
+[[commands]]
+domain = "debate"
+verb = "abort"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8043
+migration_issue = 8601
+clean_install_test = "clean-install-debate-abort"
+
+[[commands]]
+domain = "debate"
+verb = "adjudicate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8043
+migration_issue = 8602
+clean_install_test = "clean-install-debate-adjudicate"
+
+[[commands]]
+domain = "debate"
+verb = "adjudication-preview"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8032
+migration_issue = 8602
+clean_install_test = "clean-install-debate-adjudication-preview"
+
+[[commands]]
+domain = "debate"
+verb = "comment-verify"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8032
+migration_issue = 8604
+clean_install_test = "clean-install-debate-comment-verify"
+
+[[commands]]
+domain = "debate"
+verb = "init"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8043
+migration_issue = 8600
+clean_install_test = "clean-install-debate-init"
+
+[[commands]]
+domain = "debate"
+verb = "issue-prepare"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8032
+migration_issue = 8604
+clean_install_test = "clean-install-debate-issue-prepare"
+
+[[commands]]
+domain = "debate"
+verb = "proposal-link"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8032
+migration_issue = 8604
+clean_install_test = "clean-install-debate-proposal-link"
+
+[[commands]]
+domain = "debate"
+verb = "publish-prepare"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8043
+migration_issue = 8603
+clean_install_test = "clean-install-debate-publish-prepare"
+
+[[commands]]
+domain = "debate"
+verb = "record-turn"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8043
+migration_issue = 8601
+clean_install_test = "clean-install-debate-record-turn"
+
+[[commands]]
+domain = "debate"
+verb = "round-prep"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8043
+migration_issue = 8600
+clean_install_test = "clean-install-debate-round-prep"
+
+[[commands]]
+domain = "debate"
+verb = "synthesize"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8043
+migration_issue = 8603
+clean_install_test = "clean-install-debate-synthesize"
+
+[[commands]]
+domain = "debate"
+verb = "title-transition"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8032
+migration_issue = 8604
+clean_install_test = "clean-install-debate-title-transition"
+
+[[commands]]
+domain = "decompose"
+verb = "aggregate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8588
+
+[[commands]]
+domain = "decompose"
+verb = "annotate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8588
+
+[[commands]]
+domain = "decompose"
+verb = "close-original"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8588
+
+[[commands]]
+domain = "decompose"
+verb = "migrate-deps"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8588
+
+[[commands]]
+domain = "decompose"
+verb = "panel-dispatch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8588
+clean_install_test = "clean-install-decompose-panel-dispatch"
+
+[[commands]]
+domain = "decompose"
+verb = "prepare"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8588
+clean_install_test = "clean-install-decompose-prepare"
+
+[[commands]]
+domain = "deps"
+verb = "apply"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8180
+clean_install_test = "clean-install-deps-apply"
+
+[[commands]]
+domain = "deps"
+verb = "explicit-refs"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8180
+clean_install_test = "clean-install-deps-explicit-refs"
+
+[[commands]]
+domain = "deps"
+verb = "fetch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8180
+clean_install_test = "clean-install-deps-fetch"
+
+[[commands]]
+domain = "deps"
+verb = "plan"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8180
+clean_install_test = "clean-install-deps-plan"
+
+[[commands]]
+domain = "deps"
+verb = "resolve-repo"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8180
+clean_install_test = "clean-install-deps-resolve-repo"
+
+[[commands]]
+domain = "deps"
+verb = "write-proposals"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8180
+clean_install_test = "clean-install-deps-write-proposals"
+
+[[commands]]
+domain = "design"
+verb = "clarify"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8587
+clean_install_test = "clean-install-design-clarify"
+
+[[commands]]
+domain = "design"
+verb = "compose-plan-md"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8586
+clean_install_test = "clean-install-design-compose-plan-md"
+
+[[commands]]
+domain = "design"
+verb = "dialectic-clear-stale"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8584
+clean_install_test = "clean-install-design-dialectic-clear-stale"
+
+[[commands]]
+domain = "design"
+verb = "dialectic-gatec"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8593
+clean_install_test = "clean-install-design-dialectic-gatec"
+
+[[commands]]
+domain = "design"
+verb = "dialectic-manual"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8593
+clean_install_test = "clean-install-design-dialectic-manual"
+
+[[commands]]
+domain = "design"
+verb = "dialectic-promote-candidates"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8584
+clean_install_test = "clean-install-design-dialectic-promote-candidates"
+
+[[commands]]
+domain = "design"
+verb = "dialectic-validate-candidates"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8584
+clean_install_test = "clean-install-design-dialectic-validate-candidates"
+
+[[commands]]
+domain = "design"
+verb = "dialectic-write-candidates"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8584
+clean_install_test = "clean-install-design-dialectic-write-candidates"
+
+[[commands]]
+domain = "design"
+verb = "driver"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8579
+clean_install_test = "clean-install-design-driver"
+
+[[commands]]
+domain = "design"
+verb = "failure-report"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8580
+clean_install_test = "clean-install-design-failure-report"
+
+[[commands]]
+domain = "design"
+verb = "file-oos-annotate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8590
+clean_install_test = "clean-install-design-file-oos-annotate"
+
+[[commands]]
+domain = "design"
+verb = "file-oos-prepare"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8590
+clean_install_test = "clean-install-design-file-oos-prepare"
+
+[[commands]]
+domain = "design"
+verb = "gate-b"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8931
+clean_install_test = "clean-install-design-gate-b"
+
+[[commands]]
+domain = "design"
+verb = "init-runparams"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8577
+clean_install_test = "clean-install-design-init-runparams"
+
+[[commands]]
+domain = "design"
+verb = "log-publish"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8592
+clean_install_test = "clean-install-design-log-publish"
+
+[[commands]]
+domain = "design"
+verb = "parse-flags"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8577
+clean_install_test = "clean-install-design-parse-flags"
+
+[[commands]]
+domain = "design"
+verb = "pause-load"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8589
+clean_install_test = "clean-install-design-pause-load"
+
+[[commands]]
+domain = "design"
+verb = "pause-save"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8589
+clean_install_test = "clean-install-design-pause-save"
+
+[[commands]]
+domain = "design"
+verb = "postplan-emit"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8583
+clean_install_test = "clean-install-design-postplan-emit"
+
+[[commands]]
+domain = "design"
+verb = "prelude"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8593
+clean_install_test = "clean-install-design-prelude"
+
+[[commands]]
+domain = "design"
+verb = "publish"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8591
+clean_install_test = "clean-install-design-publish"
+
+[[commands]]
+domain = "design"
+verb = "read-result-env"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8580
+clean_install_test = "clean-install-design-read-result-env"
+
+[[commands]]
+domain = "design"
+verb = "render-final-summary"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8581
+clean_install_test = "clean-install-design-render-final-summary"
+
+[[commands]]
+domain = "design"
+verb = "render-gate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8581
+clean_install_test = "clean-install-design-render-gate"
+
+[[commands]]
+domain = "design"
+verb = "route"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8577
+clean_install_test = "clean-install-design-route"
+
+[[commands]]
+domain = "design"
+verb = "settle-next-action"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8578
+clean_install_test = "clean-install-design-settle-next-action"
+
+[[commands]]
+domain = "design"
+verb = "stage-terminal-state"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8580
+clean_install_test = "clean-install-design-stage-terminal-state"
+
+[[commands]]
+domain = "design"
+verb = "step-final-summary"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8580
+clean_install_test = "clean-install-design-step-final-summary"
+
+[[commands]]
+domain = "design"
+verb = "step0-abort-cleanup"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8578
+clean_install_test = "clean-install-design-step0-abort-cleanup"
+
+[[commands]]
+domain = "design"
+verb = "step0-ap-continue"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8578
+clean_install_test = "clean-install-design-step0-ap-continue"
+
+[[commands]]
+domain = "design"
+verb = "step0-clarify-hard-halt"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8578
+clean_install_test = "clean-install-design-step0-clarify-hard-halt"
+
+[[commands]]
+domain = "design"
+verb = "step0-init"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8578
+clean_install_test = "clean-install-design-step0-init"
+
+[[commands]]
+domain = "design"
+verb = "step0-parse"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8578
+clean_install_test = "clean-install-design-step0-parse"
+
+[[commands]]
+domain = "design"
+verb = "step0-route"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8578
+clean_install_test = "clean-install-design-step0-route"
+
+[[commands]]
+domain = "design"
+verb = "step0-session"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8578
+clean_install_test = "clean-install-design-step0-session"
+
+[[commands]]
+domain = "design"
+verb = "step0c"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8578
+clean_install_test = "clean-install-design-step0c"
+
+[[commands]]
+domain = "design"
+verb = "step1d5"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8579
+
+[[commands]]
+domain = "design"
+verb = "step1d7"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8579
+
+[[commands]]
+domain = "design"
+verb = "step1e-reentry"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8579
+
+[[commands]]
+domain = "design"
+verb = "step2b-drafter"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8583
+clean_install_test = "clean-install-design-step2b-drafter"
+
+[[commands]]
+domain = "design"
+verb = "step2b-postplan"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8583
+clean_install_test = "clean-install-design-step2b-postplan"
+
+[[commands]]
+domain = "design"
+verb = "step2b5"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8586
+clean_install_test = "clean-install-design-step2b5"
+
+[[commands]]
+domain = "design"
+verb = "step3-continuation-entry"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8593
+clean_install_test = "clean-install-design-step3-continuation-entry"
+
+[[commands]]
+domain = "design"
+verb = "step3-entry"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8931
+clean_install_test = "clean-install-design-step3-entry"
+
+[[commands]]
+domain = "design"
+verb = "step35-settle"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8585
+clean_install_test = "clean-install-design-step35-settle"
+
+[[commands]]
+domain = "design"
+verb = "step3b-entry"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8583
+clean_install_test = "clean-install-design-step3b-entry"
+
+[[commands]]
+domain = "design"
+verb = "step4-tail"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8931
+clean_install_test = "clean-install-design-step4-tail"
+
+[[commands]]
+domain = "design"
+verb = "step5b-annotate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8585
+clean_install_test = "clean-install-design-step5b-annotate"
+
+[[commands]]
+domain = "design"
+verb = "step5b-prepare"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8585
+clean_install_test = "clean-install-design-step5b-prepare"
+
+[[commands]]
+domain = "design"
+verb = "step5c"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8586
+clean_install_test = "clean-install-design-step5c"
+
+[[commands]]
+domain = "design"
+verb = "step6"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8586
+clean_install_test = "clean-install-design-step6"
+
+[[commands]]
+domain = "design"
+verb = "step6-cleanup"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8586
+clean_install_test = "clean-install-design-step6-cleanup"
+
+[[commands]]
+domain = "design"
+verb = "step6-prelude"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8586
+clean_install_test = "clean-install-design-step6-prelude"
+
+[[commands]]
+domain = "diagram"
+verb = "code-flow"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8839
+clean_install_test = "clean-install-diagram-code-flow"
+
+[[commands]]
+domain = "diagrams"
+verb = "upsert"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8837
+clean_install_test = "clean-install-diagrams-upsert"
+
+[[commands]]
+domain = "difficulty"
+verb = "extract-plan-metadata"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8501
+clean_install_test = "clean-install-difficulty-extract-plan-metadata"
+
+[[commands]]
+domain = "difficulty"
+verb = "render-line"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8501
+clean_install_test = "clean-install-difficulty-render-line"
+
+[[commands]]
+domain = "difficulty"
+verb = "render-rubric"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8501
+clean_install_test = "clean-install-difficulty-render-rubric"
+
+[[commands]]
+domain = "difficulty"
+verb = "resolve-panel"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8501
+clean_install_test = "clean-install-difficulty-resolve-panel"
+
+[[commands]]
+domain = "difficulty"
+verb = "sync-labels"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8501
+clean_install_test = "clean-install-difficulty-sync-labels"
+
+[[commands]]
+domain = "difficulty"
+verb = "validate-rating"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8501
+clean_install_test = "clean-install-difficulty-validate-rating"
+
+[[commands]]
+domain = "difficulty"
+verb = "write-record"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8501
+clean_install_test = "clean-install-difficulty-write-record"
+
+[[commands]]
+domain = "difficulty-calibration"
+verb = "analyze"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8502
+clean_install_test = "clean-install-difficulty-calibration-analyze"
+
+[[commands]]
+domain = "dirty-tree"
+verb = "baseline"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8060
+clean_install_test = "clean-install-dirty-tree-baseline"
+
+[[commands]]
+domain = "dirty-tree"
+verb = "checkpoint"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8060
+clean_install_test = "clean-install-dirty-tree-checkpoint"
+
+[[commands]]
+domain = "dirty-tree"
+verb = "scope-check"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8060
+clean_install_test = "clean-install-dirty-tree-scope-check"
+
+[[commands]]
+domain = "dirty-tree"
+verb = "scope-marker"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8060
+clean_install_test = "clean-install-dirty-tree-scope-marker"
+
+[[commands]]
+domain = "epic"
+verb = "gitlab-create"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9112
+migration_issue = 9112
+clean_install_test = "clean-install-epic-gitlab-create"
+
+[[commands]]
+domain = "epic"
+verb = "gitlab-finish"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9112
+migration_issue = 9112
+clean_install_test = "clean-install-epic-gitlab-finish"
+
+[[commands]]
+domain = "epic"
+verb = "gitlab-prepare"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9112
+migration_issue = 9112
+clean_install_test = "clean-install-epic-gitlab-prepare"
+
+[[commands]]
+domain = "epic"
+verb = "gitlab-resume"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9112
+migration_issue = 9112
+clean_install_test = "clean-install-epic-gitlab-resume"
+
+[[commands]]
+domain = "epic"
+verb = "gitlab-sync"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9112
+migration_issue = 9112
+clean_install_test = "clean-install-epic-gitlab-sync"
+
+[[commands]]
+domain = "epic"
+verb = "mark-in-flight"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8173
+clean_install_test = "clean-install-epic-mark-in-flight"
+
+[[commands]]
+domain = "epic"
+verb = "mutate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8174
+clean_install_test = "clean-install-epic-mutate"
+
+[[commands]]
+domain = "epic"
+verb = "persist-proposal"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8173
+clean_install_test = "clean-install-epic-persist-proposal"
+
+[[commands]]
+domain = "epic"
+verb = "prepare"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8173
+clean_install_test = "clean-install-epic-prepare"
+
+[[commands]]
+domain = "epic"
+verb = "reconcile-in-flight"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8173
+clean_install_test = "clean-install-epic-reconcile-in-flight"
+
+[[commands]]
+domain = "epic"
+verb = "record-resolved"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8173
+clean_install_test = "clean-install-epic-record-resolved"
+
+[[commands]]
+domain = "epic"
+verb = "verify"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8174
+clean_install_test = "clean-install-epic-verify"
+
+[[commands]]
+domain = "epic"
+verb = "verify-completion"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8174
+clean_install_test = "clean-install-epic-verify-completion"
+
+[[commands]]
+domain = "epic"
+verb = "wire"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9112
+migration_issue = 9112
+clean_install_test = "clean-install-epic-wire"
+
+[[commands]]
+domain = "eval"
+verb = "research"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8500
+clean_install_test = "clean-install-eval-research"
+
+[[commands]]
+domain = "eval"
+verb = "validate-research-output"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8500
+clean_install_test = "clean-install-eval-validate-research-output"
+
+[[commands]]
+domain = "execution-issues"
+verb = "append"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8347
+clean_install_test = "clean-install-execution-issues-append"
+
+[[commands]]
+domain = "execution-issues"
+verb = "flush"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8347
+clean_install_test = "clean-install-execution-issues-flush"
+
+[[commands]]
+domain = "execution-issues"
+verb = "flush-safety-net"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8347
+clean_install_test = "clean-install-execution-issues-flush-safety-net"
+
+[[commands]]
+domain = "execution-issues"
+verb = "refresh"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8347
+clean_install_test = "clean-install-execution-issues-refresh"
+
+[[commands]]
+domain = "external-defaults"
+verb = "docs"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8107
+clean_install_test = "clean-install-external-defaults-docs"
+
+[[commands]]
+domain = "external-defaults"
+verb = "resolve-vendor"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8107
+clean_install_test = "clean-install-external-defaults-resolve-vendor"
+
+[[commands]]
+domain = "external-defaults"
+verb = "role"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8107
+clean_install_test = "clean-install-external-defaults-role"
+
+[[commands]]
+domain = "final-report"
+verb = "step18b"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8090
+clean_install_test = "clean-install-final-report-step18b"
+
+[[commands]]
+domain = "final-report"
+verb = "write"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8090
+clean_install_test = "clean-install-final-report-write"
+
+[[commands]]
+domain = "fluff-analysis"
+verb = "analyze"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8671
+clean_install_test = "clean-install-fluff-analysis-analyze"
+
+[[commands]]
+domain = "forked-repo"
+verb = "setup"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8798
+clean_install_test = "clean-install-forked-repo-setup"
+
+[[commands]]
+domain = "gantt"
+verb = "render"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8092
+
+[[commands]]
+domain = "generate"
+verb = "check"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-check"
+
+[[commands]]
+domain = "generate"
+verb = "code-reviewer-agent"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-code-reviewer-agent"
+
+[[commands]]
+domain = "generate"
+verb = "codex-implementer"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-codex-implementer"
+
+[[commands]]
+domain = "generate"
+verb = "cursor-implementer"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-cursor-implementer"
+
+[[commands]]
+domain = "generate"
+verb = "pre-rendered-reviewer-prompts"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-pre-rendered-reviewer-prompts"
+
+[[commands]]
+domain = "generate"
+verb = "reviewer-code-robustness-agent"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-reviewer-code-robustness-agent"
+
+[[commands]]
+domain = "generate"
+verb = "reviewer-correctness-agent"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-reviewer-correctness-agent"
+
+[[commands]]
+domain = "generate"
+verb = "reviewer-edge-cases-agent"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-reviewer-edge-cases-agent"
+
+[[commands]]
+domain = "generate"
+verb = "reviewer-plan-fidelity-agent"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-reviewer-plan-fidelity-agent"
+
+[[commands]]
+domain = "generate"
+verb = "reviewer-security-agent"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-reviewer-security-agent"
+
+[[commands]]
+domain = "generate"
+verb = "reviewer-security-structure-tests-agent"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-reviewer-security-structure-tests-agent"
+
+[[commands]]
+domain = "generate"
+verb = "reviewer-structure-agent"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-reviewer-structure-agent"
+
+[[commands]]
+domain = "generate"
+verb = "reviewer-testing-agent"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+clean_install_test = "clean-install-generate-reviewer-testing-agent"
+
+[[commands]]
+domain = "generate"
+verb = "topology-docs"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8100
+
+[[commands]]
+domain = "gh"
+verb = "agnix-ensure-label"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8344
+clean_install_test = "clean-install-gh-agnix-ensure-label"
+
+[[commands]]
+domain = "gh"
+verb = "agnix-issue"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8344
+clean_install_test = "clean-install-gh-agnix-issue"
+
+[[commands]]
+domain = "gh"
+verb = "remote-repo"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7676
+migration_issue = 7764
+clean_install_test = "clean-install-gh-remote-repo"
+
+[[commands]]
+domain = "gh"
+verb = "resolve-repo"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7676
+migration_issue = 7764
+clean_install_test = "clean-install-gh-resolve-repo"
+
+[[commands]]
+domain = "gh"
+verb = "run-logs"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7676
+migration_issue = 7765
+clean_install_test = "clean-install-gh-run-logs"
+
+[[commands]]
+domain = "gh"
+verb = "workflow-path"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7676
+migration_issue = 7765
+clean_install_test = "clean-install-gh-workflow-path"
+
+[[commands]]
+domain = "git"
+verb = "amend-add"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7735
+clean_install_test = "clean-install-git-amend-add"
+
+[[commands]]
+domain = "git"
+verb = "branch-info"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7734
+clean_install_test = "clean-install-git-branch-info"
+
+[[commands]]
+domain = "git"
+verb = "check-main-sync"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7758
+clean_install_test = "clean-install-git-check-main-sync"
+
+[[commands]]
+domain = "git"
+verb = "check-phantom-dirty"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7757
+clean_install_test = "clean-install-git-check-phantom-dirty"
+
+[[commands]]
+domain = "git"
+verb = "check-remote-branch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7734
+clean_install_test = "clean-install-git-check-remote-branch"
+
+[[commands]]
+domain = "git"
+verb = "checkout-ours"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7759
+clean_install_test = "clean-install-git-checkout-ours"
+
+[[commands]]
+domain = "git"
+verb = "clean-tree"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7756
+clean_install_test = "clean-install-git-clean-tree"
+
+[[commands]]
+domain = "git"
+verb = "commit"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7735
+clean_install_test = "clean-install-git-commit"
+
+[[commands]]
+domain = "git"
+verb = "conflict-files"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7756
+clean_install_test = "clean-install-git-conflict-files"
+
+[[commands]]
+domain = "git"
+verb = "count-commits"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7734
+clean_install_test = "clean-install-git-count-commits"
+
+[[commands]]
+domain = "git"
+verb = "current-branch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7734
+clean_install_test = "clean-install-git-current-branch"
+
+[[commands]]
+domain = "git"
+verb = "phantom-probe"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7757
+clean_install_test = "clean-install-git-phantom-probe"
+
+[[commands]]
+domain = "git"
+verb = "rebase-abort"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7759
+clean_install_test = "clean-install-git-rebase-abort"
+
+[[commands]]
+domain = "git"
+verb = "rebase-skip"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7759
+clean_install_test = "clean-install-git-rebase-skip"
+
+[[commands]]
+domain = "git"
+verb = "show-stage"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7734
+clean_install_test = "clean-install-git-show-stage"
+
+[[commands]]
+domain = "git"
+verb = "snapshot-untracked"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7756
+clean_install_test = "clean-install-git-snapshot-untracked"
+
+[[commands]]
+domain = "git"
+verb = "stage"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7735
+clean_install_test = "clean-install-git-stage"
+
+[[commands]]
+domain = "git"
+verb = "sync-local-main"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7758
+clean_install_test = "clean-install-git-sync-local-main"
+
+[[commands]]
+domain = "hook"
+verb = "anti-read-poll"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8389
+clean_install_test = "clean-install-hook-anti-read-poll"
+
+[[commands]]
+domain = "hook"
+verb = "audit-edit-write"
+machine_stdout = false
+owner = "rust"
+planning_issue = 8935
+migration_issue = 8935
+clean_install_test = "clean-install-hook-audit-edit-write"
+
+[[commands]]
+domain = "hook"
+verb = "block-submodule-edit"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8934
+migration_issue = 8934
+clean_install_test = "clean-install-hook-block-submodule-edit"
+
+[[commands]]
+domain = "hook"
+verb = "cleanup-sessionstart"
+machine_stdout = false
+owner = "rust"
+planning_issue = 8935
+migration_issue = 8935
+clean_install_test = "clean-install-hook-cleanup-sessionstart"
+
+[[commands]]
+domain = "hook"
+verb = "deny-edit-write"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8934
+migration_issue = 8934
+clean_install_test = "clean-install-hook-deny-edit-write"
+
+[[commands]]
+domain = "hook"
+verb = "deny-run-in-background"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8934
+migration_issue = 8934
+clean_install_test = "clean-install-hook-deny-run-in-background"
+
+[[commands]]
+domain = "hook"
+verb = "sessionstart-health"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8935
+migration_issue = 8935
+clean_install_test = "clean-install-hook-sessionstart-health"
+
+[[commands]]
+domain = "hook"
+verb = "sessionstart-statusline"
+machine_stdout = false
+owner = "rust"
+planning_issue = 8935
+migration_issue = 8935
+clean_install_test = "clean-install-hook-sessionstart-statusline"
+
+[[commands]]
+domain = "hook"
+verb = "stop-fail-close"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8935
+migration_issue = 8935
+clean_install_test = "clean-install-hook-stop-fail-close"
+
+[[commands]]
+domain = "implement"
+verb = "checks-commit-route"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8611
+clean_install_test = "clean-install-implement-checks-commit-route"
+
+[[commands]]
+domain = "implement"
+verb = "checks-result-identity"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8614
+clean_install_test = "clean-install-implement-checks-result-identity"
+
+[[commands]]
+domain = "implement"
+verb = "checks-step5-resume"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8613
+clean_install_test = "clean-install-implement-checks-step5-resume"
+
+[[commands]]
+domain = "implement"
+verb = "cleanup"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8793
+clean_install_test = "clean-install-implement-cleanup"
+
+[[commands]]
+domain = "implement"
+verb = "clone-tag"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8609
+clean_install_test = "clean-install-implement-clone-tag"
+
+[[commands]]
+domain = "implement"
+verb = "code-flow-diagram"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8933
+clean_install_test = "clean-install-implement-code-flow-diagram"
+
+[[commands]]
+domain = "implement"
+verb = "commit"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8611
+clean_install_test = "clean-install-implement-commit"
+
+[[commands]]
+domain = "implement"
+verb = "commit-route"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8611
+clean_install_test = "clean-install-implement-commit-route"
+
+[[commands]]
+domain = "implement"
+verb = "kill-active-leg"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8623
+clean_install_test = "clean-install-implement-kill-active-leg"
+
+[[commands]]
+domain = "implement"
+verb = "normalize-coder-scout"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8609
+clean_install_test = "clean-install-implement-normalize-coder-scout"
+
+[[commands]]
+domain = "implement"
+verb = "preflight"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8609
+clean_install_test = "clean-install-implement-preflight"
+
+[[commands]]
+domain = "implement"
+verb = "recovery-paths"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8610
+clean_install_test = "clean-install-implement-recovery-paths"
+
+[[commands]]
+domain = "implement"
+verb = "run-dispatch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8623
+clean_install_test = "clean-install-implement-run-dispatch"
+
+[[commands]]
+domain = "implement"
+verb = "run-step-checks"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8610
+clean_install_test = "clean-install-implement-run-step-checks"
+
+[[commands]]
+domain = "implement"
+verb = "scope-disposition"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8612
+clean_install_test = "clean-install-implement-scope-disposition"
+
+[[commands]]
+domain = "implement"
+verb = "step-0-bootstrap"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8609
+clean_install_test = "clean-install-implement-step-0-bootstrap"
+
+[[commands]]
+domain = "implement"
+verb = "step-0-degraded-gate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8609
+clean_install_test = "clean-install-implement-step-0-degraded-gate"
+
+[[commands]]
+domain = "implement"
+verb = "step-16"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8791
+clean_install_test = "clean-install-implement-step-16"
+
+[[commands]]
+domain = "implement"
+verb = "step-16-16a"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8791
+clean_install_test = "clean-install-implement-step-16-16a"
+
+[[commands]]
+domain = "implement"
+verb = "step-16-17"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8791
+clean_install_test = "clean-install-implement-step-16-17"
+
+[[commands]]
+domain = "implement"
+verb = "step-17"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8791
+clean_install_test = "clean-install-implement-step-17"
+
+[[commands]]
+domain = "implement"
+verb = "step-18"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8614
+clean_install_test = "clean-install-implement-step-18"
+
+[[commands]]
+domain = "implement"
+verb = "step-18-gate-finalize"
+machine_stdout = true
+owner = "retired"
+planning_issue = 7681
+migration_issue = 7995
+
+[[commands]]
+domain = "implement"
+verb = "step-18-gate-logs-flush"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7995
+migration_issue = 8614
+clean_install_test = "clean-install-implement-step-18-gate-logs-flush"
+
+[[commands]]
+domain = "implement"
+verb = "step-19"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7995
+migration_issue = 8614
+clean_install_test = "clean-install-implement-step-19"
+
+[[commands]]
+domain = "implement"
+verb = "step-2-post-dispatch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8623
+clean_install_test = "clean-install-implement-step-2-post-dispatch"
+
+[[commands]]
+domain = "implement"
+verb = "step-5-resume"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8613
+clean_install_test = "clean-install-implement-step-5-resume"
+
+[[commands]]
+domain = "implement"
+verb = "step-5-review"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8613
+clean_install_test = "clean-install-implement-step-5-review"
+
+[[commands]]
+domain = "implement"
+verb = "step-6-entry"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8613
+clean_install_test = "clean-install-implement-step-6-entry"
+
+[[commands]]
+domain = "implement"
+verb = "step-7a"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8613
+clean_install_test = "clean-install-implement-step-7a"
+
+[[commands]]
+domain = "implement"
+verb = "step-8-oos-checkpoint"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8624
+clean_install_test = "clean-install-implement-step-8-oos-checkpoint"
+
+[[commands]]
+domain = "implement"
+verb = "step-8-seed-initial"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8624
+clean_install_test = "clean-install-implement-step-8-seed-initial"
+
+[[commands]]
+domain = "implement"
+verb = "step-8-ship"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8624
+clean_install_test = "clean-install-implement-step-8-ship"
+
+[[commands]]
+domain = "implement"
+verb = "step2-dispatch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8623
+clean_install_test = "clean-install-implement-step2-dispatch"
+
+[[commands]]
+domain = "implement-finalize"
+verb = "postbump"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8793
+clean_install_test = "clean-install-implement-finalize-postbump"
+
+[[commands]]
+domain = "implement-finalize"
+verb = "postmerge"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8793
+clean_install_test = "clean-install-implement-finalize-postmerge"
+
+[[commands]]
+domain = "implement-finalize"
+verb = "teardown"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8793
+clean_install_test = "clean-install-implement-finalize-teardown"
+
+[[commands]]
+domain = "issue"
+verb = "add-blocked-by"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8170
+clean_install_test = "clean-install-issue-add-blocked-by"
+
+[[commands]]
+domain = "issue"
+verb = "add-sub-issue"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8170
+clean_install_test = "clean-install-issue-add-sub-issue"
+
+[[commands]]
+domain = "issue"
+verb = "allocate-candidates"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8168
+clean_install_test = "clean-install-issue-allocate-candidates"
+
+[[commands]]
+domain = "issue"
+verb = "cleanup-failed"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8169
+clean_install_test = "clean-install-issue-cleanup-failed"
+
+[[commands]]
+domain = "issue"
+verb = "context"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8167
+
+[[commands]]
+domain = "issue"
+verb = "create-batch"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8946
+migration_issue = 8946
+clean_install_test = "clean-install-issue-create-batch"
+
+[[commands]]
+domain = "issue"
+verb = "create-one"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8169
+clean_install_test = "clean-install-issue-create-one"
+
+[[commands]]
+domain = "issue"
+verb = "fetch-issue-details"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8168
+clean_install_test = "clean-install-issue-fetch-issue-details"
+
+[[commands]]
+domain = "issue"
+verb = "governance-gate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8799
+clean_install_test = "clean-install-issue-governance-gate"
+
+[[commands]]
+domain = "issue"
+verb = "info"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8167
+clean_install_test = "clean-install-issue-info"
+
+[[commands]]
+domain = "issue"
+verb = "insert-signal-marker"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8171
+clean_install_test = "clean-install-issue-insert-signal-marker"
+
+[[commands]]
+domain = "issue"
+verb = "list-issues"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8168
+clean_install_test = "clean-install-issue-list-issues"
+
+[[commands]]
+domain = "issue"
+verb = "migration-audit"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8392
+clean_install_test = "clean-install-issue-migration-audit"
+
+[[commands]]
+domain = "issue"
+verb = "parse-input"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8168
+clean_install_test = "clean-install-issue-parse-input"
+
+[[commands]]
+domain = "issue"
+verb = "probe-blocker"
+machine_stdout = true
+owner = "rust"
+planning_issue = 9111
+migration_issue = 9111
+clean_install_test = "clean-install-issue-probe-blocker"
+
+[[commands]]
+domain = "issue"
+verb = "resolve-repo"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9111
+migration_issue = 9111
+clean_install_test = "clean-install-issue-resolve-repo"
+
+[[commands]]
+domain = "issue"
+verb = "search-implementing"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8927
+migration_issue = 8932
+clean_install_test = "clean-install-issue-search-implementing"
+
+[[commands]]
+domain = "issue"
+verb = "state"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8167
+clean_install_test = "clean-install-issue-state"
+
+[[commands]]
+domain = "issue"
+verb = "title-archival-jq"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8171
+clean_install_test = "clean-install-issue-title-archival-jq"
+
+[[commands]]
+domain = "issue"
+verb = "title-eligibility"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8171
+clean_install_test = "clean-install-issue-title-eligibility"
+
+[[commands]]
+domain = "issue"
+verb = "write-sentinel"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8169
+clean_install_test = "clean-install-issue-write-sentinel"
+
+[[commands]]
+domain = "kv"
+verb = "get"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8056
+clean_install_test = "clean-install-kv-get"
+
+[[commands]]
+domain = "learn-from-bugs"
+verb = "check-proposals"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8187
+clean_install_test = "clean-install-learn-from-bugs-check-proposals"
+
+[[commands]]
+domain = "learn-from-bugs"
+verb = "coverage-index"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8186
+clean_install_test = "clean-install-learn-from-bugs-coverage-index"
+
+[[commands]]
+domain = "learn-from-bugs"
+verb = "filing-deps"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8187
+clean_install_test = "clean-install-learn-from-bugs-filing-deps"
+
+[[commands]]
+domain = "learn-from-bugs"
+verb = "prepare"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8186
+clean_install_test = "clean-install-learn-from-bugs-prepare"
+
+[[commands]]
+domain = "learn-from-bugs"
+verb = "read-state"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8186
+clean_install_test = "clean-install-learn-from-bugs-read-state"
+
+[[commands]]
+domain = "learn-from-bugs"
+verb = "resolve-zones"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8186
+clean_install_test = "clean-install-learn-from-bugs-resolve-zones"
+
+[[commands]]
+domain = "learn-from-bugs"
+verb = "state-publish"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8187
+clean_install_test = "clean-install-learn-from-bugs-state-publish"
+
+[[commands]]
+domain = "learn-from-bugs"
+verb = "validate-report"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8187
+clean_install_test = "clean-install-learn-from-bugs-validate-report"
+
+[[commands]]
+domain = "learn-from-bugs"
+verb = "verify-origin"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8187
+clean_install_test = "clean-install-learn-from-bugs-verify-origin"
+
+[[commands]]
+domain = "learn-from-bugs"
+verb = "write-state"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8186
+clean_install_test = "clean-install-learn-from-bugs-write-state"
+
+[[commands]]
+domain = "lint"
+verb = "gitleaks"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8096
+clean_install_test = "clean-install-lint-gitleaks"
+
+[[commands]]
+domain = "merge"
+verb = "pr"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8788
+clean_install_test = "clean-install-merge-pr"
+
+[[commands]]
+domain = "merge"
+verb = "wait"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8788
+clean_install_test = "clean-install-merge-wait"
+
+[[commands]]
+domain = "mermaid"
+verb = "sanitize"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8837
+clean_install_test = "clean-install-mermaid-sanitize"
+
+[[commands]]
+domain = "named-block"
+verb = "write"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8171
+clean_install_test = "clean-install-named-block-write"
+
+[[commands]]
+domain = "object-store"
+verb = "gcs"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7676
+migration_issue = 7815
+clean_install_test = "clean-install-object-store-gcs"
+
+[[commands]]
+domain = "oos"
+verb = "disposition-checkpoint"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8178
+clean_install_test = "clean-install-oos-disposition-checkpoint"
+
+[[commands]]
+domain = "oos"
+verb = "disposition-gate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8178
+clean_install_test = "clean-install-oos-disposition-gate"
+
+[[commands]]
+domain = "oos"
+verb = "file"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8179
+clean_install_test = "clean-install-oos-file"
+
+[[commands]]
+domain = "oos"
+verb = "file-conflict-deps"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8178
+clean_install_test = "clean-install-oos-file-conflict-deps"
+
+[[commands]]
+domain = "oos"
+verb = "issue-cap"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8178
+clean_install_test = "clean-install-oos-issue-cap"
+
+[[commands]]
+domain = "oos"
+verb = "materialize-manifest"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8178
+clean_install_test = "clean-install-oos-materialize-manifest"
+
+[[commands]]
+domain = "oos"
+verb = "normalize-header"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8838
+
+[[commands]]
+domain = "oos"
+verb = "serialize"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8838
+
+[[commands]]
+domain = "plan"
+verb = "auto-fix-commands"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8576
+clean_install_test = "clean-install-plan-auto-fix-commands"
+
+[[commands]]
+domain = "plan"
+verb = "check-size"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8576
+clean_install_test = "clean-install-plan-check-size"
+
+[[commands]]
+domain = "plan"
+verb = "compose-goals-test"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8576
+clean_install_test = "clean-install-plan-compose-goals-test"
+
+[[commands]]
+domain = "plan"
+verb = "optional-trailers"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8576
+clean_install_test = "clean-install-plan-optional-trailers"
+
+[[commands]]
+domain = "plan"
+verb = "parse-commands"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8576
+clean_install_test = "clean-install-plan-parse-commands"
+
+[[commands]]
+domain = "plan"
+verb = "revise-waterfall"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8576
+clean_install_test = "clean-install-plan-revise-waterfall"
+
+[[commands]]
+domain = "plan"
+verb = "scope-paths"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8171
+clean_install_test = "clean-install-plan-scope-paths"
+
+[[commands]]
+domain = "plan"
+verb = "set-oversize-override"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8576
+clean_install_test = "clean-install-plan-set-oversize-override"
+
+[[commands]]
+domain = "plan"
+verb = "step1-log"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8579
+
+[[commands]]
+domain = "plan"
+verb = "validate"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8576
+clean_install_test = "clean-install-plan-validate"
+
+[[commands]]
+domain = "plan"
+verb = "validate-commands"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8576
+clean_install_test = "clean-install-plan-validate-commands"
+
+[[commands]]
+domain = "plan"
+verb = "validator-autofix"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8576
+clean_install_test = "clean-install-plan-validator-autofix"
+
+[[commands]]
+domain = "plan-block"
+verb = "read"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8171
+clean_install_test = "clean-install-plan-block-read"
+
+[[commands]]
+domain = "plan-block"
+verb = "strip-body"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8171
+clean_install_test = "clean-install-plan-block-strip-body"
+
+[[commands]]
+domain = "plan-block"
+verb = "write"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8171
+clean_install_test = "clean-install-plan-block-write"
+
+[[commands]]
+domain = "plan-receipt"
+verb = "refresh"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8799
+clean_install_test = "clean-install-plan-receipt-refresh"
+
+[[commands]]
+domain = "plan-review"
+verb = "await-loop-identity"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8835
+clean_install_test = "clean-install-plan-review-await-loop-identity"
+
+[[commands]]
+domain = "plan-review"
+verb = "continuation"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-continuation"
+
+[[commands]]
+domain = "plan-review"
+verb = "drift-baseline"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-drift-baseline"
+
+[[commands]]
+domain = "plan-review"
+verb = "emit"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8448
+clean_install_test = "clean-install-plan-review-emit"
+
+[[commands]]
+domain = "plan-review"
+verb = "emit-rejected"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8448
+clean_install_test = "clean-install-plan-review-emit-rejected"
+
+[[commands]]
+domain = "plan-review"
+verb = "filter-gate-b-skipped"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8448
+clean_install_test = "clean-install-plan-review-filter-gate-b-skipped"
+
+[[commands]]
+domain = "plan-review"
+verb = "finalize"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-finalize"
+
+[[commands]]
+domain = "plan-review"
+verb = "gate-b-counts"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8448
+clean_install_test = "clean-install-plan-review-gate-b-counts"
+
+[[commands]]
+domain = "plan-review"
+verb = "gate-b-dedup"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8448
+clean_install_test = "clean-install-plan-review-gate-b-dedup"
+
+[[commands]]
+domain = "plan-review"
+verb = "gate-b-finding-line"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8448
+clean_install_test = "clean-install-plan-review-gate-b-finding-line"
+
+[[commands]]
+domain = "plan-review"
+verb = "json-get-bool"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-json-get-bool"
+
+[[commands]]
+domain = "plan-review"
+verb = "normalize-status"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-normalize-status"
+
+[[commands]]
+domain = "plan-review"
+verb = "panel-dispatch"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8446
+clean_install_test = "clean-install-plan-review-panel-dispatch"
+
+[[commands]]
+domain = "plan-review"
+verb = "persist-accepted-audit"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8448
+clean_install_test = "clean-install-plan-review-persist-accepted-audit"
+
+[[commands]]
+domain = "plan-review"
+verb = "persist-retally-env"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-persist-retally-env"
+
+[[commands]]
+domain = "plan-review"
+verb = "persist-round-start-s"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-persist-round-start-s"
+
+[[commands]]
+domain = "plan-review"
+verb = "prelaunch-failure"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-prelaunch-failure"
+
+[[commands]]
+domain = "plan-review"
+verb = "preview"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-preview"
+
+[[commands]]
+domain = "plan-review"
+verb = "resume-state"
+machine_stdout = false
+owner = "rust"
+planning_issue = 8927
+migration_issue = 8930
+clean_install_test = "clean-install-plan-review-resume-state"
+
+[[commands]]
+domain = "plan-review"
+verb = "round-artifact-included"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-round-artifact-included"
+
+[[commands]]
+domain = "plan-review"
+verb = "round-revise-artifact-excluded"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-round-revise-artifact-excluded"
+
+[[commands]]
+domain = "plan-review"
+verb = "round-revise-artifact-included"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-round-revise-artifact-included"
+
+[[commands]]
+domain = "plan-review"
+verb = "run"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-run"
+
+[[commands]]
+domain = "plan-review"
+verb = "snapshot-pre-review"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8448
+clean_install_test = "clean-install-plan-review-snapshot-pre-review"
+
+[[commands]]
+domain = "plan-review"
+verb = "step3-entry"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-step3-entry"
+
+[[commands]]
+domain = "plan-review"
+verb = "step3-entry-preview"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-step3-entry-preview"
+
+[[commands]]
+domain = "plan-review"
+verb = "step3-entry-state"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-step3-entry-state"
+
+[[commands]]
+domain = "plan-review"
+verb = "step3-gate-b-bypass"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-step3-gate-b-bypass"
+
+[[commands]]
+domain = "plan-review"
+verb = "step3-mav"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8929
+clean_install_test = "clean-install-plan-review-step3-mav"
+
+[[commands]]
+domain = "plan-review"
+verb = "step3-review"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8927
+migration_issue = 8930
+clean_install_test = "clean-install-plan-review-step3-review"
+
+[[commands]]
+domain = "plan-review"
+verb = "step3-state"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-step3-state"
+
+[[commands]]
+domain = "plan-review"
+verb = "step35"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-step35"
+
+[[commands]]
+domain = "plan-review"
+verb = "step35-settle"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8585
+clean_install_test = "clean-install-plan-review-step35-settle"
+
+[[commands]]
+domain = "plan-review"
+verb = "step3b-tail"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8449
+clean_install_test = "clean-install-plan-review-step3b-tail"
+
+[[commands]]
+domain = "plan-review"
+verb = "tally"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8448
+clean_install_test = "clean-install-plan-review-tally"
+
+[[commands]]
+domain = "plan-review"
+verb = "teardown-loop-identity"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8835
+clean_install_test = "clean-install-plan-review-teardown-loop-identity"
+
+[[commands]]
+domain = "plan-review"
+verb = "voter-dispatch"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8446
+clean_install_test = "clean-install-plan-review-voter-dispatch"
+
+[[commands]]
+domain = "plan-review"
+verb = "write-loop-identity"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8835
+clean_install_test = "clean-install-plan-review-write-loop-identity"
+
+[[commands]]
+domain = "plugin"
+verb = "read-version"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7749
+clean_install_test = "clean-install-plugin-read-version"
+
+[[commands]]
+domain = "pr"
+verb = "body-update"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8790
+clean_install_test = "clean-install-pr-body-update"
+
+[[commands]]
+domain = "pr"
+verb = "checks"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8790
+clean_install_test = "clean-install-pr-checks"
+
+[[commands]]
+domain = "pr"
+verb = "closes-issue"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8790
+clean_install_test = "clean-install-pr-closes-issue"
+
+[[commands]]
+domain = "pr"
+verb = "compose-summary"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8789
+clean_install_test = "clean-install-pr-compose-summary"
+
+[[commands]]
+domain = "pr"
+verb = "create"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8790
+clean_install_test = "clean-install-pr-create"
+
+[[commands]]
+domain = "pr"
+verb = "create-branch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8790
+clean_install_test = "clean-install-pr-create-branch"
+
+[[commands]]
+domain = "progress"
+verb = "activate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8084
+clean_install_test = "clean-install-progress-activate"
+
+[[commands]]
+domain = "progress"
+verb = "cleanup"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8290
+clean_install_test = "clean-install-progress-cleanup"
+
+[[commands]]
+domain = "progress"
+verb = "clear"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8084
+clean_install_test = "clean-install-progress-clear"
+
+[[commands]]
+domain = "progress"
+verb = "deactivate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8084
+clean_install_test = "clean-install-progress-deactivate"
+
+[[commands]]
+domain = "progress"
+verb = "install-statusline"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8084
+clean_install_test = "clean-install-progress-install-statusline"
+
+[[commands]]
+domain = "progress"
+verb = "note"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8084
+clean_install_test = "clean-install-progress-note"
+
+[[commands]]
+domain = "progress"
+verb = "render-phase-detail"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8085
+clean_install_test = "clean-install-progress-render-phase-detail"
+
+[[commands]]
+domain = "progress"
+verb = "session-reset"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8084
+clean_install_test = "clean-install-progress-session-reset"
+
+[[commands]]
+domain = "progress"
+verb = "statusline"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8084
+clean_install_test = "clean-install-progress-statusline"
+
+[[commands]]
+domain = "progress"
+verb = "write-design-round-meta"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8085
+clean_install_test = "clean-install-progress-write-design-round-meta"
+
+[[commands]]
+domain = "progress"
+verb = "write-implement-round-meta"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8085
+clean_install_test = "clean-install-progress-write-implement-round-meta"
+
+[[commands]]
+domain = "push"
+verb = "branch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7760
+clean_install_test = "clean-install-push-branch"
+
+[[commands]]
+domain = "push"
+verb = "checkpoint-probe"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7762
+clean_install_test = "clean-install-push-checkpoint-probe"
+
+[[commands]]
+domain = "push"
+verb = "force"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7760
+clean_install_test = "clean-install-push-force"
+
+[[commands]]
+domain = "push"
+verb = "rebase"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7675
+migration_issue = 7762
+clean_install_test = "clean-install-push-rebase"
+
+[[commands]]
+domain = "rebalance-tests"
+verb = "run"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8343
+clean_install_test = "clean-install-rebalance-tests-run"
+
+[[commands]]
+domain = "redact"
+verb = "scrub-log-secrets"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8796
+clean_install_test = "clean-install-redact-scrub-log-secrets"
+
+[[commands]]
+domain = "redact"
+verb = "scrub-submodule-paths"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8796
+clean_install_test = "clean-install-redact-scrub-submodule-paths"
+
+[[commands]]
+domain = "redact"
+verb = "secrets"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8796
+clean_install_test = "clean-install-redact-secrets"
+
+[[commands]]
+domain = "redact"
+verb = "tmpdir-paths"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8796
+clean_install_test = "clean-install-redact-tmpdir-paths"
+
+[[commands]]
+domain = "rejected-analysis"
+verb = "finalize"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8504
+clean_install_test = "clean-install-rejected-analysis-finalize"
+
+[[commands]]
+domain = "rejected-analysis"
+verb = "ingest-verdict"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8503
+clean_install_test = "clean-install-rejected-analysis-ingest-verdict"
+
+[[commands]]
+domain = "rejected-analysis"
+verb = "prepare"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8503
+clean_install_test = "clean-install-rejected-analysis-prepare"
+
+[[commands]]
+domain = "rejected-analysis"
+verb = "record"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8504
+clean_install_test = "clean-install-rejected-analysis-record"
+
+[[commands]]
+domain = "release"
+verb = "asset-candidate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7747
+clean_install_test = "clean-install-release-asset-candidate"
+
+[[commands]]
+domain = "release"
+verb = "asset-run"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7751
+
+[[commands]]
+domain = "release"
+verb = "classify-bump"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7749
+clean_install_test = "clean-install-release-classify-bump"
+
+[[commands]]
+domain = "release"
+verb = "collect-assets"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7747
+clean_install_test = "clean-install-release-collect-assets"
+
+[[commands]]
+domain = "release"
+verb = "ensure-policy"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7751
+
+[[commands]]
+domain = "release"
+verb = "finish"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7752
+
+[[commands]]
+domain = "release"
+verb = "package-asset"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7747
+clean_install_test = "clean-install-release-package-asset"
+
+[[commands]]
+domain = "release"
+verb = "plugin-runtime"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7748
+clean_install_test = "clean-install-release-plugin-runtime"
+
+[[commands]]
+domain = "release"
+verb = "prepare"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7749
+clean_install_test = "clean-install-release-prepare"
+
+[[commands]]
+domain = "release"
+verb = "promote"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7752
+
+[[commands]]
+domain = "release"
+verb = "promote-latest"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7752
+
+[[commands]]
+domain = "release"
+verb = "reconcile-notes"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7749
+clean_install_test = "clean-install-release-reconcile-notes"
+
+[[commands]]
+domain = "release"
+verb = "set-version"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7750
+clean_install_test = "clean-install-release-set-version"
+
+[[commands]]
+domain = "release"
+verb = "stage"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7751
+
+[[commands]]
+domain = "release"
+verb = "validate-assets"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7747
+clean_install_test = "clean-install-release-validate-assets"
+
+[[commands]]
+domain = "release"
+verb = "validate-draft"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7751
+
+[[commands]]
+domain = "render"
+verb = "findings-view"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8556
+clean_install_test = "clean-install-render-findings-view"
+
+[[commands]]
+domain = "render"
+verb = "lane-status"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8556
+clean_install_test = "clean-install-render-lane-status"
+
+[[commands]]
+domain = "render"
+verb = "plan-review"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8837
+clean_install_test = "clean-install-render-plan-review"
+
+[[commands]]
+domain = "render"
+verb = "reviewer"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8556
+clean_install_test = "clean-install-render-reviewer"
+
+[[commands]]
+domain = "render"
+verb = "run-summary"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8839
+clean_install_test = "clean-install-render-run-summary"
+
+[[commands]]
+domain = "render"
+verb = "scope-anchor"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8836
+clean_install_test = "clean-install-render-scope-anchor"
+
+[[commands]]
+domain = "render"
+verb = "specialist"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8800
+clean_install_test = "clean-install-render-specialist"
+
+[[commands]]
+domain = "render"
+verb = "voter"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7686
+migration_issue = 8896
+clean_install_test = "clean-install-render-voter"
+
+[[commands]]
+domain = "repo"
+verb = "size"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8341
+clean_install_test = "clean-install-repo-size"
+
+[[commands]]
+domain = "report-tokens"
+verb = "analyze"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8088
+clean_install_test = "clean-install-report-tokens-analyze"
+
+[[commands]]
+domain = "research"
+verb = "banner"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8499
+clean_install_test = "clean-install-research-banner"
+
+[[commands]]
+domain = "research"
+verb = "render-findings-batch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8499
+clean_install_test = "clean-install-research-render-findings-batch"
+
+[[commands]]
+domain = "research"
+verb = "run-planner"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8499
+clean_install_test = "clean-install-research-run-planner"
+
+[[commands]]
+domain = "research"
+verb = "validate-citations"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8499
+clean_install_test = "clean-install-research-validate-citations"
+
+[[commands]]
+domain = "residual-bash"
+verb = "paths"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8387
+clean_install_test = "clean-install-residual-bash-paths"
+
+[[commands]]
+domain = "review"
+verb = "aggregate-findings"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8443
+clean_install_test = "clean-install-review-aggregate-findings"
+
+[[commands]]
+domain = "review"
+verb = "check-reviewer-failure-threshold"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8442
+clean_install_test = "clean-install-review-check-reviewer-failure-threshold"
+
+[[commands]]
+domain = "review"
+verb = "collect-findings"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8442
+clean_install_test = "clean-install-review-collect-findings"
+
+[[commands]]
+domain = "review"
+verb = "compose-findings"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8445
+clean_install_test = "clean-install-review-compose-findings"
+
+[[commands]]
+domain = "review"
+verb = "core"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8445
+clean_install_test = "clean-install-review-core"
+
+[[commands]]
+domain = "review"
+verb = "dispatch-panel"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8441
+clean_install_test = "clean-install-review-dispatch-panel"
+
+[[commands]]
+domain = "review"
+verb = "emit-tally"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8444
+clean_install_test = "clean-install-review-emit-tally"
+
+[[commands]]
+domain = "review"
+verb = "gather-context"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8440
+clean_install_test = "clean-install-review-gather-context"
+
+[[commands]]
+domain = "review"
+verb = "log-phase"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8444
+clean_install_test = "clean-install-review-log-phase"
+
+[[commands]]
+domain = "review"
+verb = "prune-nit-findings"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8443
+clean_install_test = "clean-install-review-prune-nit-findings"
+
+[[commands]]
+domain = "review"
+verb = "reviewer-prune"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8443
+clean_install_test = "clean-install-review-reviewer-prune"
+
+[[commands]]
+domain = "review"
+verb = "tally-code-votes"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8444
+clean_install_test = "clean-install-review-tally-code-votes"
+
+[[commands]]
+domain = "review-and-fix"
+verb = "apply-findings"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8451
+clean_install_test = "clean-install-review-and-fix-apply-findings"
+
+[[commands]]
+domain = "review-and-fix"
+verb = "await-loop-identity"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8792
+clean_install_test = "clean-install-review-and-fix-await-loop-identity"
+
+[[commands]]
+domain = "review-and-fix"
+verb = "check-changes"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8451
+clean_install_test = "clean-install-review-and-fix-check-changes"
+
+[[commands]]
+domain = "review-and-fix"
+verb = "commit-fixes"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8451
+clean_install_test = "clean-install-review-and-fix-commit-fixes"
+
+[[commands]]
+domain = "review-and-fix"
+verb = "normalize-status"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8451
+clean_install_test = "clean-install-review-and-fix-normalize-status"
+
+[[commands]]
+domain = "review-and-fix"
+verb = "step5"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8451
+clean_install_test = "clean-install-review-and-fix-step5"
+
+[[commands]]
+domain = "review-and-fix"
+verb = "teardown-loop-identity"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8792
+clean_install_test = "clean-install-review-and-fix-teardown-loop-identity"
+
+[[commands]]
+domain = "review-and-fix"
+verb = "write-loop-identity"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8792
+clean_install_test = "clean-install-review-and-fix-write-loop-identity"
+
+[[commands]]
+domain = "review-and-fix"
+verb = "write-pre-self-review-snapshot"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8451
+clean_install_test = "clean-install-review-and-fix-write-pre-self-review-snapshot"
+
+[[commands]]
+domain = "review-and-fix"
+verb = "write-rejected"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8451
+clean_install_test = "clean-install-review-and-fix-write-rejected"
+
+[[commands]]
+domain = "review-and-fix"
+verb = "write-self-review-tally"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8451
+clean_install_test = "clean-install-review-and-fix-write-self-review-tally"
+
+[[commands]]
+domain = "run-log"
+verb = "append"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8073
+clean_install_test = "clean-install-run-log-append"
+
+[[commands]]
+domain = "run-log"
+verb = "append-entry"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8073
+clean_install_test = "clean-install-run-log-append-entry"
+
+[[commands]]
+domain = "run-log"
+verb = "append-failure"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8073
+clean_install_test = "clean-install-run-log-append-failure"
+
+[[commands]]
+domain = "run-log"
+verb = "archive"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8079
+clean_install_test = "clean-install-run-log-archive"
+
+[[commands]]
+domain = "run-log"
+verb = "capture-transcript"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8078
+clean_install_test = "clean-install-run-log-capture-transcript"
+
+[[commands]]
+domain = "run-log"
+verb = "checkpoint"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7995
+migration_issue = 8078
+clean_install_test = "clean-install-run-log-checkpoint"
+
+[[commands]]
+domain = "run-log"
+verb = "cleanup-implement-logs"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8082
+clean_install_test = "clean-install-run-log-cleanup-implement-logs"
+
+[[commands]]
+domain = "run-log"
+verb = "cleanup-old-prefixes"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7957
+migration_issue = 7957
+clean_install_test = "clean-install-run-log-cleanup-old-prefixes"
+
+[[commands]]
+domain = "run-log"
+verb = "exists"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8073
+clean_install_test = "clean-install-run-log-exists"
+
+[[commands]]
+domain = "run-log"
+verb = "flush"
+machine_stdout = false
+owner = "retired"
+planning_issue = 7683
+migration_issue = 7995
+
+[[commands]]
+domain = "run-log"
+verb = "init"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8073
+clean_install_test = "clean-install-run-log-init"
+
+[[commands]]
+domain = "run-log"
+verb = "lifecycle-cancel"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7826
+migration_issue = 8077
+clean_install_test = "clean-install-run-log-lifecycle-cancel"
+
+[[commands]]
+domain = "run-log"
+verb = "lifecycle-early-return"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7826
+migration_issue = 8077
+clean_install_test = "clean-install-run-log-lifecycle-early-return"
+
+[[commands]]
+domain = "run-log"
+verb = "lifecycle-failure"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7826
+migration_issue = 8077
+clean_install_test = "clean-install-run-log-lifecycle-failure"
+
+[[commands]]
+domain = "run-log"
+verb = "lifecycle-finalize"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7826
+migration_issue = 8077
+clean_install_test = "clean-install-run-log-lifecycle-finalize"
+
+[[commands]]
+domain = "run-log"
+verb = "lifecycle-start"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7826
+migration_issue = 8077
+clean_install_test = "clean-install-run-log-lifecycle-start"
+
+[[commands]]
+domain = "run-log"
+verb = "manifest"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8072
+clean_install_test = "clean-install-run-log-manifest"
+
+[[commands]]
+domain = "run-log"
+verb = "materialize"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8079
+clean_install_test = "clean-install-run-log-materialize"
+
+[[commands]]
+domain = "run-log"
+verb = "migrate-layout"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8081
+clean_install_test = "clean-install-run-log-migrate-layout"
+
+[[commands]]
+domain = "run-log"
+verb = "prepare-terminal-snapshot"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7995
+migration_issue = 8078
+clean_install_test = "clean-install-run-log-prepare-terminal-snapshot"
+
+[[commands]]
+domain = "run-log"
+verb = "publish"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8080
+clean_install_test = "clean-install-run-log-publish"
+
+[[commands]]
+domain = "run-log"
+verb = "publish-breadcrumbs"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8074
+clean_install_test = "clean-install-run-log-publish-breadcrumbs"
+
+[[commands]]
+domain = "run-log"
+verb = "refresh"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8078
+clean_install_test = "clean-install-run-log-refresh"
+
+[[commands]]
+domain = "run-log"
+verb = "render-session-transcript"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8091
+clean_install_test = "clean-install-run-log-render-session-transcript"
+
+[[commands]]
+domain = "run-log"
+verb = "retro-fix-cursor"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8081
+clean_install_test = "clean-install-run-log-retro-fix-cursor"
+
+[[commands]]
+domain = "run-log"
+verb = "retro-v3-sweep"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8081
+clean_install_test = "clean-install-run-log-retro-v3-sweep"
+
+[[commands]]
+domain = "run-log"
+verb = "storage-preflight"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8076
+clean_install_test = "clean-install-run-log-storage-preflight"
+
+[[commands]]
+domain = "run-log"
+verb = "sync"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8080
+clean_install_test = "clean-install-run-log-sync"
+
+[[commands]]
+domain = "run-log"
+verb = "validate-run-id"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8071
+clean_install_test = "clean-install-run-log-validate-run-id"
+
+[[commands]]
+domain = "run-log"
+verb = "verify-completeness"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8073
+clean_install_test = "clean-install-run-log-verify-completeness"
+
+[[commands]]
+domain = "run-log"
+verb = "write"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8073
+clean_install_test = "clean-install-run-log-write"
+
+[[commands]]
+domain = "run-log"
+verb = "write-round"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8073
+clean_install_test = "clean-install-run-log-write-round"
+
+[[commands]]
+domain = "scope-anchor"
+verb = "design-handoff"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8836
+clean_install_test = "clean-install-scope-anchor-design-handoff"
+
+[[commands]]
+domain = "scope-anchor"
+verb = "relay-allowed"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8836
+clean_install_test = "clean-install-scope-anchor-relay-allowed"
+
+[[commands]]
+domain = "scope-anchor"
+verb = "retally-handoff"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8836
+clean_install_test = "clean-install-scope-anchor-retally-handoff"
+
+[[commands]]
+domain = "scope-anchor"
+verb = "validate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8836
+clean_install_test = "clean-install-scope-anchor-validate"
+
+[[commands]]
+domain = "scout"
+verb = "dynamic-archetypes"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8582
+clean_install_test = "clean-install-scout-dynamic-archetypes"
+
+[[commands]]
+domain = "scout"
+verb = "filter-manifest"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8582
+clean_install_test = "clean-install-scout-filter-manifest"
+
+[[commands]]
+domain = "scout"
+verb = "plan-archetypes"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7680
+migration_issue = 8582
+clean_install_test = "clean-install-scout-plan-archetypes"
+
+[[commands]]
+domain = "session"
+verb = "check-live-mutation-auth"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8059
+clean_install_test = "clean-install-session-check-live-mutation-auth"
+
+[[commands]]
+domain = "session"
+verb = "cleanup-tmpdir"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8057
+clean_install_test = "clean-install-session-cleanup-tmpdir"
+
+[[commands]]
+domain = "session"
+verb = "clear-implement-pointer"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8058
+clean_install_test = "clean-install-session-clear-implement-pointer"
+
+[[commands]]
+domain = "session"
+verb = "entry-gate"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8059
+clean_install_test = "clean-install-session-entry-gate"
+
+[[commands]]
+domain = "session"
+verb = "kill-background-processes"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8061
+clean_install_test = "clean-install-session-kill-background-processes"
+
+[[commands]]
+domain = "session"
+verb = "local-cleanup"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8068
+clean_install_test = "clean-install-session-local-cleanup"
+
+[[commands]]
+domain = "session"
+verb = "persist-run-flags"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8058
+clean_install_test = "clean-install-session-persist-run-flags"
+
+[[commands]]
+domain = "session"
+verb = "read-key"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8056
+clean_install_test = "clean-install-session-read-key"
+
+[[commands]]
+domain = "session"
+verb = "read-keys"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8056
+clean_install_test = "clean-install-session-read-keys"
+
+[[commands]]
+domain = "session"
+verb = "require-plugin-root"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8057
+clean_install_test = "clean-install-session-require-plugin-root"
+
+[[commands]]
+domain = "session"
+verb = "resolve-implement-tmpdir"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8057
+clean_install_test = "clean-install-session-resolve-implement-tmpdir"
+
+[[commands]]
+domain = "session"
+verb = "resolve-trusted-design-env"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8058
+clean_install_test = "clean-install-session-resolve-trusted-design-env"
+
+[[commands]]
+domain = "session"
+verb = "restore-finalize-state"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8058
+clean_install_test = "clean-install-session-restore-finalize-state"
+
+[[commands]]
+domain = "session"
+verb = "setup"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8057
+clean_install_test = "clean-install-session-setup"
+
+[[commands]]
+domain = "session"
+verb = "validate-design-tmpdir"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8057
+clean_install_test = "clean-install-session-validate-design-tmpdir"
+
+[[commands]]
+domain = "session"
+verb = "write-design-env"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8058
+clean_install_test = "clean-install-session-write-design-env"
+
+[[commands]]
+domain = "session"
+verb = "write-env"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8058
+clean_install_test = "clean-install-session-write-env"
+
+[[commands]]
+domain = "session"
+verb = "write-id"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8057
+clean_install_test = "clean-install-session-write-id"
+
+[[commands]]
+domain = "session"
+verb = "write-implement-env"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8058
+clean_install_test = "clean-install-session-write-implement-env"
+
+[[commands]]
+domain = "session"
+verb = "write-run-params"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8058
+clean_install_test = "clean-install-session-write-run-params"
+
+[[commands]]
+domain = "ship"
+verb = "governance-refresh"
+machine_stdout = true
+owner = "rust"
+planning_issue = 8993
+migration_issue = 8993
+clean_install_test = "clean-install-ship-governance-refresh"
+
+[[commands]]
+domain = "ship"
+verb = "normalize-assessment-handoff"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8622
+clean_install_test = "clean-install-ship-normalize-assessment-handoff"
+
+[[commands]]
+domain = "ship"
+verb = "pr"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8628
+clean_install_test = "clean-install-ship-pr"
+
+[[commands]]
+domain = "ship"
+verb = "pre-driver"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8622
+clean_install_test = "clean-install-ship-pre-driver"
+
+[[commands]]
+domain = "ship"
+verb = "pre-fix-rebase"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8622
+clean_install_test = "clean-install-ship-pre-fix-rebase"
+
+[[commands]]
+domain = "ship"
+verb = "reconcile-manual-merge"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8628
+clean_install_test = "clean-install-ship-reconcile-manual-merge"
+
+[[commands]]
+domain = "ship"
+verb = "route-exit"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8622
+clean_install_test = "clean-install-ship-route-exit"
+
+[[commands]]
+domain = "ship"
+verb = "seed-initial-state"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8621
+clean_install_test = "clean-install-ship-seed-initial-state"
+
+[[commands]]
+domain = "ship"
+verb = "write-result-env"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8621
+clean_install_test = "clean-install-ship-write-result-env"
+
+[[commands]]
+domain = "slack"
+verb = "issue-announce"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7678
+migration_issue = 8107
+clean_install_test = "clean-install-slack-issue-announce"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "chat-print"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8066
+clean_install_test = "clean-install-stall-recovery-chat-print"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "classify"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8065
+clean_install_test = "clean-install-stall-recovery-classify"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "clear-stall"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8064
+clean_install_test = "clean-install-stall-recovery-clear-stall"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "compose-report"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8066
+clean_install_test = "clean-install-stall-recovery-compose-report"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "dedup-tier-a-report"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8066
+clean_install_test = "clean-install-stall-recovery-dedup-tier-a-report"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "file-report"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8928
+clean_install_test = "clean-install-stall-recovery-file-report"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "init-attempts"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8065
+clean_install_test = "clean-install-stall-recovery-init-attempts"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "is-larch-dev-clone"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8064
+clean_install_test = "clean-install-stall-recovery-is-larch-dev-clone"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "lint"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8068
+clean_install_test = "clean-install-stall-recovery-lint"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "normalize-file-failure-report-env"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8065
+clean_install_test = "clean-install-stall-recovery-normalize-file-failure-report-env"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "normalize-issue-env"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8065
+clean_install_test = "clean-install-stall-recovery-normalize-issue-env"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "normalize-outcome"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8065
+clean_install_test = "clean-install-stall-recovery-normalize-outcome"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "populate-sensitive-corpus"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8066
+clean_install_test = "clean-install-stall-recovery-populate-sensitive-corpus"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "record-attempt"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8065
+clean_install_test = "clean-install-stall-recovery-record-attempt"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "record-escalation"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8065
+clean_install_test = "clean-install-stall-recovery-record-escalation"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "retry-policy"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8065
+clean_install_test = "clean-install-stall-recovery-retry-policy"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "seed-terminal-state"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8064
+clean_install_test = "clean-install-stall-recovery-seed-terminal-state"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "validate-terminal-state"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8064
+clean_install_test = "clean-install-stall-recovery-validate-terminal-state"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "validate-tier-b-public-file"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8064
+clean_install_test = "clean-install-stall-recovery-validate-tier-b-public-file"
+
+[[commands]]
+domain = "stall-recovery"
+verb = "validate-token"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8064
+clean_install_test = "clean-install-stall-recovery-validate-token"
+
+[[commands]]
+domain = "status"
+verb = "check"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7677
+migration_issue = 8067
+clean_install_test = "clean-install-status-check"
+
+[[commands]]
+domain = "test-shard"
+verb = "pack"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8099
+clean_install_test = "clean-install-test-shard-pack"
+
+[[commands]]
+domain = "test-shard"
+verb = "read-makefile"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8099
+clean_install_test = "clean-install-test-shard-read-makefile"
+
+[[commands]]
+domain = "test-shard"
+verb = "write-makefile"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8099
+clean_install_test = "clean-install-test-shard-write-makefile"
+
+[[commands]]
+domain = "timing"
+verb = "dump"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8083
+clean_install_test = "clean-install-timing-dump"
+
+[[commands]]
+domain = "timing"
+verb = "harness-mark"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8083
+clean_install_test = "clean-install-timing-harness-mark"
+
+[[commands]]
+domain = "timing"
+verb = "mark"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8083
+clean_install_test = "clean-install-timing-mark"
+
+[[commands]]
+domain = "timing"
+verb = "record-round"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8083
+clean_install_test = "clean-install-timing-record-round"
+
+[[commands]]
+domain = "timing"
+verb = "record-vendor-task"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8083
+clean_install_test = "clean-install-timing-record-vendor-task"
+
+[[commands]]
+domain = "timing"
+verb = "report"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8083
+clean_install_test = "clean-install-timing-report"
+
+[[commands]]
+domain = "timing"
+verb = "task-kinds"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8083
+clean_install_test = "clean-install-timing-task-kinds"
+
+[[commands]]
+domain = "timing"
+verb = "telemetry-mark"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7683
+migration_issue = 8083
+clean_install_test = "clean-install-timing-telemetry-mark"
+
+[[commands]]
+domain = "token"
+verb = "append-record"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8506
+clean_install_test = "clean-install-token-append-record"
+
+[[commands]]
+domain = "token"
+verb = "check-budget"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8797
+clean_install_test = "clean-install-token-check-budget"
+
+[[commands]]
+domain = "token"
+verb = "claude-source"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8557
+clean_install_test = "clean-install-token-claude-source"
+
+[[commands]]
+domain = "token"
+verb = "compute-pr-line-counts"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8797
+clean_install_test = "clean-install-token-compute-pr-line-counts"
+
+[[commands]]
+domain = "token"
+verb = "compute-pr-lines"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8797
+clean_install_test = "clean-install-token-compute-pr-lines"
+
+[[commands]]
+domain = "token"
+verb = "cost"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8507
+clean_install_test = "clean-install-token-cost"
+
+[[commands]]
+domain = "token"
+verb = "dump"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8506
+clean_install_test = "clean-install-token-dump"
+
+[[commands]]
+domain = "token"
+verb = "lane-report"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8506
+clean_install_test = "clean-install-token-lane-report"
+
+[[commands]]
+domain = "token"
+verb = "lane-write"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8506
+clean_install_test = "clean-install-token-lane-write"
+
+[[commands]]
+domain = "token"
+verb = "mark"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8506
+clean_install_test = "clean-install-token-mark"
+
+[[commands]]
+domain = "token"
+verb = "measure-cache-efficiency"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8508
+clean_install_test = "clean-install-token-measure-cache-efficiency"
+
+[[commands]]
+domain = "token"
+verb = "measure-checks-digest-savings"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8508
+clean_install_test = "clean-install-token-measure-checks-digest-savings"
+
+[[commands]]
+domain = "token"
+verb = "measure-md-cost"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8508
+clean_install_test = "clean-install-token-measure-md-cost"
+
+[[commands]]
+domain = "token"
+verb = "measure-ngram-duplication"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8508
+clean_install_test = "clean-install-token-measure-ngram-duplication"
+
+[[commands]]
+domain = "token"
+verb = "measure-panel-cost"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8508
+clean_install_test = "clean-install-token-measure-panel-cost"
+
+[[commands]]
+domain = "token"
+verb = "measure-realized-cost"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8508
+clean_install_test = "clean-install-token-measure-realized-cost"
+
+[[commands]]
+domain = "token"
+verb = "measure-references-heatmap"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8508
+clean_install_test = "clean-install-token-measure-references-heatmap"
+
+[[commands]]
+domain = "token"
+verb = "record-vendor"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8506
+clean_install_test = "clean-install-token-record-vendor"
+
+[[commands]]
+domain = "token"
+verb = "record-vendor-sidecar"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8506
+clean_install_test = "clean-install-token-record-vendor-sidecar"
+
+[[commands]]
+domain = "token"
+verb = "render-cost-line"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8507
+clean_install_test = "clean-install-token-render-cost-line"
+
+[[commands]]
+domain = "token"
+verb = "report"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8507
+clean_install_test = "clean-install-token-report"
+
+[[commands]]
+domain = "tracking"
+verb = "post-issue"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7681
+migration_issue = 8789
+clean_install_test = "clean-install-tracking-post-issue"
+
+[[commands]]
+domain = "tracking-issue"
+verb = "append-comment"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8346
+clean_install_test = "clean-install-tracking-issue-append-comment"
+
+[[commands]]
+domain = "tracking-issue"
+verb = "create-issue"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8346
+clean_install_test = "clean-install-tracking-issue-create-issue"
+
+[[commands]]
+domain = "tracking-issue"
+verb = "mark-false-positive"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8346
+clean_install_test = "clean-install-tracking-issue-mark-false-positive"
+
+[[commands]]
+domain = "tracking-issue"
+verb = "read"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8346
+clean_install_test = "clean-install-tracking-issue-read"
+
+[[commands]]
+domain = "tracking-issue"
+verb = "rename"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8346
+clean_install_test = "clean-install-tracking-issue-rename"
+
+[[commands]]
+domain = "tracking-issue"
+verb = "upsert-summary"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8346
+clean_install_test = "clean-install-tracking-issue-upsert-summary"
+
+[[commands]]
+domain = "triage"
+verb = "apply"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8172
+clean_install_test = "clean-install-triage-apply"
+
+[[commands]]
+domain = "triage"
+verb = "inspect"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8172
+clean_install_test = "clean-install-triage-inspect"
+
+[[commands]]
+domain = "triage"
+verb = "probe"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8172
+clean_install_test = "clean-install-triage-probe"
+
+[[commands]]
+domain = "untrusted"
+verb = "content-block"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8171
+clean_install_test = "clean-install-untrusted-content-block"
+
+[[commands]]
+domain = "untrusted"
+verb = "file-block"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8171
+clean_install_test = "clean-install-untrusted-file-block"
+
+[[commands]]
+domain = "untrusted"
+verb = "redact-stream"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8171
+clean_install_test = "clean-install-untrusted-redact-stream"
+
+[[commands]]
+domain = "untrusted"
+verb = "xml-escape-attr"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7682
+migration_issue = 8171
+clean_install_test = "clean-install-untrusted-xml-escape-attr"
+
+[[commands]]
+domain = "upgrade-larch"
+verb = "release-step7-root"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7753
+clean_install_test = "clean-install-upgrade-larch-release-step7-root"
+
+[[commands]]
+domain = "upgrade-larch"
+verb = "run"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7753
+clean_install_test = "clean-install-upgrade-larch-run"
+
+[[commands]]
+domain = "upgrade-larch"
+verb = "sparse-dirs"
+machine_stdout = true
+owner = "rust"
+planning_issue = 7674
+migration_issue = 7753
+clean_install_test = "clean-install-upgrade-larch-sparse-dirs"
+
+[[commands]]
+domain = "validate-merged"
+verb = "ingest-finder"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8505
+clean_install_test = "clean-install-validate-merged-ingest-finder"
+
+[[commands]]
+domain = "validate-merged"
+verb = "ingest-refuter"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8505
+clean_install_test = "clean-install-validate-merged-ingest-refuter"
+
+[[commands]]
+domain = "validate-merged"
+verb = "prepare"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8505
+clean_install_test = "clean-install-validate-merged-prepare"
+
+[[commands]]
+domain = "validate-merged"
+verb = "report"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8505
+clean_install_test = "clean-install-validate-merged-report"
+
+[[commands]]
+domain = "validate-merged"
+verb = "write-state"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8505
+clean_install_test = "clean-install-validate-merged-write-state"
+
+[[commands]]
+domain = "verify"
+verb = "main"
+machine_stdout = false
+owner = "retired"
+planning_issue = 8387
+migration_issue = 8387
+
+[[commands]]
+domain = "verify"
+verb = "skill-called"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7685
+migration_issue = 8387
+clean_install_test = "clean-install-verify-skill-called"
+
+[[commands]]
+domain = "voter-calibration"
+verb = "analyze"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7684
+migration_issue = 8672
+clean_install_test = "clean-install-voter-calibration-analyze"
+
+[[commands]]
+domain = "voter-calibration"
+verb = "snapshot"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8439
+clean_install_test = "clean-install-voter-calibration-snapshot"
+
+[[commands]]
+domain = "voting"
+verb = "accept-finding"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "ballot-parse"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "classify-result"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "code-review-classification-header"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+clean_install_test = "clean-install-voting-code-review-classification-header"
+
+[[commands]]
+domain = "voting"
+verb = "compose-tally-record"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8438
+clean_install_test = "clean-install-voting-compose-tally-record"
+
+[[commands]]
+domain = "voting"
+verb = "degraded-warning"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8438
+clean_install_test = "clean-install-voting-degraded-warning"
+
+[[commands]]
+domain = "voting"
+verb = "effective-judges"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8438
+clean_install_test = "clean-install-voting-effective-judges"
+
+[[commands]]
+domain = "voting"
+verb = "false-positive-match"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "file-line-regex"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "findings-classification-header"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+clean_install_test = "clean-install-voting-findings-classification-header"
+
+[[commands]]
+domain = "voting"
+verb = "is-security-block"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "panel-tier"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "parse-judge-vote"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "parse-rate-check"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+clean_install_test = "clean-install-voting-parse-rate-check"
+
+[[commands]]
+domain = "voting"
+verb = "parse-rate-diag-matches"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "parse-rate-retry"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+clean_install_test = "clean-install-voting-parse-rate-retry"
+
+[[commands]]
+domain = "voting"
+verb = "reviewer-for-block"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "scoreboard"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8438
+clean_install_test = "clean-install-voting-scoreboard"
+
+[[commands]]
+domain = "voting"
+verb = "split-ballot"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "tally-vote"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8438
+clean_install_test = "clean-install-voting-tally-vote"
+
+[[commands]]
+domain = "voting"
+verb = "vote-for-id"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8437
+
+[[commands]]
+domain = "voting"
+verb = "voter-status-block"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8438
+clean_install_test = "clean-install-voting-voter-status-block"
+
+[[commands]]
+domain = "voting"
+verb = "write-tally"
+machine_stdout = false
+owner = "rust"
+planning_issue = 7679
+migration_issue = 8438
+clean_install_test = "clean-install-voting-write-tally"
+
+[[commands]]
+domain = "implement-epic"
+verb = "start-run"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-start-run"
+
+[[commands]]
+domain = "implement-epic"
+verb = "draft"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-draft"
+
+[[commands]]
+domain = "implement-epic"
+verb = "split"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-split"
+
+[[commands]]
+domain = "implement-epic"
+verb = "step"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-step"
+
+[[commands]]
+domain = "implement-epic"
+verb = "set"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-set"
+
+[[commands]]
+domain = "implement-epic"
+verb = "add"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-add"
+
+[[commands]]
+domain = "implement-epic"
+verb = "next"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-next"
+
+[[commands]]
+domain = "implement-epic"
+verb = "brief"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-brief"
+
+[[commands]]
+domain = "implement-epic"
+verb = "log"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-log"
+
+[[commands]]
+domain = "implement-epic"
+verb = "deadline"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-deadline"
+
+[[commands]]
+domain = "implement-epic"
+verb = "record"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-record"
+
+[[commands]]
+domain = "implement-epic"
+verb = "check-worker"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-check-worker"
+
+[[commands]]
+domain = "implement-epic"
+verb = "round"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-round"
+
+[[commands]]
+domain = "implement-epic"
+verb = "round-post"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-round-post"
+
+[[commands]]
+domain = "implement-epic"
+verb = "round-fetch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-round-fetch"
+
+[[commands]]
+domain = "implement-epic"
+verb = "ci-wait"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-ci-wait"
+
+[[commands]]
+domain = "implement-epic"
+verb = "land"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-land"
+
+[[commands]]
+domain = "implement-epic"
+verb = "land-record"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-land-record"
+
+[[commands]]
+domain = "implement-epic"
+verb = "post-merge"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-post-merge"
+
+[[commands]]
+domain = "implement-epic"
+verb = "reformat-do"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-reformat-do"
+
+[[commands]]
+domain = "implement-epic"
+verb = "reformat-check"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-reformat-check"
+
+[[commands]]
+domain = "implement-epic"
+verb = "reformat-record"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-reformat-record"
+
+[[commands]]
+domain = "implement-epic"
+verb = "chore"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-chore"
+
+[[commands]]
+domain = "implement-epic"
+verb = "skill-record"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-skill-record"
+
+[[commands]]
+domain = "implement-epic"
+verb = "watch"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-watch"
+
+[[commands]]
+domain = "implement-epic"
+verb = "found"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-found"
+
+[[commands]]
+domain = "implement-epic"
+verb = "move"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-move"
+
+[[commands]]
+domain = "implement-epic"
+verb = "anomaly"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-anomaly"
+
+[[commands]]
+domain = "implement-epic"
+verb = "context"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-context"
+
+[[commands]]
+domain = "implement-epic"
+verb = "price"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-price"
+
+[[commands]]
+domain = "implement-epic"
+verb = "checkpoint"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-checkpoint"
+
+[[commands]]
+domain = "implement-epic"
+verb = "sync"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-sync"
+
+[[commands]]
+domain = "implement-epic"
+verb = "waiting-add"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-waiting-add"
+
+[[commands]]
+domain = "implement-epic"
+verb = "waiting-check"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-waiting-check"
+
+[[commands]]
+domain = "implement-epic"
+verb = "waiting-settle"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-waiting-settle"
+
+[[commands]]
+domain = "implement-epic"
+verb = "continuation"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-continuation"
+
+[[commands]]
+domain = "implement-epic"
+verb = "finish"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-finish"
+
+[[commands]]
+domain = "implement-epic"
+verb = "loop-start"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-loop-start"
+
+[[commands]]
+domain = "implement-epic"
+verb = "loop-end"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-loop-end"
+
+[[commands]]
+domain = "implement-epic"
+verb = "loop-answer"
+machine_stdout = false
+owner = "rust"
+planning_issue = 9096
+migration_issue = 9096
+clean_install_test = "clean-install-implement-epic-loop-answer"
+
+[[callers]]
+path = ".github/workflows/ci.yaml"
+kind = "ci"
+rust = ["checks contains-pins", "ci gitleaks-base", "ci rust-select", "ci rust-select-summary", "ci stage-main-cache-candidate", "ci stage-rust-policy-candidate", "release plugin-runtime"]
+
+[[callers]]
+path = ".github/workflows/main-cache-publication.yaml"
+kind = "ci"
+rust = ["ci promote-rust-policy-candidate", "ci verify-main-cache-candidate"]
+
+[[callers]]
+path = ".github/workflows/migration-governance.yaml"
+kind = "ci"
+rust = ["issue migration-audit", "tracking-issue upsert-summary"]
+
+[[callers]]
+path = ".github/workflows/rust-release-assets.yaml"
+kind = "ci"
+rust = ["release asset-candidate", "release collect-assets", "release package-asset", "release validate-assets"]
+
+[[callers]]
+path = ".pre-commit-config.yaml"
+kind = "ci"
+rust = ["checks run-relevant", "checks rust-clippy", "lint gitleaks"]
+
+[[callers]]
+path = "Makefile"
+kind = "ci"
+rust = ["checks rust-clippy", "eval research"]
+
+[[callers]]
+path = "agents/_implementer-base.md"
+kind = "agent"
+rust = ["checks run-relevant", "redact secrets"]
+
+[[callers]]
+path = "agents/ci-fixer.md"
+kind = "agent"
+rust = ["ci distill-log", "git checkout-ours", "git conflict-files", "git rebase-abort", "git rebase-skip", "git show-stage", "git stage", "push branch", "push rebase"]
+
+[[callers]]
+path = "agents/claude-implementer.md"
+kind = "agent"
+rust = ["push branch"]
+
+[[callers]]
+path = "agents/claude-self-reviewer.md"
+kind = "agent"
+rust = ["review-and-fix write-pre-self-review-snapshot"]
+
+[[callers]]
+path = "agents/code-reviewer.md"
+kind = "agent"
+rust = ["generate code-reviewer-agent"]
+
+[[callers]]
+path = "agents/reviewer-code-robustness.md"
+kind = "agent"
+rust = ["generate reviewer-code-robustness-agent"]
+
+[[callers]]
+path = "agents/reviewer-correctness.md"
+kind = "agent"
+rust = ["generate reviewer-correctness-agent"]
+
+[[callers]]
+path = "agents/reviewer-edge-cases.md"
+kind = "agent"
+rust = ["generate reviewer-edge-cases-agent"]
+
+[[callers]]
+path = "agents/reviewer-plan-fidelity.md"
+kind = "agent"
+rust = ["generate reviewer-plan-fidelity-agent"]
+
+[[callers]]
+path = "agents/reviewer-security-structure-tests.md"
+kind = "agent"
+rust = ["generate reviewer-security-structure-tests-agent"]
+
+[[callers]]
+path = "agents/reviewer-security.md"
+kind = "agent"
+rust = ["generate reviewer-security-agent"]
+
+[[callers]]
+path = "agents/reviewer-structure.md"
+kind = "agent"
+rust = ["generate reviewer-structure-agent"]
+
+[[callers]]
+path = "agents/reviewer-testing.md"
+kind = "agent"
+rust = ["generate reviewer-testing-agent"]
+
+[[callers]]
+path = "scripts/audit-edit-write.sh"
+kind = "script"
+rust = ["hook audit-edit-write"]
+
+[[callers]]
+path = "scripts/block-submodule-edit.sh"
+kind = "hook"
+rust = ["hook block-submodule-edit"]
+
+[[callers]]
+path = "scripts/cleanup-sessionstart.sh"
+kind = "hook"
+rust = ["hook cleanup-sessionstart"]
+
+[[callers]]
+path = "scripts/deny-edit-write.sh"
+kind = "script"
+rust = ["hook deny-edit-write"]
+
+[[callers]]
+path = "scripts/external-tool-registry.sh"
+kind = "script"
+rust = ["agent check-reviewers", "agent collect-results", "agent model-args", "agent run-external-agent", "implement step2-dispatch"]
+
+[[callers]]
+path = "scripts/hook-anti-read-poll.sh"
+kind = "hook"
+rust = ["hook anti-read-poll"]
+
+[[callers]]
+path = "scripts/hook-deny-run-in-background.sh"
+kind = "hook"
+rust = ["hook deny-run-in-background"]
+
+[[callers]]
+path = "scripts/pre-commit-bash-syntax.sh"
+kind = "script"
+rust = ["residual-bash paths"]
+
+[[callers]]
+path = "scripts/pre-commit-shellcheck.sh"
+kind = "script"
+rust = ["residual-bash paths"]
+
+[[callers]]
+path = "scripts/read-result-env.sh"
+kind = "script"
+rust = ["design read-result-env"]
+
+[[callers]]
+path = "scripts/sessionstart-health.sh"
+kind = "hook"
+rust = ["hook sessionstart-health"]
+
+[[callers]]
+path = "scripts/sessionstart-statusline.sh"
+kind = "hook"
+rust = ["hook sessionstart-statusline"]
+
+[[callers]]
+path = "skills/alias/SKILL.md"
+kind = "skill"
+rust = ["alias generate", "alias resolve-target", "checks run-relevant", "verify skill-called"]
+
+[[callers]]
+path = "skills/audit-epic/SKILL.md"
+kind = "skill"
+rust = ["gh resolve-repo", "issue resolve-repo", "run-log lifecycle-start", "session setup"]
+
+[[callers]]
+path = "skills/audit-implement-epic/SKILL.md"
+kind = "skill"
+rust = ["audit-implement-epic check", "audit-implement-epic collect", "audit-implement-epic rounds", "run-log lifecycle-start", "session setup"]
+
+[[callers]]
+path = "skills/block-issue/SKILL.md"
+kind = "skill"
+rust = ["block-issue add-blocked-by"]
+
+[[callers]]
+path = "skills/cleanup/SKILL.md"
+kind = "skill"
+rust = ["cleanup run"]
+
+[[callers]]
+path = "skills/combine-issues/SKILL.md"
+kind = "skill"
+rust = ["block-issue add-blocked-by", "combine-issues apply", "combine-issues close-eligible", "combine-issues close-sources", "combine-issues close-stale", "combine-issues fetch", "combine-issues fetch-deps", "combine-issues list-open", "combine-issues plan-audit", "combine-issues plan-inherited", "combine-issues prose-audit", "gh resolve-repo", "issue add-blocked-by", "issue search-implementing"]
+
+[[callers]]
+path = "skills/debate/SKILL.md"
+kind = "skill"
+rust = ["debate adjudicate", "debate adjudication-preview", "debate issue-prepare", "issue create-one", "run-log lifecycle-start", "session setup", "untrusted file-block"]
+
+[[callers]]
+path = "skills/deps/SKILL.md"
+kind = "skill"
+rust = ["block-issue add-blocked-by", "deps apply", "deps explicit-refs", "deps fetch", "deps plan", "deps resolve-repo", "deps write-proposals", "kv get", "session setup", "untrusted file-block"]
+
+[[callers]]
+path = "skills/design/SKILL.md"
+kind = "skill"
+rust = ["agent collect-results", "agent degraded-tools-gate", "architectural-guidelines read", "architectural-invariants read", "bgjob start", "bgjob wait", "design clarify", "design dialectic-gatec", "design dialectic-write-candidates", "design driver", "design file-oos-prepare", "design init-runparams", "design log-publish", "design parse-flags", "design pause-load", "design postplan-emit", "design prelude", "design publish", "design read-result-env", "design render-final-summary", "design route", "design step0-session", "design step2b-drafter", "design step2b-postplan", "design step2b5", "design step3-continuation-entry", "design step35-settle", "design step3b-entry", "design step5c", "difficulty render-rubric", "dirty-tree checkpoint", "mermaid sanitize", "named-block write", "plan check-size", "plan parse-commands", "plan-review continuation", "plan-review emit", "plan-review filter-gate-b-skipped", "plan-review finalize", "plan-review gate-b-dedup", "plan-review normalize-status", "plan-review panel-dispatch", "plan-review persist-accepted-audit", "plan-review preview", "plan-review run", "plan-review snapshot-pre-review", "plan-review step3-gate-b-bypass", "plan-review step3-mav", "plan-review step3-state", "plan-review tally", "review aggregate-findings", "run-log append-failure", "session write-run-params", "timing record-round"]
+
+[[callers]]
+path = "skills/design/references/approval-gates-explicit.md"
+kind = "skill"
+rust = ["plan-review gate-b-counts", "plan-review gate-b-finding-line"]
+
+[[callers]]
+path = "skills/design/references/approval-gates-gate-a.md"
+kind = "skill"
+rust = ["design render-gate"]
+
+[[callers]]
+path = "skills/design/references/approval-gates-gate-b.md"
+kind = "skill"
+rust = ["design postplan-emit", "design render-gate", "design step2b-postplan", "design step35-settle", "plan check-size", "plan revise-waterfall", "plan-review gate-b-counts", "plan-review gate-b-finding-line", "plan-review preview", "plan-review step3-mav"]
+
+[[callers]]
+path = "skills/design/references/approval-gates-gate-c.md"
+kind = "skill"
+rust = ["architectural-guidelines persist-design-assessment", "architectural-guidelines present-note", "architectural-invariants persist-design-assessment", "architectural-invariants present-note", "design dialectic-manual", "design read-result-env", "design render-gate", "design step35-settle", "plan-review filter-gate-b-skipped", "plan-review gate-b-dedup", "plan-review preview"]
+
+[[callers]]
+path = "skills/design/references/approval-gates.md"
+kind = "skill"
+rust = ["design render-gate", "design step2b-postplan", "design step35-settle", "design step5c", "plan revise-waterfall"]
+
+[[callers]]
+path = "skills/design/references/brainstorm.md"
+kind = "skill"
+rust = ["agent collect-results", "agent launch-review", "bgjob start", "bgjob wait", "dirty-tree checkpoint", "external-defaults role"]
+
+[[callers]]
+path = "skills/design/references/decompose-panel.md"
+kind = "skill"
+rust = ["decompose prepare", "design step5c", "epic verify-completion"]
+
+[[callers]]
+path = "skills/design/references/design-outline.md"
+kind = "skill"
+rust = ["architectural-guidelines present-note", "architectural-guidelines read", "architectural-invariants present-note", "architectural-invariants read", "design render-final-summary"]
+
+[[callers]]
+path = "skills/design/references/dialectic-clarifier.md"
+kind = "skill"
+rust = ["agent launch-claude-subprocess", "design dialectic-gatec", "design dialectic-write-candidates", "design step2b-postplan", "design step35-settle"]
+
+[[callers]]
+path = "skills/design/references/discussion-rounds.md"
+kind = "skill"
+rust = ["design step2b-postplan", "design step35-settle", "plan-review gate-b-dedup"]
+
+[[callers]]
+path = "skills/design/references/finalize-step5-failures.md"
+kind = "skill"
+rust = ["design failure-report", "design stage-terminal-state", "stall-recovery validate-terminal-state", "stall-recovery validate-token"]
+
+[[callers]]
+path = "skills/design/references/finalize-step5.md"
+kind = "skill"
+rust = ["architectural-invariants persist-design-assessment", "architectural-invariants present-note", "design file-oos-annotate", "design file-oos-prepare", "design read-result-env", "design render-final-summary", "design step5c", "issue add-blocked-by", "mermaid sanitize", "run-log append-failure"]
+
+[[callers]]
+path = "skills/design/references/flags.md"
+kind = "skill"
+rust = ["design parse-flags", "design postplan-emit", "design step5c", "plan check-size", "session write-run-params"]
+
+[[callers]]
+path = "skills/design/references/oos-step5b-dispatch.md"
+kind = "skill"
+rust = ["design step5b-prepare"]
+
+[[callers]]
+path = "skills/design/references/plan-review-runtime.md"
+kind = "skill"
+rust = ["agent launch-claude-review", "bgjob wait", "decompose panel-dispatch", "plan-review panel-dispatch", "plan-review run", "plan-review step3-entry-preview", "plan-review step3-mav", "plan-review voter-dispatch", "render plan-review", "render specialist", "render voter", "scout filter-manifest"]
+
+[[callers]]
+path = "skills/design/references/plan-review.md"
+kind = "skill"
+rust = ["render plan-review", "render voter"]
+
+[[callers]]
+path = "skills/design/references/sentinel-host-table.md"
+kind = "skill"
+rust = ["design pause-save", "design step5c", "plan-review step3-state"]
+
+[[callers]]
+path = "skills/design/references/settle-rc-dispatch.md"
+kind = "skill"
+rust = ["design settle-next-action", "design step2b-postplan", "design step35-settle", "plan set-oversize-override"]
+
+[[callers]]
+path = "skills/design/references/step2b-drafter-failsafe.md"
+kind = "skill"
+rust = ["design step2b-postplan"]
+
+[[callers]]
+path = "skills/design/references/step2b5-rc-handling.md"
+kind = "skill"
+rust = ["design step2b-postplan", "design step2b5", "plan check-size"]
+
+[[callers]]
+path = "skills/design/references/validator-failure.md"
+kind = "skill"
+rust = ["design step2b-postplan", "design step5c", "named-block write", "plan validator-autofix", "run-log append-failure"]
+
+[[callers]]
+path = "skills/design/scripts/check-plan-size.md"
+kind = "skill"
+rust = ["plan check-size", "plan optional-trailers", "plan-review emit"]
+
+[[callers]]
+path = "skills/design/scripts/design-clarify.md"
+kind = "skill"
+rust = ["design clarify"]
+
+[[callers]]
+path = "skills/design/scripts/design-step3-entry.md"
+kind = "skill"
+rust = ["design step3-entry"]
+
+[[callers]]
+path = "skills/design/scripts/design-step3-entry.sh"
+kind = "skill"
+rust = ["design step3-entry"]
+
+[[callers]]
+path = "skills/design/scripts/design-step3-review.md"
+kind = "skill"
+rust = ["bgjob adapt", "plan-review step3-review"]
+
+[[callers]]
+path = "skills/design/scripts/design-step3-review.sh"
+kind = "skill"
+rust = ["plan-review step3-review"]
+
+[[callers]]
+path = "skills/design/scripts/design-step35.md"
+kind = "skill"
+rust = ["design gate-b"]
+
+[[callers]]
+path = "skills/design/scripts/design-step35.sh"
+kind = "skill"
+rust = ["design gate-b"]
+
+[[callers]]
+path = "skills/design/scripts/design-step3b-tail.md"
+kind = "skill"
+rust = ["design step4-tail"]
+
+[[callers]]
+path = "skills/design/scripts/design-step3b-tail.sh"
+kind = "skill"
+rust = ["design step4-tail"]
+
+[[callers]]
+path = "skills/design/scripts/design-step5b-annotate.md"
+kind = "skill"
+rust = ["design step5b-annotate"]
+
+[[callers]]
+path = "skills/design/scripts/design-step5b-annotate.sh"
+kind = "skill"
+rust = ["design step5b-annotate"]
+
+[[callers]]
+path = "skills/design/scripts/design-step5b-prepare.md"
+kind = "skill"
+rust = ["design step5b-prepare"]
+
+[[callers]]
+path = "skills/design/scripts/design-step5b-prepare.sh"
+kind = "skill"
+rust = ["design step5b-prepare"]
+
+[[callers]]
+path = "skills/difficulty-calibration/SKILL.md"
+kind = "skill"
+rust = ["difficulty-calibration analyze"]
+
+[[callers]]
+path = "skills/epic/SKILL.md"
+kind = "skill"
+rust = ["epic gitlab-create", "epic gitlab-finish", "epic gitlab-prepare", "epic gitlab-resume", "epic gitlab-sync", "epic mark-in-flight", "epic mutate", "epic persist-proposal", "epic prepare", "epic reconcile-in-flight", "epic record-resolved", "epic verify", "epic wire", "session setup", "verify skill-called"]
+
+[[callers]]
+path = "skills/file-bug/SKILL.md"
+kind = "skill"
+rust = ["verify skill-called"]
+
+[[callers]]
+path = "skills/fluff-analysis/SKILL.md"
+kind = "skill"
+rust = ["fluff-analysis analyze"]
+
+[[callers]]
+path = "skills/implement-epic/SKILL.md"
+kind = "skill"
+rust = ["implement-epic loop-answer", "implement-epic loop-end", "implement-epic loop-start"]
+
+[[callers]]
+path = "skills/implement/SKILL.md"
+kind = "skill"
+rust = ["admission fork-env", "admission gate", "architectural-assessment materialize", "architectural-assessment submit", "bgjob wait", "bootstrap invoke", "checks lint-fix", "checks run-relevant", "ci distill-log", "ci main-health", "ci status", "ci wait", "diagrams upsert", "difficulty render-rubric", "difficulty write-record", "dirty-tree scope-check", "execution-issues refresh", "final-report step18b", "final-report write", "implement commit", "implement normalize-coder-scout", "implement preflight", "implement recovery-paths", "implement run-dispatch", "implement scope-disposition", "implement step-16-17", "implement step-17", "implement step-18-gate-logs-flush", "implement step-7a", "implement step-8-oos-checkpoint", "implement-finalize teardown", "merge pr", "oos file", "plan-block read", "plan-receipt refresh", "push branch", "push checkpoint-probe", "push rebase", "run-log append", "run-log append-entry", "session persist-run-flags", "session read-key", "session restore-finalize-state", "session setup", "session write-env", "ship governance-refresh", "ship normalize-assessment-handoff", "ship pre-driver", "ship pre-fix-rebase", "ship route-exit", "stall-recovery classify", "tracking post-issue", "tracking-issue upsert-summary", "voting write-tally"]
+
+[[callers]]
+path = "skills/implement/prompts/codex-implementer.md"
+kind = "skill"
+rust = ["agent launch-codex-implement", "checks run-relevant", "generate codex-implementer", "redact secrets"]
+
+[[callers]]
+path = "skills/implement/prompts/cursor-implementer.md"
+kind = "skill"
+rust = ["agent launch-cursor-implement", "checks run-relevant", "generate cursor-implementer", "redact secrets"]
+
+[[callers]]
+path = "skills/implement/references/architectural-guidelines-present.md"
+kind = "skill"
+rust = ["architectural-assessment materialize"]
+
+[[callers]]
+path = "skills/implement/references/architectural-invariants-present.md"
+kind = "skill"
+rust = ["architectural-assessment materialize"]
+
+[[callers]]
+path = "skills/implement/references/bootstrap-recovery.md"
+kind = "skill"
+rust = ["dirty-tree checkpoint"]
+
+[[callers]]
+path = "skills/implement/references/checks-repair-loop.md"
+kind = "skill"
+rust = ["bgjob wait", "checks fixer-evidence", "checks repair-loop", "checks self-edit-log", "implement checks-commit-route", "implement checks-step5-resume", "stall-recovery record-escalation"]
+
+[[callers]]
+path = "skills/implement/references/codex-manifest-schema.md"
+kind = "skill"
+rust = ["difficulty render-rubric", "implement step2-dispatch", "redact secrets"]
+
+[[callers]]
+path = "skills/implement/references/conflict-resolution.md"
+kind = "skill"
+rust = ["git rebase-abort", "push rebase"]
+
+[[callers]]
+path = "skills/implement/references/epic-partition.md"
+kind = "skill"
+rust = ["epic verify-completion"]
+
+[[callers]]
+path = "skills/implement/references/execution-issues-tracking.md"
+kind = "skill"
+rust = ["issue parse-input", "oos disposition-gate", "oos file", "oos file-conflict-deps", "oos issue-cap", "oos materialize-manifest", "run-log append-failure"]
+
+[[callers]]
+path = "skills/implement/references/extracted-script-registry.md"
+kind = "skill"
+rust = ["checks repair-loop", "implement checks-step5-resume", "implement step-16-17", "implement step-6-entry", "implement-finalize teardown", "pr closes-issue", "pr compose-summary"]
+
+[[callers]]
+path = "skills/implement/references/oos-pipeline.md"
+kind = "skill"
+rust = ["oos file"]
+
+[[callers]]
+path = "skills/implement/references/phantom-probe.md"
+kind = "skill"
+rust = ["git phantom-probe", "push checkpoint-probe"]
+
+[[callers]]
+path = "skills/implement/references/preflight-plan-audit.md"
+kind = "skill"
+rust = ["clarify comment-post", "clarify label", "clarify state", "implement preflight", "redact secrets"]
+
+[[callers]]
+path = "skills/implement/references/rebase-checkpoint-routing.md"
+kind = "skill"
+rust = ["git rebase-abort", "push checkpoint-probe", "push rebase"]
+
+[[callers]]
+path = "skills/implement/references/self-review.md"
+kind = "skill"
+rust = ["bgjob wait", "review-and-fix write-self-review-tally", "timing telemetry-mark"]
+
+[[callers]]
+path = "skills/implement/references/ship-pr-exit-matrix.md"
+kind = "skill"
+rust = ["execution-issues flush", "final-report write", "pr checks", "ship governance-refresh", "ship pre-driver", "ship pre-fix-rebase", "ship route-exit"]
+
+[[callers]]
+path = "skills/implement/references/ship-pr-oos-checkpoint-router.md"
+kind = "skill"
+rust = ["implement step-8-oos-checkpoint", "oos file"]
+
+[[callers]]
+path = "skills/implement/references/stall-recovery.md"
+kind = "skill"
+rust = ["bgjob wait", "checks lint-fix", "stall-recovery classify", "stall-recovery clear-stall", "stall-recovery dedup-tier-a-report", "stall-recovery init-attempts", "stall-recovery record-escalation", "stall-recovery seed-terminal-state", "stall-recovery validate-token"]
+
+[[callers]]
+path = "skills/implement/references/step18-logs-flush.md"
+kind = "skill"
+rust = ["implement step-18-gate-logs-flush"]
+
+[[callers]]
+path = "skills/implement/references/step2-dispatch.md"
+kind = "skill"
+rust = ["agent launch-codex-implement", "bgjob wait", "dirty-tree scope-check", "git commit", "implement commit", "implement normalize-coder-scout", "implement recovery-paths", "implement run-dispatch", "implement step2-dispatch", "plan scope-paths", "redact secrets", "run-log checkpoint", "token check-budget", "token mark"]
+
+[[callers]]
+path = "skills/implement/references/step2-main-health-fix.md"
+kind = "skill"
+rust = ["checks run-relevant", "ci main-health", "implement run-dispatch"]
+
+[[callers]]
+path = "skills/implement/references/step5-review-branches.md"
+kind = "skill"
+rust = ["bgjob wait", "implement clone-tag", "review tally-code-votes", "review-and-fix step5"]
+
+[[callers]]
+path = "skills/implement/scripts/flush-execution-issues.md"
+kind = "skill"
+rust = ["execution-issues flush"]
+
+[[callers]]
+path = "skills/implement/scripts/flush-execution-issues.sh"
+kind = "skill"
+rust = ["execution-issues flush"]
+
+[[callers]]
+path = "skills/implement/scripts/hook-stop-fail-close.sh"
+kind = "hook"
+rust = ["hook stop-fail-close"]
+
+[[callers]]
+path = "skills/implement/scripts/oos-disposition-checkpoint.md"
+kind = "skill"
+rust = ["implement step-8-oos-checkpoint", "oos disposition-checkpoint"]
+
+[[callers]]
+path = "skills/implement/scripts/oos-disposition-checkpoint.sh"
+kind = "skill"
+rust = ["oos disposition-checkpoint"]
+
+[[callers]]
+path = "skills/implement/scripts/oos-disposition-gate.md"
+kind = "skill"
+rust = ["oos disposition-gate"]
+
+[[callers]]
+path = "skills/implement/scripts/oos-disposition-gate.sh"
+kind = "skill"
+rust = ["oos disposition-gate"]
+
+[[callers]]
+path = "skills/implement/scripts/post-tracking-issue.sh"
+kind = "skill"
+rust = ["tracking post-issue"]
+
+[[callers]]
+path = "skills/implement/scripts/refresh-execution-issues.sh"
+kind = "skill"
+rust = ["execution-issues refresh"]
+
+[[callers]]
+path = "skills/implement/scripts/run-step-checks.md"
+kind = "skill"
+rust = ["bgjob wait", "checks run-relevant", "implement checks-result-identity"]
+
+[[callers]]
+path = "skills/implement/scripts/run-step-checks.sh"
+kind = "skill"
+rust = ["implement run-step-checks"]
+
+[[callers]]
+path = "skills/implement/scripts/step-0-bootstrap.md"
+kind = "skill"
+rust = ["admission fork-env", "bootstrap invoke"]
+
+[[callers]]
+path = "skills/implement/scripts/step-0-bootstrap.sh"
+kind = "skill"
+rust = ["implement step-0-bootstrap"]
+
+[[callers]]
+path = "skills/implement/scripts/step-0-degraded-gate.sh"
+kind = "skill"
+rust = ["implement step-0-degraded-gate"]
+
+[[callers]]
+path = "skills/implement/scripts/step-18.md"
+kind = "skill"
+rust = ["implement step-18-gate-logs-flush", "run-log prepare-terminal-snapshot"]
+
+[[callers]]
+path = "skills/implement/scripts/step-18.sh"
+kind = "skill"
+rust = ["implement step-18"]
+
+[[callers]]
+path = "skills/implement/scripts/step-19.md"
+kind = "skill"
+rust = ["implement step-19"]
+
+[[callers]]
+path = "skills/implement/scripts/step-19.sh"
+kind = "skill"
+rust = ["implement step-19"]
+
+[[callers]]
+path = "skills/implement/scripts/step-2-post-dispatch.md"
+kind = "skill"
+rust = ["implement step-2-post-dispatch"]
+
+[[callers]]
+path = "skills/implement/scripts/step-2-post-dispatch.sh"
+kind = "skill"
+rust = ["implement step-2-post-dispatch"]
+
+[[callers]]
+path = "skills/implement/scripts/step-5-resume.md"
+kind = "skill"
+rust = ["bgjob wait"]
+
+[[callers]]
+path = "skills/implement/scripts/step-5-resume.sh"
+kind = "skill"
+rust = ["implement step-5-resume"]
+
+[[callers]]
+path = "skills/implement/scripts/step-5-review.md"
+kind = "skill"
+rust = ["bgjob wait"]
+
+[[callers]]
+path = "skills/implement/scripts/step-5-review.sh"
+kind = "skill"
+rust = ["implement step-5-review"]
+
+[[callers]]
+path = "skills/implement/scripts/step-6-entry.md"
+kind = "skill"
+rust = ["bgjob wait", "implement checks-result-identity", "implement step-6-entry"]
+
+[[callers]]
+path = "skills/implement/scripts/step-6-entry.sh"
+kind = "skill"
+rust = ["implement step-6-entry"]
+
+[[callers]]
+path = "skills/implement/scripts/step-7a.md"
+kind = "skill"
+rust = ["diagrams upsert", "tracking-issue upsert-summary"]
+
+[[callers]]
+path = "skills/implement/scripts/step-7a.sh"
+kind = "skill"
+rust = ["implement step-7a"]
+
+[[callers]]
+path = "skills/implement/scripts/step-8-oos-checkpoint.md"
+kind = "skill"
+rust = ["oos disposition-checkpoint"]
+
+[[callers]]
+path = "skills/implement/scripts/step-8-oos-checkpoint.sh"
+kind = "skill"
+rust = ["implement step-8-oos-checkpoint"]
+
+[[callers]]
+path = "skills/implement/scripts/step-8-seed-initial.md"
+kind = "skill"
+rust = ["implement step-8-seed-initial"]
+
+[[callers]]
+path = "skills/implement/scripts/step-8-seed-initial.sh"
+kind = "skill"
+rust = ["implement step-8-seed-initial"]
+
+[[callers]]
+path = "skills/implement/scripts/step-8-ship.md"
+kind = "skill"
+rust = ["oos file"]
+
+[[callers]]
+path = "skills/implement/scripts/step-8-ship.sh"
+kind = "skill"
+rust = ["implement step-8-ship"]
+
+[[callers]]
+path = "skills/implement/scripts/step-architectural-guidelines-write-compose.md"
+kind = "skill"
+rust = ["architectural-guidelines write-compose-assessment"]
+
+[[callers]]
+path = "skills/implement/scripts/step-architectural-guidelines-write-compose.sh"
+kind = "skill"
+rust = ["architectural-guidelines write-compose-assessment"]
+
+[[callers]]
+path = "skills/implement/scripts/step-architectural-invariants-write-compose.md"
+kind = "skill"
+rust = ["architectural-invariants write-compose-assessment"]
+
+[[callers]]
+path = "skills/implement/scripts/step-architectural-invariants-write-compose.sh"
+kind = "skill"
+rust = ["architectural-invariants write-compose-assessment"]
+
+[[callers]]
+path = "skills/implement/scripts/write-final-report.md"
+kind = "skill"
+rust = ["audit-runs scan-run", "final-report write", "oos file", "run-log verify-completeness", "stall-recovery normalize-outcome"]
+
+[[callers]]
+path = "skills/implement/scripts/write-final-report.sh"
+kind = "skill"
+rust = ["final-report write"]
+
+[[callers]]
+path = "skills/issue/SKILL.md"
+kind = "skill"
+rust = ["issue add-blocked-by", "issue allocate-candidates", "issue cleanup-failed", "issue create-batch", "issue create-one", "issue fetch-issue-details", "issue list-issues", "issue parse-input", "issue probe-blocker", "issue resolve-repo", "issue write-sentinel", "oos file-conflict-deps", "session setup", "verify skill-called"]
+
+[[callers]]
+path = "skills/learn-from-bugs/SKILL.md"
+kind = "skill"
+rust = ["issue create-batch", "issue parse-input", "learn-from-bugs check-proposals", "learn-from-bugs filing-deps", "learn-from-bugs prepare", "learn-from-bugs resolve-zones", "learn-from-bugs state-publish", "learn-from-bugs validate-report", "oos file-conflict-deps"]
+
+[[callers]]
+path = "skills/pause/SKILL.md"
+kind = "skill"
+rust = ["design pause-save", "gh resolve-repo", "kv get"]
+
+[[callers]]
+path = "skills/rejected-analysis/SKILL.md"
+kind = "skill"
+rust = ["agent launch-review", "rejected-analysis finalize", "rejected-analysis ingest-verdict", "rejected-analysis prepare", "rejected-analysis record", "run-log sync", "verify skill-called"]
+
+[[callers]]
+path = "skills/report-tokens/SKILL.md"
+kind = "skill"
+rust = ["report-tokens analyze"]
+
+[[callers]]
+path = "skills/research/SKILL.md"
+kind = "skill"
+rust = ["agent degraded-tools-gate", "git branch-info", "render lane-status", "research banner", "research render-findings-batch", "research run-planner", "research validate-citations", "session cleanup-tmpdir", "session setup", "token lane-report", "token lane-write", "verify skill-called"]
+
+[[callers]]
+path = "skills/research/references/citation-validation-phase.md"
+kind = "skill"
+rust = ["research render-findings-batch", "research validate-citations"]
+
+[[callers]]
+path = "skills/research/references/critique-loop-phase.md"
+kind = "skill"
+rust = ["research validate-citations", "token lane-write"]
+
+[[callers]]
+path = "skills/research/references/eval-set.md"
+kind = "skill"
+rust = ["admission gate", "eval research", "plan-review run", "push rebase", "tracking-issue upsert-summary"]
+
+[[callers]]
+path = "skills/research/references/research-phase.md"
+kind = "skill"
+rust = ["agent collect-results", "agent launch-codex-exec", "bgjob start", "bgjob wait", "research banner", "research run-planner", "session cleanup-tmpdir", "token append-record", "token lane-write", "token record-vendor-sidecar"]
+
+[[callers]]
+path = "skills/research/references/validation-phase.md"
+kind = "skill"
+rust = ["agent collect-results", "agent cursor-auth-preflight", "agent cursor-wrap-prompt", "agent launch-codex-exec", "agent model-args", "agent run-external-agent", "bgjob start", "bgjob wait", "render reviewer", "research banner", "token append-record", "token lane-write", "token record-vendor-sidecar"]
+
+[[callers]]
+path = "skills/review-and-fix/SKILL.md"
+kind = "skill"
+rust = ["checks run-relevant", "redact scrub-submodule-paths", "review compose-findings", "review core", "review-and-fix apply-findings", "review-and-fix step5", "timing record-round"]
+
+[[callers]]
+path = "skills/review/SKILL.md"
+kind = "skill"
+rust = ["agent degraded-tools-gate", "agent dispatch-voters", "agent dispatch-waterfall", "agent launch-claude-subprocess", "checks run-relevant", "render specialist", "render voter", "review aggregate-findings", "review check-reviewer-failure-threshold", "review collect-findings", "review core", "review dispatch-panel", "review emit-tally", "review gather-context", "review log-phase", "review prune-nit-findings", "review reviewer-prune", "review tally-code-votes", "review-and-fix step5", "run-log capture-transcript", "run-log lifecycle-finalize", "run-log lifecycle-start", "run-log validate-run-id", "scout dynamic-archetypes", "session cleanup-tmpdir", "session setup", "token claude-source"]
+
+[[callers]]
+path = "skills/review/references/domain-rules.md"
+kind = "skill"
+rust = ["checks run-relevant"]
+
+[[callers]]
+path = "skills/review/references/heavy-worker.md"
+kind = "skill"
+rust = ["agent collect-results", "agent dispatch-voters", "dirty-tree checkpoint", "review tally-code-votes"]
+
+[[callers]]
+path = "skills/review/references/self-review.md"
+kind = "skill"
+rust = ["review emit-tally"]
+
+[[callers]]
+path = "skills/set-up-forked-open-source-repo/SKILL.md"
+kind = "skill"
+rust = ["forked-repo setup"]
+
+[[callers]]
+path = "skills/shared/bgjob-wait.md"
+kind = "skill"
+rust = ["bgjob start", "bgjob wait"]
+
+[[callers]]
+path = "skills/shared/external-reviewers.md"
+kind = "skill"
+rust = ["agent collect-results", "agent degraded-tools-gate", "agent launch-claude-review", "agent run-external-agent", "agent run-negotiation-round", "agent wait-reviewers"]
+
+[[callers]]
+path = "skills/shared/final-summary-emit.md"
+kind = "skill"
+rust = ["implement step-16-17", "implement step-18-gate-logs-flush"]
+
+[[callers]]
+path = "skills/shared/mermaid-safe-content.md"
+kind = "skill"
+rust = ["diagrams upsert", "mermaid sanitize"]
+
+[[callers]]
+path = "skills/shared/oos-acceptance-rubric.md"
+kind = "skill"
+rust = ["render voter"]
+
+[[callers]]
+path = "skills/shared/orchestrator-never.md"
+kind = "skill"
+rust = ["bgjob wait"]
+
+[[callers]]
+path = "skills/shared/review-acceptance-rubric.md"
+kind = "skill"
+rust = ["generate code-reviewer-agent", "generate pre-rendered-reviewer-prompts", "generate reviewer-code-robustness-agent", "generate reviewer-plan-fidelity-agent", "generate reviewer-security-structure-tests-agent", "render plan-review", "render specialist", "render voter"]
+
+[[callers]]
+path = "skills/shared/reviewer-templates.md"
+kind = "skill"
+rust = ["generate check"]
+
+[[callers]]
+path = "skills/shared/run-lifecycle.md"
+kind = "skill"
+rust = ["run-log lifecycle-start"]
+
+[[callers]]
+path = "skills/shared/session-setup-output.md"
+kind = "skill"
+rust = ["session setup"]
+
+[[callers]]
+path = "skills/shared/skill-design-principles.md"
+kind = "skill"
+rust = ["push rebase"]
+
+[[callers]]
+path = "skills/shared/subskill-invocation.md"
+kind = "skill"
+rust = ["alias generate", "checks run-relevant", "session setup", "verify skill-called"]
+
+[[callers]]
+path = "skills/shared/topology.tsv"
+kind = "skill"
+rust = ["plan-review panel-dispatch"]
+
+[[callers]]
+path = "skills/shared/voting-protocol.md"
+kind = "skill"
+rust = ["agent dispatch-voters", "agent launch-codex-exec", "oos file", "plan-review tally", "plan-review voter-dispatch", "render voter", "review tally-code-votes", "voting code-review-classification-header", "voting findings-classification-header"]
+
+[[callers]]
+path = "skills/status/SKILL.md"
+kind = "skill"
+rust = ["status check"]
+
+[[callers]]
+path = "skills/triage/SKILL.md"
+kind = "skill"
+rust = ["issue list-issues", "issue title-eligibility", "triage apply", "triage inspect", "triage probe", "untrusted file-block", "verify skill-called"]
+
+[[callers]]
+path = "skills/upgrade-larch/SKILL.md"
+kind = "skill"
+rust = ["upgrade-larch run"]
+
+[[callers]]
+path = "skills/voter-calibration/SKILL.md"
+kind = "skill"
+rust = ["voter-calibration analyze"]

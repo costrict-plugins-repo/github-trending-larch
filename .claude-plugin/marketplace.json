@@ -1,0 +1,21 @@
+{
+  "name": "larch-local",
+  "description": "Marketplace for the larch Claude Code plugin.",
+  "owner": {
+    "name": "Sergey Zhupanov",
+    "email": "zhupanov@yahoo.com"
+  },
+  "plugins": [
+    {
+      "name": "larch",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/zhupanov/larch.git",
+        "path": "plugin",
+        "ref": "stable"
+      },
+      "description": "Multi-agent workflow automation for Claude Code: design, code review, implementation, PR automation, `/deps` issue dependency audits, and `/file-bug` issue-report filing with collaborative reviewers (Claude subagents + Codex + Cursor).",
+      "category": "development"
+    }
+  ]
+}

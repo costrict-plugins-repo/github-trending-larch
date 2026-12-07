@@ -1,0 +1,1006 @@
+[lint]
+# Rule configuration preserving larch strictness that agent-lint now owns
+# after the local linters were retired (issue #7553). The 200-char skill
+# description cap mirrors the retired `lint skill-description-length`; the
+# inline-path-prefixes mirror the retired `lint doc-pointer-paths` approved
+# prefix set so D005 validates the same Tier-1 doc path pointers.
+desc-truncated-max-chars = 200
+error = ["S021", "G009", "G010", "G011"]
+claude-import-path-budgets = { "AGENTS.md" = 89, "KARPATHY_CLAUDE.md" = 54, "BASH_AUTHORING.md" = 115 }
+inline-path-prefixes = [
+  "skills/",
+  "scripts/",
+  "docs/",
+  "hooks/",
+  "agents/",
+  ".claude/",
+  ".claude-plugin/",
+  ".github/",
+]
+# G010/G011 scan this explicit portability inventory regardless of broad
+# excludes. crates/larch-lint/tests/agent_lint_script_inventory.rs enforces
+# inclusion of every residual Bash path.
+script-inventory = "scripts/agent-lint-script-inventory.txt"
+suppress = [
+  # A007 reports one repository-wide count mismatch between agent files and
+  # `## Reviewer` sections in skills/shared/reviewer-templates.md. Several
+  # non-reviewer agents intentionally have no reviewer template. The diagnostic
+  # is pathless, so a file override cannot represent this exception. Generated
+  # reviewer checks and the focus-area enum guard cover template drift.
+  "template-count-mismatch",
+]
+
+# scripts/audit-edit-write.sh is the dev-only opt-in PostToolUse audit hook.
+# It is structurally referenced from docs/dev-hook-audit.md,
+# scripts/audit-edit-write.md, and
+# docs/security/artifacts-redaction-and-publication.md, but NOT
+# from hooks/hooks.json or .claude/settings.json by design (issue #155:
+# contributors opt in locally via gitignored .claude/settings.local.json).
+# agent-lint's G004/dead-script rule only scans SKILL.md / CLAUDE.md /
+# hooks.json / settings.json for invocation refs and does not follow CLAUDE.md
+# @-imports, so this script would be false-flagged.
+# Excluded here rather than force-registered to preserve the dev-only opt-in
+# contract.
+#
+# scripts/test-anti-halt-banners.sh is the regression harness for the
+# anti-halt continuation banner (closes #177). The harness asserts banner
+# presence in four orchestrator SKILL.md files (implement, review,
+# alias, research) and absence in two pure-delegator SKILL.md files (im, imaq).
+# It is structurally referenced from Makefile (test-anti-halt target) and
+# skills/shared/subskill-invocation.md (normative scope-list source),
+# matching the same Makefile-only pattern as the other test-* harnesses above.
+#
+# scripts/test-anti-improvised-wakeup.sh is the regression harness for the
+# project-wide guard against improvised ScheduleWakeup calls outside
+# skill-script direction. It is structurally referenced from Makefile
+# (test-anti-improvised-wakeup target) and
+# scripts/test-anti-improvised-wakeup.md (sibling contract), matching the
+# same Makefile-only pattern as the other test-* harnesses above. Both the
+# .sh and the .md are excluded below.
+#
+# scripts/test-subskill-anchors.sh is the regression harness for every
+# `<path>/SKILL.md § <heading>` citation in skills/shared/subskill-invocation.md
+# (closes #236). The harness enforces heading-anchor resolution against the
+# referenced SKILL.md files — a contract orthogonal to the invocation-wording
+# contract enforced by the pinned `agent-lint` rule S058. It is referenced
+# only from Makefile (test-subskill-anchors target) and
+# scripts/test-subskill-anchors.md (sibling contract), matching the same
+# Makefile-only pattern as the other test-* harnesses above.
+#
+# make test-implement-structure is the structural regression harness
+# for skills/implement/SKILL.md and skills/implement/references/ invariants
+# (closes #234). Companion to scripts/test-implement-rebase-macro.sh: the
+# macro harness owns Rebase Checkpoint Macro placement/registry mechanics,
+# this harness owns top-level section headings (Load-Bearing Invariants /
+# NEVER List / Rebase Checkpoint Macro), the MANDATORY ↔ reference-file
+# binding, the CI-parity focus-area enum check, and the no-`see Step N
+# below|above` invariant in references/*.md. The cross-skill Consumer/
+# Contract/When-to-load header-triplet invariant moved out of this harness
+# as of #308 — see scripts/test-references-headers.sh below. It is
+# referenced only from Makefile (test-implement-structure target), matching the
+# same Makefile-only pattern as the other test-* harnesses above.
+#
+# scripts/test-references-headers.sh is the cross-skill structural
+# regression guard for the progressive-disclosure reference header triplet
+# (closes #308). Scans every skills/*/references/*.md (flat glob, no
+# nested references/** descent) and asserts each file contains the
+# **Consumer**:, **Contract**:, and **When to load**: headers matched as
+# anchored line-start patterns (to avoid false-passes on prose or fenced-
+# code examples). Owns the triplet invariant formerly held by
+# make test-implement-structure assertion (8). Companion to
+# make test-implement-structure (/implement-specific topology) and
+# make test-research-structure (stricter
+# /research-local first-20-lines tightening layered on top of this global
+# presence check). Referenced
+# only from Makefile (test-references-headers target) and
+# scripts/test-references-headers.md (sibling contract), matching the
+# same Makefile-only pattern as the other test-* harnesses above.
+#
+# scripts/test-orchestrator-scope-sync.sh is the cross-validation harness
+# (closes #285) that asserts exact set equality between the ORCHESTRATORS /
+# DELEGATORS arrays in scripts/test-anti-halt-banners.sh and the bulleted
+# scope lists under "### Scope list" in skills/shared/subskill-invocation.md.
+# Referenced only from Makefile (test-orchestrator-scope-sync target) and
+# scripts/test-orchestrator-scope-sync.md (sibling contract); matches the
+# Makefile-only pattern as the other harnesses above.
+#
+# scripts/test-quick-mode-docs-sync.sh is the cross-validation harness
+# (closes #370) that asserts the public /implement --quick description in
+# README.md, docs/review-agents.md, and docs/workflow-lifecycle.md stays
+# aligned with the normative contract in skills/implement/SKILL.md Step 5
+# (up to 7 rounds, Cursor → Codex → Claude fallback chain, no voting panel).
+# Also pins the literal `--design-only` substring in README.md, docs/skills.md,
+# docs/workflow-lifecycle.md, and skills/implement/SKILL.md so flag rename or
+# removal in any of those four files is caught at the source (Round 2 #984 / FINDING_H).
+# Referenced only from Makefile (test-quick-mode-docs-sync target) and
+# scripts/test-quick-mode-docs-sync.md (sibling contract); matches the
+# Makefile-only pattern as the other harnesses above.
+#
+# scripts/test-implement-step2-routing.sh is the structural regression harness
+# for /implement Step 2 omitted-coder routing and /design diff-lines export.
+# Referenced only from Makefile
+# (test-implement-step2-routing target) and
+# scripts/test-implement-step2-routing.md (sibling contract); matches the
+# Makefile-only pattern as the other test-* harnesses above.
+#
+# make test-research-structure is the structural regression harness
+# for skills/research/SKILL.md and skills/research/references/ invariants
+# (2-reference progressive-disclosure topology introduced by the /research
+# refactor). Companion to make test-design-structure and
+# make test-implement-structure: this harness owns the /research
+# MANDATORY ↔ reference-file binding (research-phase.md, validation-phase.md),
+# the reciprocal "Do NOT load" guards on each MANDATORY line, the
+# Consumer/Contract/When-to-load reference header triplet, the
+# RESEARCH_PROMPT_BASELINE byte pin (post-#508 rename of RESEARCH_PROMPT;
+# the same `grep -F "RESEARCH_PROMPT"` substring also matches the four angle
+# prompt names ARCH/EDGE/EXT/SEC), and the validation XML wrapper tag pins. It is
+# referenced only from Makefile (test-research-structure target), matching the
+# same Makefile-only pattern as the other test-* harnesses above.
+#
+# make test-review-structure is the structural regression harness for
+# skills/review/SKILL.md and skills/review/references/ invariants (closes
+# #306). Companion to make test-design-structure,
+# make test-implement-structure, and make test-research-structure:
+# this harness owns the /review MANDATORY ↔ reference-file binding
+# (bidirectional orphan detection via filesystem enumeration; baseline pair
+# domain-rules.md and voting.md), the CI-parity focus-area enum check
+# mirroring the agent-sync UNQUOTED_FILES loop, the anti-halt banner and
+# micro-reminder substring pins (intentional overlap with
+# scripts/test-anti-halt-banners.sh for single-file fail locality, matching
+# the make test-implement-structure precedent), and the /review native
+# 2-line reference header schema (**Consumer**: and **Binding convention**:
+# in the first 20 lines — deliberately NOT the /implement
+# Consumer/Contract/When-to-load triplet). It is referenced only from
+# Makefile (test-review-structure target), matching the same
+# Makefile-only pattern as the other test-* harnesses above.
+#
+exclude = [
+  # plugin/ is ignored runtime projection output. Scan the canonical paths
+  # once; release plugin-runtime --output generates the projection.
+  "plugin/**",
+  # Temporary reachability stopgap for inventories removed from
+  # skills/design/SKILL.md and skills/implement/SKILL.md. These excludes
+  # replace reachability-only anchors until zhupanov/agent-lint#106 ships
+  # and larch bumps agent-lint. Detection is intentionally degraded for
+  # these paths.
+  # Remove this block after that agent-lint upgrade restores real reachability.
+  "skills/design/scripts/design-clarify.md",
+  "skills/design/scripts/design-step3-entry.sh",
+  "skills/design/scripts/design-step3-entry.md",
+  "skills/design/scripts/design-step3-review.sh",
+  "skills/design/scripts/design-step3-review.md",
+  "skills/design/scripts/test-step3-review-cap.sh",
+  "skills/design/scripts/test-step3-review-cap.md",
+  "skills/design/scripts/design-step35.sh",
+  "skills/design/scripts/design-step35.md",
+  "skills/design/scripts/design-step3b-tail.sh",
+  "skills/design/scripts/design-step3b-tail.md",
+  "skills/design/scripts/design-step5b-annotate.sh",
+  "skills/design/scripts/design-step5b-annotate.md",
+  "skills/design/scripts/design-step5b-prepare.sh",
+  "skills/design/scripts/design-step5b-prepare.md",
+  "skills/design/scripts/design-step5c.md",
+  "skills/implement/scripts/step-7a.sh",
+  # Delegation smoke for step-7a.sh; behavioral authority is
+  # crates/larch-cli/src/implement_review_commands.rs.
+  # Makefile smoke leaf: step-7a-bash-harness.
+  "skills/implement/scripts/test-step-7a.sh",
+  "skills/implement/scripts/flush-execution-issues.sh",
+  # Delegation smoke for flush-execution-issues.sh; behavioral authority is
+  # the Rust execution_issue_commands unit and process-contract suites.
+  "skills/implement/scripts/test-flush-execution-issues.sh",
+  "skills/implement/scripts/oos-disposition-checkpoint.sh",
+  "skills/implement/scripts/oos-disposition-gate.sh",
+  # Delegation smoke for oos-disposition-gate.sh; behavioral authority is
+  # crates/larch-cli/src/oos_commands.rs.
+  "skills/implement/scripts/test-oos-disposition-gate.sh",
+  # Sibling .md contracts plus the step-8 OOS checkpoint pair for the
+  # OOS/flush execution-issues family above. Their reachability anchors were
+  # removed from skills/implement/SKILL.md in the same slim pass; step-8-oos-
+  # checkpoint.sh stays live-referenced (SKILL.md Step 8 fence) so only its .md
+  # sibling and the test-* harnesses are orphaned here.
+  "skills/implement/scripts/flush-execution-issues.md",
+  "skills/implement/scripts/test-flush-execution-issues.md",
+  "skills/implement/scripts/oos-disposition-checkpoint.md",
+  "skills/implement/scripts/oos-disposition-gate.md",
+  "skills/implement/scripts/test-oos-disposition-gate.md",
+  "skills/implement/scripts/step-8-oos-checkpoint.md",
+  "skills/implement/scripts/test-step-8-oos-checkpoint.sh",
+  "skills/implement/scripts/test-step-8-oos-checkpoint.md",
+  # Dormant Step 8 CI fixer lane: the wrapper is intentionally NOT wired into
+  # skills/implement/SKILL.md yet, so S030/orphaned-skill-files flags both the
+  # wrapper and its sibling test harness. The dormancy is contract-enforced by
+  # test-step-8-ci-fixer.sh (not_contains 'step-8-ci-fixer.sh' in SKILL.md),
+  # so a SKILL.md reference is prohibited; exclude both until the lane is wired.
+  "skills/implement/scripts/step-8-ci-fixer.sh",
+  "skills/implement/scripts/test-step-8-ci-fixer.sh",
+  "scripts/test-implement-fence-shape.sh",
+  "skills/implement/scripts/post-tracking-issue.sh",
+  "skills/implement/scripts/refresh-execution-issues.sh",
+  "skills/implement/scripts/write-final-report.sh",
+  "skills/implement/scripts/step-0-degraded-gate.sh",
+  "skills/implement/scripts/step-0-degraded-gate.md",
+  "skills/implement/scripts/step-8-seed-initial.md",
+  "skills/implement/scripts/write-final-report.md",
+  "skills/implement/scripts/step-5-review.md",
+  "skills/implement/scripts/step-0-bootstrap.md",
+  "skills/implement/scripts/post-tracking-issue.md",
+  "skills/implement/scripts/step-2-post-dispatch.md",
+  "skills/implement/scripts/refresh-execution-issues.md",
+  "skills/implement/scripts/step-5-resume.md",
+  "skills/implement/scripts/step-8-ship.md",
+  "skills/implement/scripts/run-step-checks.md",
+  "skills/implement/scripts/step-6-entry.md",
+  "scripts/larch.sh plan-block read",
+  # read-result-env.sh is a retained thin compatibility entrypoint for the
+  # Rust-owned `design read-result-env` verb. After #8929, no skill calls the
+  # shim directly. Agent-lint cannot infer its command-registry and shipped CLI
+  # surface, so keep this explicit reachability exception. Its regression
+  # harness is Makefile-only (test-read-result-env target) and follows the same
+  # G004/dead-script false-positive pattern as the other root test harnesses.
+  "scripts/read-result-env.sh",
+  "scripts/test-read-result-env.sh",
+  "scripts/test-read-result-env.md",
+  # The Rust-owned stall-recovery reporter invokes this fixed plugin-root
+  # helper through a validated PathBuf value. G004 cannot follow Rust process
+  # calls, so it cannot observe this live Rust-only reference.
+  "scripts/resolve-upstream-larch-repo.sh",
+  # The upstream-repo resolution harness is Makefile-only. Agent-lint's
+  # G004/dead-script graph does not follow Makefile targets.
+  "scripts/test-resolve-upstream-larch-repo.sh",
+  # Stop-hook helpers are runtime-registered in hooks/hooks.json, not invoked
+  # from skills/implement/SKILL.md.
+  "skills/implement/scripts/hook-stop-fail-close.sh",
+  "skills/implement/scripts/hook-stop-fail-close.md",
+  # structured invoker was ported to Rust (#8592;
+  # crates/larch-cli/src/design_log_publish_commands.rs).
+  # scripts/pre-commit-shellcheck.sh is the parallel shellcheck wrapper invoked
+  # by the local `shellcheck` pre-commit hook in `.pre-commit-config.yaml`
+  # (`entry: scripts/pre-commit-shellcheck.sh`). It replaced the upstream
+  # shellcheck-py hook to drop CI shellcheck wall-clock from ~21s to ~6s on
+  # 4-core runners. agent-lint's G004/dead-script rule scans SKILL.md /
+  # CLAUDE.md / hooks.json / settings.json for invocation refs and does NOT
+  # follow `.pre-commit-config.yaml` entries. Same pattern as other
+  # scripts/pre-commit-shellcheck.md.
+  "scripts/pre-commit-shellcheck.sh",
+  "scripts/pre-commit-shellcheck.md",
+  # scripts/pre-commit-bash-syntax.sh is the parallel bash -n wrapper invoked
+  # by the `bash-syntax-check` pre-commit hook in `.pre-commit-config.yaml`.
+  # Same exemption rationale as pre-commit-shellcheck.sh above: agent-lint
+  # G004 does not follow .pre-commit-config.yaml entries.
+  # Sibling contract:
+  "scripts/pre-commit-bash-syntax.sh",
+  "scripts/pre-commit-bash-syntax.md",
+  # scripts/test-effort-prose.sh is the regression harness for prompt-source
+  # max-effort prose drift. Referenced only from Makefile (test-effort-prose
+  # target), docs/linting.md, and scripts/test-effort-prose.md (sibling
+  # contract), matching the same Makefile-only pattern as other test-* harnesses.
+  "scripts/test-effort-prose.sh",
+  "scripts/test-effort-prose.md",
+  # (sibling contract), matching the same Makefile-only pattern.
+  # (sibling contract), matching the same Makefile-only pattern.
+  # scripts/test-design-multi-round-integration.sh is a Makefile-only
+  # regression harnesses for the /design plan-review round-artifact
+  # allowlist. The runtime library/script surfaces are referenced from
+  # the Rust plan-review owner and crates/larch-cli/src/design_log_publish_commands.rs,
+  # but the harnesses themselves are not invoked from skill prose.
+  "scripts/test-design-multi-round-integration.sh",
+  "scripts/test-design-multi-round-integration.md",
+  # Recovery/helper harnesses introduced for manifest-schema recovery are
+  # Makefile-only regression tests. They are documented in docs/linting.md and
+  # their sibling contracts, but not invoked by skill runtime prose.
+  # Issue-anchored plan helpers (#2484): runtime scripts + harnesses are
+  # now covered by the temporary reachability stopgap above while
+  # agent-lint cannot follow their Makefile edges.
+  # scripts/test-check-stale-plugin.sh is the regression harness for
+  # scripts/check-stale-plugin.sh (version-skew detection). Referenced only
+  # from Makefile (test-check-stale-plugin target) and
+  # scripts/test-check-stale-plugin.md (sibling contract), matching the same
+  "scripts/test-check-stale-plugin.sh",
+  "scripts/test-check-stale-plugin.md",
+  "scripts/audit-edit-write.sh",
+  # The anti-read-poll harness is a Makefile-only regression test for the
+  # script-first green path; the runtime script is referenced from hooks.json.
+  "scripts/test-hook-anti-read-poll.sh",
+  # scripts/test-bgjob.sh is the Makefile-only regression harness for bgjob
+  # start/wait/reap coverage (make test-bgjob -> cargo integration bgjob::).
+  # agent-lint's G004/dead-script rule does not follow Makefile targets.
+  "scripts/test-bgjob.sh",
+  # scripts/external-tool-registry.sh is a sourced-only shell library (no
+  # shebang, not invokable directly). It is referenced from shell consumers via
+  # source directives only, which agent-lint does not follow.
+  "scripts/external-tool-registry.sh",
+  # scripts/measure-*.sh are opt-in human-run measurement helpers for prompt
+  # and run-log cost analysis. They have no Skill or hook caller by design, so
+  # agent-lint's G004/dead-script graph cannot discover a structured
+  # invocation reference.
+  # shebang, not invokable directly). Referenced from shell consumers via source
+  # directives only, which agent-lint does not follow.
+  # scripts/test-external-tool-registry.sh is the regression harness for the
+  # external-tool registry. Referenced only from Makefile
+  # (test-external-tool-registry target) and scripts/test-external-tool-registry.md
+  # (sibling contract).
+  "scripts/test-external-tool-registry.sh",
+  # skills/implement/references/rebase-checkpoint-routing.md is a lazy reference
+  # target invoked only from skills/implement/SKILL.md foreground fences (G004
+  # does not follow markdown invocations). The rebase checkpoint command itself
+  # moved to the Rust runtime in #7762.
+  "skills/implement/references/rebase-checkpoint-routing.md",
+  # scripts/larch.sh checks repair-loop is invoked from SKILL.md failure-path
+  # prose via reference indirection; G004 does not follow markdown
+  # invocations or reference indirection.
+  "scripts/larch.sh checks repair-loop",
+  "skills/implement/references/checks-repair-loop.md",
+  # SKILL.md fences; sibling contract below.
+  # Makefile (test-drop-release notes-commit target) and the sibling .md stub,
+  # matching the same Makefile-only pattern as the other test-* harnesses above.
+  # as a tiny future amend primitive with a sibling contract.
+  # by implement-finalize and the Rust ship lifecycle. Its harness is Makefile-only
+  # (test-commit-release notes target) and its sibling docs own the contract.
+  "scripts/commit-release notes.md",
+  "scripts/test-commit-release notes.md",
+  # scripts/test-harness-shards-coverage.sh is the partition-invariant
+  # regression harness for the Makefile `test-harnesses-N` shard lists. It is
+  # referenced only from Makefile (test-harness-shards-coverage target) and
+  # scripts/test-harness-shards-coverage.md (sibling contract), matching the
+  # same Makefile-only pattern as the other test-* harnesses above.
+  "scripts/test-harness-shards-coverage.sh",
+  "scripts/test-harness-shards-coverage.md",
+  # scripts/test-legacy-title-prefix-literals-scope.sh — allow-listed git-grep
+  # audit for legacy bracket literals (Makefile test-legacy-title-prefix-literals-scope).
+  "scripts/test-legacy-title-prefix-literals-scope.sh",
+  # skills/implement/scripts/test-implement-relevant-checks-anti-halt.sh is
+  # callouts in skills/implement/SKILL.md (issue #1381). Referenced only from
+  # Makefile (test-implement-relevant-checks-anti-halt target) and the sibling
+  # contract below, matching the same Makefile-only pattern as the other
+  # skill-local test harnesses.
+  "skills/implement/scripts/test-implement-relevant-checks-anti-halt.sh",
+  # skills/research/scripts/test-research-angle-prompts.sh is the structural
+  # regression guard for the fixed-shape angle-prompt mapping in
+  # skills/research/references/research-phase.md. Referenced only from
+  # Makefile (test-research-angle-prompts target) and the sibling
+  # skills/research/scripts/test-research-angle-prompts.md (contract),
+  # matching the same Makefile-only pattern as the other test-* harnesses above.
+  "skills/research/scripts/test-research-angle-prompts.sh",
+  "scripts/test-anti-halt-banners.sh",
+  "scripts/test-anti-improvised-wakeup.sh",
+  "scripts/test-anti-improvised-wakeup.md",
+  # scripts/test-triage-structure.sh is the Makefile-only structural harness
+  # for skills/triage/SKILL.md. Same dead-script false-positive pattern.
+  "scripts/test-triage-structure.sh",
+  "skills/design/scripts/test-findings-classification.sh",
+  "skills/design/scripts/decompose-prompts/decomposition-specialist.txt",
+  "skills/design/scripts/decompose-prompts/dependency-analyst.txt",
+  "skills/design/scripts/decompose-prompts/scope-minimalist.txt",
+  "skills/design/scripts/decompose-prompts/risk-isolation.txt",
+  "skills/design/scripts/decompose-prompts/_common-tail.txt",
+  # skills/pause/scripts/test-pause-skill.sh is the offline regression harness
+  # for the /larch:pause Bash block embedded in skills/pause/SKILL.md. It is
+  # referenced only from Makefile (test-pause-skill target) and its sibling
+  # contract, matching the same Makefile-only harness pattern as other
+  # skill-local regression tests.
+  "skills/pause/scripts/test-pause-skill.sh",
+  "scripts/test-implement-rebase-macro.sh",
+  # pr-prep materialize failure with manifest OOS (Makefile
+  # test-ship-pr-oos-pr-prep target). Same Makefile-only pattern as
+  # test-ship-pr-rebase.sh.
+  # scripts/test-implement-step8-exit3-first-fixer.sh — structural pins for the
+  # first-fixer-non-health autonomous CI-fix path in skills/implement/SKILL.md.
+  # Makefile test-implement-step8-exit3-first-fixer target; sibling contract
+  # scripts/test-implement-step8-exit3-first-fixer.md.
+  "scripts/test-implement-step8-exit3-first-fixer.sh",
+  "scripts/test-implement-step8-exit3-first-fixer.md",
+  # scripts/test-plan-adequacy-audit.sh — editorial pins for the preflight
+  # plan-adequacy audit block in skills/implement/SKILL.md (issue #2485).
+  "scripts/test-plan-adequacy-audit.sh",
+  # scripts/test-implement-positional-issue.sh — pins /implement argv surface
+  # (positional issue, removed flags list) for issue #2485.
+  "scripts/test-implement-positional-issue.sh",
+  # scripts/test-implement-timing-rehydration.sh pins /implement's
+  # timing-aware session-env rehydration template so timing-ledger/report calls
+  # stay scoped to the per-run ledger instead of falling back to the cwd-hash
+  # shared ledger. Referenced only from Makefile
+  # (test-implement-timing-rehydration target) and the sibling contract.
+  "scripts/test-implement-timing-rehydration.sh",
+  "scripts/test-implement-step2-routing.sh",
+  "scripts/test-implement-step2-routing.md",
+  # scripts/test-implement-cleanup-roundtrip.sh is the round-trip integration
+  # test for the EXPECTED_TMPDIR_BASENAME_PREFIX state-file convention used by
+  # skills/implement/SKILL.md Steps 13.5 and 14 and validated by
+  # Rust implement_finalize_commands::cleanup_target_ok (closes #1572).
+  # Referenced only from Makefile (test-implement-cleanup-roundtrip target)
+  # and scripts/test-implement-cleanup-roundtrip.md (sibling contract),
+  # matching the same Makefile-only pattern as other test-implement-* harnesses.
+  "scripts/test-implement-cleanup-roundtrip.sh",
+  # same Makefile-only pattern as the other test-* harnesses above.
+  # scripts/test-implement-anti-halt.sh is the step-boundary anti-halt
+  # regression harness for skills/implement/SKILL.md (specific per-boundary
+  # literal pins) and the SSOT section heading in
+  # skills/shared/subskill-invocation.md, plus spot-checks for the
+  # highest-value blockquotes in skills/design/SKILL.md,
+  # skills/design/SKILL.md, and skills/review/SKILL.md (closes #1606).
+  # Referenced only from Makefile (test-implement-anti-halt target) and the
+  # sibling scripts/test-implement-anti-halt.md (contract), matching the same
+  # Makefile-only pattern as the other test-implement-* harnesses above.
+  "scripts/test-implement-anti-halt.sh",
+  "scripts/test-implement-anti-halt.md",
+  "scripts/test-references-headers.sh",
+  "scripts/test-subskill-anchors.sh",
+  # scripts/test-extinct-notification-stack.sh is the regression harness that
+  # keeps the retired notification guard stack tokens absent (companion to
+  # "Remove obsolete notification guard stack"). Referenced only from Makefile
+  # (test-extinct-notification-stack target), matching the same Makefile-only
+  # pattern as the other test-* harnesses above.
+  "scripts/test-extinct-notification-stack.sh",
+  "scripts/test-orchestrator-scope-sync.sh",
+  "scripts/test-quick-mode-docs-sync.sh",
+  # test harness ships with no runtime consumers yet. Phase 3 is the
+  # first consumer via skills/implement/SKILL.md (not in this phase).
+  # Agent-lint does not follow sibling `source` directives or Makefile targets.
+  # (added by #359 — ADOPTED= contract pin). Invoked only from Makefile's
+  # test-harnesses target; no SKILL.md reference. Phase 3 first consumes
+  # Makefile-only.
+  # Phase 2 wires /implement tracking adoption as its first consumer.
+  # (itself excluded above), so the reachability graph treats it as dead too.
+  # Phase 3 (skills/implement/SKILL.md wiring) removes both exclusions.
+  # dev-only release apply script's pre-commit same-version probe and
+  # contract), matching the same Makefile-only harness pattern as
+  # /research; closes #518). The token-tally helper is invoked from
+  # skills/research/SKILL.md (Step 4 token-spend report) and from the phase
+  # references (research-phase.md / validation-phase.md), so
+  # it has plenty of structural references; the harness is referenced only
+  # (sibling contract), matching the same Makefile-only pattern as the other
+  # test-* harnesses above.
+  # are offline regression harnesses for the /implement token-reporting PoC.
+  # They are referenced only from Makefile targets, docs/linting.md, and
+  # sibling contracts.
+  "scripts/test-token-vendor-scrapers.sh",
+  "scripts/test-render-cost-line-callsites.sh",
+  # offline regression harnesses for the /implement timing-reporting PoC
+  # (parallel to the token-reporting harnesses above). They are referenced
+  # only from Makefile targets, docs/linting.md, and sibling contracts.
+  # Skill-local sibling .md files — co-located contract docs for scripts
+  # under skills/<name>/scripts/. Not orchestrator references (not cited
+  # from the owning SKILL.md by design — contributors discover them by
+  # editing the sibling .sh). Excluded from S030/orphaned-skill-files.
+  "scripts/test-token-vendor-scrapers.md",
+  "skills/research/scripts/test-research-angle-prompts.md",
+  "skills/implement/scripts/test-implement-relevant-checks-anti-halt.md",
+  "scripts/test-external-tool-registry.md",
+  # agents/_implementer-base.md is a source-of-truth prompt fragment consumed
+  # by generated implementer prompts, not an invokable agent with frontmatter.
+  "agents/_implementer-base.md",
+  "scripts/check-stale-plugin.sh",
+  "scripts/check-stale-plugin.md",
+  "scripts/test-hook-anti-read-poll.md",
+  "scripts/hook-anti-read-poll.md",
+  "scripts/sessionstart-statusline.md",
+  "scripts/test-triage-structure.md",
+  "skills/design/scripts/test-findings-classification.md",
+  "skills/pause/scripts/test-pause-skill.md",
+  "scripts/test-implement-timing-rehydration.md",
+  # tmpdir-corruption hardening (#1339): redact-tmpdir-paths.sh is invoked
+  # via shell variable indirection ($REDACT_TMPDIR_HELPER) — agent-lint's
+  # G004/dead-script rule scans SKILL.md/hooks.json/settings.json for
+  # literal-path references and does not follow shell-to-shell references,
+  # so it would otherwise be flagged. The four test-* harnesses follow the
+  # same Makefile-only pattern as the other test-* entries above:
+  # referenced only from Makefile (test-redact-tmpdir-paths,
+  # test-cache-key-discipline, test-cache-key-runtime-audit,
+  # test-finalize-sanity-check targets) and their sibling .md contracts.
+  "scripts/test-cache-root-validation.sh",
+  "scripts/test-cache-root-validation.md",
+  "scripts/test-cache-key-discipline.sh",
+  "scripts/test-cache-key-discipline.md",
+  "scripts/test-cache-key-runtime-audit.sh",
+  "scripts/test-cache-key-runtime-audit.md",
+  # scripts/larch.sh gh remote-repo is the one-URL/one-remote-name parser the
+  # Rust `admission fork-env` owner reuses in process.
+  # agent-lint's G004/dead-script rule scans for literal-path references in
+  # SKILL.md / hooks.json / settings.json and does not follow shell-variable
+  # indirection. Sibling contract: crates/larch-cli/src/github_repository_resolution.rs.
+  "scripts/larch.sh gh remote-repo",
+  # scripts/larch.sh cleanup run. Not cited from SKILL.md by design
+  # (contributors discover it by editing the sibling .sh).
+  # line-count helper. It is referenced from Makefile and from the primary
+  # script's sibling contract, but NOT from SKILL.md runtime prose — same
+  # Makefile-only pattern as the other test-* harnesses above.
+  # skills/implement/scripts/write-final-report.sh via a variable-expanded shell
+  # edge that G004 dead-script reachability cannot discover.
+  # scripts/larch.sh progress render-phase-detail renders the per-round
+  # review-phase detail section. It is invoked at runtime from
+  # skills/implement/scripts/write-final-report.sh and
+  # the Rust summary owner through its shared runtime adapter via subprocess
+  # edges that G004 dead-script reachability cannot discover.
+  "scripts/larch.sh progress render-phase-detail",
+  # scripts/larch.sh progress write-design-round-meta synthesizes per-round round-meta.json and
+  # panel-manifest.ndjson for /design plan-review. It is invoked at runtime only
+  # from the Rust plan-review owner and
+  # through its shared runtime entrypoint via variable-expanded
+  # $PLUGIN_ROOT/scripts/... edges that G004 cannot discover.
+  "scripts/larch.sh progress write-design-round-meta",
+  # scripts/larch.sh progress write-implement-round-meta synthesizes per-round round-meta.json
+  # for /implement code-review rounds. It is invoked at runtime from the Rust
+  # progress/phase-detail owner via its shared runtime entrypoint and
+  # $PLUGIN_ROOT/scripts/... edges that G004 cannot discover (issue #4038).
+  "scripts/larch.sh progress write-implement-round-meta",
+  # larch-log batches (plan-review-tally, code-review-tally). It wraps
+  # the fragile two-step prose contract in skills/implement/SKILL.md Steps 1 and 5.
+  # Invoked from SKILL.md Step 1 (plan-review-tally batch) and Step 5
+  # (code-review-tally batch).
+  # target; test-harnesses-2 shard) and the sibling contract
+  # the other test-* harnesses above.
+  # skills/implement/scripts/test-*.sh entries below are offline regression
+  # harnesses for the extracted /implement prompt-side wrappers introduced by
+  # the Step 0 (tracking + materialization) / 4 / 7 / 7a / 11 / 16 / 16a / 17 / 18
+  # script factoring work. They are
+  # referenced from Makefile targets in test-harnesses-2 and from sibling
+  # contracts, not from runtime skill prose.
+  "skills/implement/scripts/test-refresh-execution-issues.sh",
+  "skills/implement/scripts/test-refresh-execution-issues.md",
+  "skills/implement/scripts/test-write-final-report.sh",
+  "skills/implement/scripts/test-write-final-report.md",
+  "skills/implement/scripts/test-step-18.md",
+  # scripts/test-prompt-template-invariants.sh is the cross-cutting
+  # structural invariants harness for subagent prompt templates (issue #2421).
+  # Referenced only from Makefile (test-prompt-template-invariants target),
+  # docs/linting.md, and the sibling contract
+  # scripts/test-prompt-template-invariants.md, not from runtime skill prose.
+  "scripts/test-prompt-template-invariants.sh",
+  "scripts/test-prompt-template-invariants.md",
+]
+
+[[lint.overrides]]
+files = [
+  "skills/design/SKILL.md",
+  "skills/implement/SKILL.md",
+  "skills/issue/SKILL.md",
+]
+suppress = ["body-too-long"]
+reason = "These orchestrators exceed the generic 500-line limit; progressive-disclosure references and dedicated structure harnesses bound their load-bearing inline contracts."
+
+[[lint.overrides]]
+files = [
+  "skills/cleanup/SKILL.md",
+  "skills/implement-epic/SKILL.md",
+  "skills/audit-implement-epic/SKILL.md",
+  "skills/debate/SKILL.md",
+  "skills/difficulty-calibration/SKILL.md",
+  "skills/fluff-analysis/SKILL.md",
+  "skills/pause/SKILL.md",
+  "skills/rejected-analysis/SKILL.md",
+  "skills/report-tokens/SKILL.md",
+  "skills/review-and-fix/SKILL.md",
+  "skills/voter-calibration/SKILL.md",
+]
+suppress = ["script-deps-missing"]
+reason = "Larch centralizes installation and runtime prerequisites in docs/installation-and-setup.md; repeating package prose in each stdlib-backed coordinator would create a second owner."
+
+[[lint.overrides]]
+files = [
+  "skills/alias/SKILL.md",
+  "skills/audit-epic/SKILL.md",
+  "skills/audit-implement-epic/SKILL.md",
+  "skills/implement-epic/SKILL.md",
+  "skills/block-issue/SKILL.md",
+  "skills/file-bug/SKILL.md",
+  "skills/combine-issues/SKILL.md",
+  "skills/deps/SKILL.md",
+  "skills/debate/SKILL.md",
+  "skills/design/SKILL.md",
+  "skills/difficulty-calibration/SKILL.md",
+  "skills/f/SKILL.md",
+  "skills/fluff-analysis/SKILL.md",
+  "skills/fm/SKILL.md",
+  "skills/im/SKILL.md",
+  "skills/implement/SKILL.md",
+  "skills/issue/SKILL.md",
+  "skills/learn-from-bugs/SKILL.md",
+  "skills/rejected-analysis/SKILL.md",
+  "skills/report-tokens/SKILL.md",
+  "skills/research/SKILL.md",
+  "skills/review/SKILL.md",
+  "skills/set-up-forked-open-source-repo/SKILL.md",
+  "skills/triage/SKILL.md",
+  "skills/epic/SKILL.md",
+  "skills/voter-calibration/SKILL.md",
+]
+suppress = ["body-no-default"]
+reason = "These prompts list conditional flags, states, or outcomes rather than interchangeable choices; adding one blanket default would change or duplicate their existing per-case routing contracts."
+
+[[lint.overrides]]
+files = [
+  ".claude/skills/agnix-fix/SKILL.md",
+  ".claude/skills/analyze-issues/SKILL.md",
+  ".claude/skills/audit-runs/SKILL.md",
+  ".claude/skills/rebalance-tests/SKILL.md",
+  ".claude/skills/release/SKILL.md",
+  "skills/audit-epic/SKILL.md",
+  "skills/implement-epic/SKILL.md",
+  "skills/combine-issues/SKILL.md",
+  "skills/debate/SKILL.md",
+  "skills/deps/SKILL.md",
+  "skills/design/SKILL.md",
+  "skills/implement/SKILL.md",
+  "skills/issue/SKILL.md",
+  "skills/learn-from-bugs/SKILL.md",
+  "skills/rejected-analysis/SKILL.md",
+  "skills/report-tokens/SKILL.md",
+  "skills/review/SKILL.md",
+  "skills/set-up-forked-open-source-repo/SKILL.md",
+]
+suppress = ["mcp-tool-unqualified"]
+reason = "Backtick-quoted snake_case tokens in these prompts are state keys, fields, and helper symbols, not MCP tool names; preserving identifier quoting keeps machine-facing contracts precise."
+
+[[lint.overrides]]
+files = [
+  "skills/design/SKILL.md",
+  "skills/implement/SKILL.md",
+  "skills/research/SKILL.md",
+  "skills/review/SKILL.md",
+  "skills/triage/SKILL.md",
+]
+suppress = ["terminology-inconsistent"]
+reason = "Execute, invoke, and launch describe different operations in these orchestrators: commands execute, skills are invoked, and agent processes launch. Collapsing them would reduce contract precision."
+
+[[lint.overrides]]
+files = [
+  ".claude/agents/bug-fix-triage.md",
+  ".claude/agents/sweep-bug-finder.md",
+  ".claude/agents/validate-merged-finder.md",
+  ".claude/skills/agnix-fix/SKILL.md",
+  ".claude/skills/analyze-bugs/SKILL.md",
+  ".claude/skills/analyze-issues/SKILL.md",
+  ".claude/skills/audit-runs/SKILL.md",
+  ".claude/skills/larch-size/SKILL.md",
+  ".claude/skills/release/SKILL.md",
+  ".claude/skills/validate-merged/SKILL.md",
+  "agents/arch-assessor.md",
+  "agents/ci-fixer.md",
+  "agents/claude-implementer.md",
+  "agents/claude-self-reviewer.md",
+  "agents/debater.md",
+  "agents/code-reviewer.md",
+  "skills/implement/prompts/codex-implementer.md",
+  "skills/implement/prompts/cursor-implementer.md",
+  "agents/issue-dedup.md",
+  "agents/orchestrator-aggregator.md",
+  "agents/reviewer-code-robustness.md",
+  "agents/reviewer-correctness.md",
+  "agents/reviewer-edge-cases.md",
+  "agents/reviewer-plan-fidelity.md",
+  "agents/reviewer-security-structure-tests.md",
+  "agents/reviewer-security.md",
+  "agents/reviewer-structure.md",
+  "agents/reviewer-testing.md",
+  "skills/alias/SKILL.md",
+  "skills/audit-epic/SKILL.md",
+  "skills/implement-epic/SKILL.md",
+  "skills/file-bug/SKILL.md",
+  "skills/cleanup/SKILL.md",
+  "skills/combine-issues/SKILL.md",
+  "skills/deps/SKILL.md",
+  "skills/debate/SKILL.md",
+  "skills/design/SKILL.md",
+  "skills/difficulty-calibration/SKILL.md",
+  "skills/f/SKILL.md",
+  "skills/fluff-analysis/SKILL.md",
+  "skills/fm/SKILL.md",
+  "skills/im/SKILL.md",
+  "skills/implement/SKILL.md",
+  "skills/issue/SKILL.md",
+  "skills/learn-from-bugs/SKILL.md",
+  "skills/rejected-analysis/SKILL.md",
+  "skills/report-tokens/SKILL.md",
+  "skills/research/SKILL.md",
+  "skills/review/SKILL.md",
+  "skills/set-up-forked-open-source-repo/SKILL.md",
+  "skills/status/SKILL.md",
+  "skills/triage/SKILL.md",
+  "skills/voter-calibration/SKILL.md",
+]
+suppress = ["prompt-negative-only"]
+reason = "These safety, trust-boundary, and lifecycle contracts use concise negative requirements deliberately; adding generic nearby alternatives would dilute machine-pinned wording without changing behavior."
+
+[[lint.overrides]]
+files = [
+  "agents/arch-assessor.md",
+  "agents/ci-fixer.md",
+  "agents/claude-implementer.md",
+  "agents/claude-self-reviewer.md",
+  "agents/debater.md",
+  "skills/implement/prompts/codex-implementer.md",
+  "skills/implement/prompts/cursor-implementer.md",
+  "agents/issue-dedup.md",
+  "agents/orchestrator-aggregator.md",
+]
+suppress = ["template-marker-missing"]
+reason = "These agents define assessor, fixer, implementer, deduplication, self-review, or aggregation roles; they are not derived from the shared code-reviewer templates and must not claim that marker."
+
+[[lint.overrides]]
+files = ["AGENTS.md"]
+suppress = ["instruction-file-path"]
+reason = "The reported `/report-tokens` token is a slash command, not a filesystem path; D005 still validates concrete Tier-1 path pointers in AGENTS.md."
+
+[[lint.overrides]]
+files = [
+  ".claude/skills/agnix-fix/SKILL.md",
+  ".claude/skills/analyze-bugs/SKILL.md",
+  ".claude/skills/analyze-issues/SKILL.md",
+  ".claude/skills/audit-runs/SKILL.md",
+  ".claude/skills/larch-size/SKILL.md",
+  ".claude/skills/rebalance-tests/SKILL.md",
+  ".claude/skills/release/SKILL.md",
+  ".claude/skills/validate-merged/SKILL.md",
+  "skills/alias/SKILL.md",
+  "skills/audit-epic/SKILL.md",
+  "skills/audit-implement-epic/SKILL.md",
+  "skills/implement-epic/SKILL.md",
+  "skills/block-issue/SKILL.md",
+  "skills/file-bug/SKILL.md",
+  "skills/cleanup/SKILL.md",
+  "skills/combine-issues/SKILL.md",
+  "skills/deps/SKILL.md",
+  "skills/debate/SKILL.md",
+  "skills/design/SKILL.md",
+  "skills/difficulty-calibration/SKILL.md",
+  "skills/fluff-analysis/SKILL.md",
+  "skills/implement/SKILL.md",
+  "skills/issue/SKILL.md",
+  "skills/learn-from-bugs/SKILL.md",
+  "skills/rejected-analysis/SKILL.md",
+  "skills/report-tokens/SKILL.md",
+  "skills/research/SKILL.md",
+  "skills/review-and-fix/SKILL.md",
+  "skills/review/SKILL.md",
+  "skills/set-up-forked-open-source-repo/SKILL.md",
+  "skills/status/SKILL.md",
+  "skills/triage/SKILL.md",
+  "skills/epic/SKILL.md",
+  "skills/upgrade-larch/SKILL.md",
+  "skills/voter-calibration/SKILL.md",
+]
+suppress = ["bash-unscoped"]
+reason = "These lifecycle skills require dynamic Bash operations whose valid argv cannot be represented by a stable command-prefix allowlist; prompt policy and script contracts provide command scope."
+
+# Codex discovers this plugin's public `skills/` root but ignores the
+# Claude-specific behavior fields below. Keep the fields: `allowed-tools`
+# limits Claude's tool surface, `argument-hint` supplies Claude's invocation
+# UX, and the three `hooks` entries enforce active Claude safety boundaries.
+# Each listed skill states its operational restrictions in its body. Codex
+# users therefore receive the instructions but no implied permission or hook
+# enforcement. See docs/skills.md#claude-and-codex-skill-metadata.
+[[lint.overrides]]
+files = [
+  "skills/alias/SKILL.md",
+  "skills/audit-epic/SKILL.md",
+  "skills/audit-implement-epic/SKILL.md",
+  "skills/implement-epic/SKILL.md",
+  "skills/audit-umbrella/SKILL.md",
+  "skills/block-issue/SKILL.md",
+  "skills/file-bug/SKILL.md",
+  "skills/cleanup/SKILL.md",
+  "skills/combine-issues/SKILL.md",
+  "skills/complete-umbrella/SKILL.md",
+  "skills/debate/SKILL.md",
+  "skills/deps/SKILL.md",
+  "skills/design/SKILL.md",
+  "skills/difficulty-calibration/SKILL.md",
+  "skills/f/SKILL.md",
+  "skills/fluff-analysis/SKILL.md",
+  "skills/fm/SKILL.md",
+  "skills/im/SKILL.md",
+  "skills/implement/SKILL.md",
+  "skills/issue/SKILL.md",
+  "skills/learn-from-bugs/SKILL.md",
+  "skills/rejected-analysis/SKILL.md",
+  "skills/report-tokens/SKILL.md",
+  "skills/research/SKILL.md",
+  "skills/review-and-fix/SKILL.md",
+  "skills/review/SKILL.md",
+  "skills/set-up-forked-open-source-repo/SKILL.md",
+  "skills/status/SKILL.md",
+  "skills/triage/SKILL.md",
+  "skills/epic/SKILL.md",
+  "skills/umbrella/SKILL.md",
+  "skills/upgrade-larch/SKILL.md",
+  "skills/voter-calibration/SKILL.md",
+]
+suppress = ["CX060"]
+reason = "Reviewed Claude-only behavior metadata; portable instructions and enforcement limits are documented in docs/skills.md."
+
+# Agent-lint owns the former local closure ratchets. Limits equal the last
+# reviewed measurements so growth remains an intentional, tracked TOML change.
+[[lint.prompt-source-budgets]]
+name = "design"
+roots = ["skills/design/SKILL.md"]
+conditional-sources = [
+  "skills/design/references/flags.md",
+  "skills/design/references/brainstorm.md",
+  "skills/design/references/sentinel-host-table.md",
+  "skills/design/references/plan-review.md",
+  "skills/shared/final-summary-emit.md",
+  "skills/design/references/finalize-step5-failures.md",
+  "skills/design/references/approval-gates-gate-a.md",
+  "skills/design/references/settle-rc-dispatch.md",
+  "skills/design/references/step2b-drafter-failsafe.md",
+  "skills/design/references/step2b5-rc-handling.md",
+  "skills/design/references/decompose-panel.md",
+  "skills/design/references/dialectic-clarifier.md",
+  "skills/design/references/validator-failure.md",
+]
+# Issue #9013 replaces wrapper basenames with explicit verified-entrypoint and
+# PID-keyed session invocations. These values match the reviewed v4.0.2 report.
+root-max-lines = 694
+root-max-tokens = 26588
+root-max-content-tokens = 26534
+# Issue #7827 adds the mandatory universal skill lifecycle instruction.
+# I-Runtime-1 specifies the mechanically enforced Rust entrypoint boundary.
+# Issue #7780 documents the executable-plan / force-admission contract in
+# docs/issue-anchored-plan.md (always-imported design closure).
+# Issue #7783 adds the shared-owner implementation-lease invariant.
+# Issue #7785 adds the atomic command-cutover invariant.
+# Issue #7942: agent-lint v4.0.2 excludes `${CLAUDE_PLUGIN_ROOT}/...`
+# references from discovery through its `$`/`{` path filter, so the eager
+# closure equals the root set.
+closure-max-lines = 694
+closure-max-tokens = 26588
+closure-max-content-tokens = 26534
+# Issue #7936: the prior 661/18524/18465 conditional caps carried an
+# agent-lint v3.0.1 measurement artifact, not smaller reviewed content:
+# brainstorm.md and dialectic-clarifier.md (both branch-gated loads) were
+# misattributed to the always closure, while approval-gates-explicit.md
+# (a second-level Gate B load) and approval-gates-gate-b.md (a mainline
+# unconditional load) were over-counted transitively. The declared sources
+# never grew: their plain sum still equals the 777-line review retired with
+# the skill-closure baseline (#7593). The reconciled caps equaled that
+# sum plus plan-review.md, the one SKILL.md-direct conditional load ("Load
+# plan-review.md only for maintainer editing work") missing from the list.
+# Issue #7942 removes later content-reduction slack from that declared set.
+# Issue #8462 documents bgjob FINAL_SUMMARY_READY readiness alongside markers.
+# Issue #8449's Rust cutover increases the measured conditional closure by five tokens.
+# Issue #8576 retargets plan CLI citations to scripts/larch.sh, adding eight
+# measured conditional tokens.
+# Issue #8577 retargets the design parse-flags/route/init-runparams citations to
+# scripts/larch.sh the same way, adding three measured conditional tokens.
+# Issue #8614 retargets the shared final-summary Step 18 citation to
+# scripts/larch.sh, adding one measured conditional token.
+# Issue #8578 retargets the nine design Step 0 verb citations
+# (settle-next-action and step0-*) to scripts/larch.sh the same way, adding
+# seventeen measured conditional tokens.
+# Issue #8580 retargets the design read-result-env/stage-terminal-state/
+# failure-report citations to scripts/larch.sh the same way, adding three
+# measured conditional tokens.
+# Issue #8583 retargets the design step2b-drafter/step2b-postplan/postplan-emit/
+# step3b-entry citations to scripts/larch.sh the same way, adding one measured
+# conditional token.
+# Issue #8589 retargets pause-save/load citations and replaces the retired
+# Python-test pointer, reducing the post-#8583 conditional closure by four
+# estimated tokens and three content tokens.
+# Issue #8581 retargets the design render-gate approval-gates citations to
+# scripts/larch.sh, adding one estimated and two content conditional tokens.
+# Issue #9013 routes Step 5c recovery references through the same explicit
+# verified entrypoint and PID-keyed session pair.
+conditional-max-lines = 779
+conditional-max-tokens = 19797
+conditional-max-content-tokens = 19729
+
+[[lint.prompt-source-budgets]]
+name = "implement"
+roots = ["skills/implement/SKILL.md"]
+conditional-sources = [
+  "skills/implement/references/extracted-script-registry.md",
+  "skills/implement/references/bootstrap-recovery.md",
+  "skills/implement/references/rebase-checkpoint-routing.md",
+  "skills/implement/references/checks-repair-loop.md",
+  "skills/implement/references/step5-review-branches.md",
+  "skills/implement/references/force-mode.md",
+  "skills/implement/references/phantom-probe.md",
+  "skills/implement/references/conflict-resolution.md",
+  "skills/implement/references/stall-recovery.md",
+  "skills/implement/references/epic-partition.md",
+]
+# Issue #7942: current implement root content is smaller than the prior
+# reviewed cap. These values match the pinned v4.0.2 report exactly.
+# Issue #8993 adds the Step 8 `governance-refresh` branch and its fence.
+root-max-lines = 886
+# The agnix 0.62.1 upgrade braces three plugin-variable references (CC-PL-020).
+root-max-tokens = 35458
+root-max-content-tokens = 35376
+# Issue #7827 adds the mandatory universal skill lifecycle instruction.
+# Issues #7731/#7725/#7733/#7726/#7732/#7737 add focused trust boundaries;
+# issue #7753 moves upgrade-larch guidance to the Rust command surface;
+# Git-CLI migration (#7675/#7734/#7735) routes runtime Git callers through `scripts/larch.sh`;
+# I-Runtime-1 and the supply-chain security reference specify the verified entrypoint;
+# issues #7764/#7755 add repository-resolution and attestation boundaries;
+# issue #7749 adds the release-planning trust boundary;
+# issue #7780 tightens force-mode.md and the workflow security reference;
+# issue #7747 documents typed release-asset attestation verification;
+# issue #7750 adds the release-version transaction boundary;
+# issue #7752 documents immutable publication and Latest promotion;
+# issue #7728 adds the service-ownership CLI-independence trust boundary;
+# issue #7783 adds shared-owner implementation-lease enforcement.
+# issue #7736 adds the final Git ownership boundary.
+# issue #7785 adds clean-install and issue-registry audit boundaries.
+# issue #7853 packages the current root policy and adds its scope and overview.
+# issue #7815 adds the provider-neutral object-storage trust boundary.
+# issue #7855 loads the focused workflow-security reference only on conditional
+# private-finding and OOS routes.
+# Issue #7942: v4.0.2 applies the same filtered discovery semantics to the
+# implement closure, so it equals the root set.
+# Issue #8993 adds the Step 8 `governance-refresh` branch and its fence.
+closure-max-lines = 886
+# The agnix 0.62.1 upgrade braces three plugin-variable references (CC-PL-020).
+closure-max-tokens = 35458
+closure-max-content-tokens = 35376
+# Issue #7942: remeasurement of the declared conditional sources removes the
+# v3.0.1 transitive-discovery slack and matches v4.0.2 exactly.
+conditional-max-lines = 622
+conditional-max-tokens = 19384
+conditional-max-content-tokens = 19335
+
+[[lint.prompt-source-budgets]]
+name = "review"
+roots = ["skills/review/SKILL.md"]
+conditional-sources = [
+  "skills/shared/run-id-flag.md",
+  "skills/review/references/heavy-worker.md",
+  "skills/review/references/self-review.md",
+]
+root-max-lines = 126
+root-max-tokens = 5639
+root-max-content-tokens = 5629
+# Issue #7827 adds the mandatory universal skill lifecycle instruction.
+# Issue #7942: review root and eager closure token counts now match the pinned
+# v4.0.2 report; the line caps and exact conditional caps remain unchanged.
+closure-max-lines = 126
+closure-max-tokens = 5639
+closure-max-content-tokens = 5629
+conditional-max-lines = 156
+conditional-max-tokens = 3508
+conditional-max-content-tokens = 3497
+
+[[lint.prompt-source-budgets]]
+name = "panel-tier"
+roots = [
+  "agents/_implementer-base.md",
+  "agents/arch-assessor.md",
+  "agents/ci-fixer.md",
+  "agents/claude-implementer.md",
+  "agents/claude-self-reviewer.md",
+  "agents/code-reviewer.md",
+  "skills/implement/prompts/codex-implementer.md",
+  "skills/implement/prompts/cursor-implementer.md",
+  "agents/issue-dedup.md",
+  "agents/orchestrator-aggregator.md",
+  "agents/reviewer-code-robustness.md",
+  "agents/reviewer-correctness.md",
+  "agents/reviewer-edge-cases.md",
+  "agents/reviewer-plan-fidelity.md",
+  "agents/reviewer-security-structure-tests.md",
+  "agents/reviewer-security.md",
+  "agents/reviewer-structure.md",
+  "agents/reviewer-testing.md",
+  "skills/shared/reviewer-templates.md",
+  "skills/shared/voting-protocol.md",
+]
+# Issues #7731/#7725/#7733/#7726/#7732/#7737 add focused trust boundaries;
+# issue #7753 moves upgrade-larch guidance to the Rust command surface;
+# I-Runtime-1 and the supply-chain security reference specify the verified entrypoint;
+# issues #7764/#7755 add repository-resolution and attestation boundaries;
+# issue #7749 adds the release-planning trust boundary;
+# issue #7780 updates the workflow security reference;
+# issue #7747 documents typed release-asset attestation verification;
+# issue #7750 adds the release-version transaction boundary;
+# issue #7752 documents immutable publication and Latest promotion;
+# issue #7728 adds the service-ownership CLI-independence trust boundary;
+# issue #7783 adds shared-owner implementation-lease enforcement.
+# issue #7736 adds the final Git ownership boundary.
+# issue #7785 adds clean-install and issue-registry audit boundaries.
+# issue #7853 packages the current root policy and adds its scope and overview.
+# issue #7815 adds the provider-neutral object-storage trust boundary.
+# Issue #7942: v4.0.2 applies filtered discovery to the fixed panel source
+# set, so its eager closure equals the measured roots.
+closure-max-lines = 3267
+closure-max-tokens = 61777
+closure-max-content-tokens = 61519

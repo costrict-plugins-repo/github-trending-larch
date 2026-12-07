@@ -1,0 +1,39 @@
+[package]
+name = "larch-lint"
+autotests = false
+version.workspace = true
+description = "Repository policy lint library for larch"
+publish = false
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[[test]]
+name = "integration"
+path = "tests/main.rs"
+
+[dependencies]
+automod.workspace = true
+cargo_metadata.workspace = true
+clap.workspace = true
+csv.workspace = true
+globset.workspace = true
+inventory.workspace = true
+pulldown-cmark.workspace = true
+proc-macro2.workspace = true
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+syn.workspace = true
+toml.workspace = true
+tree-sitter.workspace = true
+tree-sitter-bash.workspace = true
+
+[dev-dependencies]
+assert_cmd.workspace = true
+predicates.workspace = true
+tempfile.workspace = true
+
+[lints]
+workspace = true
